@@ -1,6 +1,4 @@
-# Powering GSM module
-
-Some GSM modules come without integrated power converter, so it may require some specific power supply.  
+Some GSM modules come without integrated power converter, so it may require some specific power supply.
 For example this cheap SIM800L module:  
 <img src="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/6015435279/original/blob1455097079862.png" width="256">
 ```
