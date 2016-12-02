@@ -12,7 +12,7 @@ Here are some options to correctly power your GSM module.
 
 <img src="http://www.daycounter.com/Calculators/VoltageRegulator.gif" width="256">
 
-One of the cheapest options, is to use LM317, LM338.  
+One of the cheapest options, is to use LM317 or LM338.  
 Here is the [resistor value calculator](http://www.daycounter.com/Calculators/Voltage-Regulator-Resistor-Divider-Calculator.phtml)
 
 ### Buck DC-DC converter
