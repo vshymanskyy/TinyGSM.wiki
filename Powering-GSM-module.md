@@ -26,6 +26,8 @@ This is much more efficient than a liner voltage regulator. Any 2A-rated DC-DC c
 <img src="http://ph-live-01.slatic.net/p/4000mah-li-ion-18650-battery-set-of-4-blue-8540-1742001-1-product.jpg" width="256">
 <img src="http://www.myrccorner.com.my/image/cache/data/ttan/SKU139221_4-500x500-228x228.jpg" width="180">
 
+Cool, those batteries voltage is generally in the range of 3.7V - 4.2V (3.7V nominal and 4.2V when charging).
+
 ### Diode
 
 <img src="http://uk.rs-online.com/largeimages/R8430709-01.jpg" width="256">
