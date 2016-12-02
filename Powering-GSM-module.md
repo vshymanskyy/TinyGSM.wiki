@@ -3,9 +3,9 @@ For example this cheap SIM800L module:
 <img src="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/6015435279/original/blob1455097079862.png" width="256">
 ```
 Operating Voltage - 3.6V to 4.2V
-Operating Current - up to 2A 
+Operating Current - up to 2A
 ```
-Since we don't get standard voltage regulators at this voltage, we need to use adjustable voltage regulators.  
+Since we don't get standard voltage regulators at this voltage, we need to use adjustable voltage regulators.
 Here are some options to correctly power your GSM module.
 
 ### Liner voltage regulators
