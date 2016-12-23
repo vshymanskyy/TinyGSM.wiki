@@ -34,8 +34,10 @@ Cool, those batteries voltage is generally in the range of 3.7V - 4.2V (3.7V nom
 
 With a 5V power supply, we can use a 1N4007 diode, as it has a 0.7V drop.
 
-### Lab Power Supply
+### Lab PSU (Power Supply)
 
 <img src="https://images-na.ssl-images-amazon.com/images/I/514hEOQXZAL._SX342_.jpg" width="256">
 
-No comments. Just use it, if you have one.
+If you use a bench power supply, never turn it off/on when it’s still connected to your board.  
+The PSU’s output is very unstable when it’s being turned on/off, and that can destroy your modem.  
+First turn on the supply, when it has settled to the desired voltage, connect the modem. To turn off the supply, first disconnect the modem, then turn off the power supply.
