@@ -8,6 +8,9 @@ Operating Current - up to 2A
 Since we don't get standard voltage regulators at this voltage, we need to use adjustable voltage regulators.
 Here are some options to correctly power your GSM module.
 
+**WARNING:**  
+One should be very careful to not to disconnect the `GND` before the `VCC` and always connect `GND` before `VCC`. Otherwise it can use the low voltage serial pins as ground and can destroy the module instantly.
+
 ### Liner voltage regulators
 
 <img src="http://www.daycounter.com/Calculators/VoltageRegulator.gif" width="256">
