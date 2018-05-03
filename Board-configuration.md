@@ -1,7 +1,7 @@
 
 ## Arduino MKR GSM 1400
 
-GSM 1400 board defines `SerialGSM` serial and `GSM_DTR`, `GSM_RESETN` pins that are used to control the GSM module:
+**GSM 1400** board defines `SerialGSM` serial and `GSM_DTR`, `GSM_RESETN` pins that are used to control the GSM module:
 
 ```cpp
 #define SerialAT SerialGSM
@@ -24,7 +24,7 @@ void setup() {
 
 ## Industruino GSM / GPRS Module
 
-Industruino GSM allows selecting `Serial1` or `Serial` with an on-board jumper. Pin `6` is used to turn it on and off.
+**Industruino GSM** allows selecting `Serial1` or `Serial` with an on-board jumper. Pin `6` is used to turn it on and off.
 
 ```cpp
 // Select Serial1 or Serial depending on your module configuration
@@ -44,7 +44,7 @@ void setup() {
 
 ## Hologram Dash
 
-Hologram Dash communicates with the GSM module via [System microcontroller](https://hologram.io/docs/reference/dash/datasheet/). Interestingly, it supports the `Passthrough` mode, that allows communicating with the GSM module directly:
+**Hologram Dash** communicates with the GSM module via [System microcontroller](https://hologram.io/docs/reference/dash/datasheet/). Interestingly, it supports the `Passthrough` mode, that allows communicating with the GSM module directly:
 
 ```cpp
 #define SerialAT SerialSystem
