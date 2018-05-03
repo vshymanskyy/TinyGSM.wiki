@@ -1,4 +1,8 @@
 
+Some modules require setting up pins correctly, configuring the on-board peripherals and/or triggering the module to turn it on. Here is a list of some popular GSM modules.
+
+**P.S.** If you want to add more modules here, please [open an issue](https://github.com/vshymanskyy/TinyGSM/issues) and specify all the needed information.
+
 ## Arduino MKR GSM 1400
 
 <img src="https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00018_front_1.jpg" width="480">
