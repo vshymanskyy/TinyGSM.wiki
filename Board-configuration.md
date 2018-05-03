@@ -56,6 +56,7 @@ void setup() {
 
 <img src="https://www.elecrow.com/wiki/images/thumb/c/cc/32U4_with_GSM_GPS.jpg/400px-32U4_with_GSM_GPS.jpg" >
 
+Board configuration is taken directly from [documentation](https://www.elecrow.com/wiki/index.php?title=32u4_with_A7_GPRS/GSM):
 ```cpp
 #define TINY_GSM_MODEM_A7
 #include <TinyGsmClient.h>
