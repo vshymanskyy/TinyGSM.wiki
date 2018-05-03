@@ -26,12 +26,24 @@ void setup() {
 #define SerialAT Serial1
 ...
 void setup() {
-  SerialAT.begin(115200);
   ...
+  SerialAT.begin(115200);
+
   // Turn on modem with 1 second pulse on D6
   pinMode(6, OUTPUT);
   digitalWrite(6, HIGH);
   delay(1000);
   digitalWrite(6, LOW);
+}
+```
+
+## Hologram Dash
+
+```cpp
+#define SerialAT SerialSystem
+...
+void setup() {
+  ...
+  HologramCloud.enterPassthrough();
 }
 ```
