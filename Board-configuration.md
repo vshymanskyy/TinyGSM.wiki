@@ -1,6 +1,6 @@
 
 Some modules require setting up pins correctly, configuring the on-board peripherals and/or triggering the module to turn it on. Here is a list of some popular GSM modules.  
-If your board is missing, please refer to documentation (provided by the manufacturer).
+**If your board is missing and you have problems connecting, please refer to documentation (provided by the manufacturer).**
 
 **P.S.** If you want to add more modules here, please [open an issue](https://github.com/vshymanskyy/TinyGSM/issues) and specify all the needed information.
 
