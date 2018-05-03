@@ -1,9 +1,14 @@
 
 ## Arduino MKR GSM 1400
 
+<img src="https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00018_front_1.jpg" width="480">
+
 **GSM 1400** board defines `SerialGSM` serial and `GSM_DTR`, `GSM_RESETN` pins that are used to control the GSM module:
 
 ```cpp
+#define TINY_GSM_MODEM_UBLOX
+#include <TinyGsmClient.h>
+
 #define SerialAT SerialGSM
 ...
 void setup() {
@@ -24,9 +29,14 @@ void setup() {
 
 ## Industruino GSM / GPRS Module
 
+<img src="https://industruino.com/website/image/ir.attachment/8241_f2c2f12/datas" width="480">
+
 **Industruino GSM** allows selecting `Serial1` or `Serial` with an on-board jumper. Pin `6` is used to turn it on and off.
 
 ```cpp
+#define TINY_GSM_MODEM_SIM800
+#include <TinyGsmClient.h>
+
 // Select Serial1 or Serial depending on your module configuration
 #define SerialAT Serial1
 ...
@@ -42,16 +52,49 @@ void setup() {
 }
 ```
 
+## Elecrow 32u4 with A7 GPRS/GSM
+
+<img src="https://www.elecrow.com/wiki/images/thumb/c/cc/32U4_with_GSM_GPS.jpg/400px-32U4_with_GSM_GPS.jpg" >
+
+```cpp
+#define TINY_GSM_MODEM_A7
+#include <TinyGsmClient.h>
+
+#define SerialAT Serial1
+...
+void setup() {
+  ...
+  SerialAT.begin(115200);
+
+  // Set up the GSM module
+  pinMode(4, OUTPUT);
+  pinMode(5, OUTPUT);
+  pinMode(8,OUTPUT);
+  digitalWrite(5, HIGH);
+  digitalWrite(4, LOW);
+  digitalWrite(8, LOW);
+  delay(2000);
+  digitalWrite(8, HIGH);
+  delay(3000);
+}
+```
+
 ## Hologram Dash
+
+<img src="https://e359b5dd3b395974d145-1ed2211cec421c6d603591ff5fcbd140.ssl.cf5.rackcdn.com/images/dash-hero.png" width="480">
 
 **Hologram Dash** communicates with the GSM module via [System microcontroller](https://hologram.io/docs/reference/dash/datasheet/). Interestingly, it supports the `Passthrough` mode, that allows communicating with the GSM module directly:
 
 ```cpp
+#define TINY_GSM_MODEM_UBLOX
+#include <TinyGsmClient.h>
+
 #define SerialAT SerialSystem
 ...
 void setup() {
   ...
   // Set up Passthrough
   HologramCloud.enterPassthrough();
+  delay(1000);
 }
 ```
