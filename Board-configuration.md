@@ -94,12 +94,12 @@ void setup() {
 #define SerialAT SerialSystem
 ...
 
-TinyGsm myModem(SerialAT);
+TinyGsm myModem(SerialAT);  // Can't call it just 'modem', results in a name clash
 
 void setup() {
   ...
   // Set up Passthrough
-  HologramCloud.enterPassthrough();
+  HologramCloud.enterPassthrough();  // No need to select the baud rate, etc.
   delay(1000);
 }
 ```
