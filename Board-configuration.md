@@ -84,8 +84,8 @@ void setup() {
 
 <img src="https://e359b5dd3b395974d145-1ed2211cec421c6d603591ff5fcbd140.ssl.cf5.rackcdn.com/images/dash-hero.png" width="360">
 
-**Hologram Dash** communicates with the GSM module via [System microcontroller](https://hologram.io/docs/reference/dash/datasheet/). Interestingly, it supports the `Passthrough` mode, that allows communicating with the GSM module directly.  
-***Note***: This was tested with a 3rd party SIM only.
+**Hologram Dash** communicates with the GSM module via [System microcontroller](https://hologram.io/docs/reference/dash/datasheet/). Interestingly, it supports the `Passthrough` mode, that allows communicating with the GSM module directly. The only small issue is that the `modem` variable is already occupied by the core library, just pick another name for your modem, like `myModem`.  
+**Note**: This was tested with a 3rd party SIM only.
 
 ```cpp
 #define TINY_GSM_MODEM_UBLOX
@@ -93,6 +93,9 @@ void setup() {
 
 #define SerialAT SerialSystem
 ...
+
+TinyGsm myModem(SerialAT);
+
 void setup() {
   ...
   // Set up Passthrough
