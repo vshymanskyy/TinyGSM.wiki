@@ -82,7 +82,7 @@ void setup() {
 
 ## Hologram Dash
 
-<img src="https://e359b5dd3b395974d145-1ed2211cec421c6d603591ff5fcbd140.ssl.cf5.rackcdn.com/images/dash-hero.png" width="400">
+<img src="https://e359b5dd3b395974d145-1ed2211cec421c6d603591ff5fcbd140.ssl.cf5.rackcdn.com/images/dash-hero.png" width="360">
 
 **Hologram Dash** communicates with the GSM module via [System microcontroller](https://hologram.io/docs/reference/dash/datasheet/). Interestingly, it supports the `Passthrough` mode, that allows communicating with the GSM module directly.  
 ***Note***: This was tested with a 3rd party SIM only.
