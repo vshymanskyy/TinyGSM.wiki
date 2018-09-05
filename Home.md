@@ -5,3 +5,4 @@ A small Arduino library for GSM modules, that just works.
 
 ### Topics:
 [Powering GSM module](Powering-GSM-module)
+[Board configuration examples](Board-configuration)
