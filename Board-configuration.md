@@ -75,7 +75,7 @@ void setup() {
   // Set up the GSM module
   pinMode(4, OUTPUT);
   pinMode(5, OUTPUT);
-  pinMode(8,OUTPUT);
+  pinMode(8, OUTPUT);
   digitalWrite(5, HIGH);
   digitalWrite(4, LOW);
   digitalWrite(8, LOW);
@@ -106,5 +106,32 @@ void setup() {
   // Set up Passthrough
   HologramCloud.enterPassthrough();  // No need to select the baud rate, etc.
   delay(1000);
+}
+```
+
+## TTGO T-Call SIM800
+
+<img src="https://github.com/Xinyuan-LilyGO/TTGO-T-Call/raw/master/datasheet/board.jpg" width="360">
+
+Board configuration is taken directly from [documentation](https://github.com/Xinyuan-LilyGO/TTGO-T-Call):
+```cpp
+#define TINY_GSM_MODEM_SIM800
+#include <TinyGsmClient.h>
+
+#define SerialAT Serial2
+...
+void setup() {
+  ...
+  SerialAT.begin(115200, SERIAL_8N1, 26, 27);
+
+  // Set up the GSM module
+  pinMode(4, OUTPUT);
+  pinMode(5, OUTPUT);
+
+  digitalWrite(4, LOW);
+  digitalWrite(5, HIGH);
+
+  delay(2000);
+  ...
 }
 ```
