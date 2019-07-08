@@ -6,7 +6,7 @@ Some modules require setting up pins correctly, configuring on-board peripherals
 
 ## Arduino MKR GSM 1400
 
-<img src="https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00018_front_1.jpg" width="480">
+<img src="https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/b/abx00018_front_1.jpg" width="360">
 
 **GSM 1400** board defines `SerialGSM` serial and `GSM_DTR`, `GSM_RESETN` pins that are used to control the GSM module:
 
