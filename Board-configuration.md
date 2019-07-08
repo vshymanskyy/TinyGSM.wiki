@@ -29,6 +29,8 @@ void setup() {
   digitalWrite(GSM_RESETN, HIGH);
   delay(100);
   digitalWrite(GSM_RESETN, LOW);
+  ...
+
 }
 ```
 
@@ -54,6 +56,7 @@ void setup() {
   digitalWrite(6, HIGH);
   delay(1000);
   digitalWrite(6, LOW);
+  ...
 }
 ```
 
@@ -82,6 +85,7 @@ void setup() {
   delay(2000);
   digitalWrite(8, HIGH);
   delay(3000);
+  ...
 }
 ```
 
@@ -106,6 +110,7 @@ void setup() {
   // Set up Passthrough
   HologramCloud.enterPassthrough();  // No need to select the baud rate, etc.
   delay(1000);
+  ...
 }
 ```
 
