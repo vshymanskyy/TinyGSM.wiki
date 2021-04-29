@@ -1,5 +1,5 @@
 
-Some modules require setting up pins correctly, configuring on-board peripherals and/or triggering the module to turn it on. Here is a list of some popular GSM modules.  
+Some modules require setting up pins correctly, configuring on-board peripherals and/or triggering the module to turn it on. Here is a list of some popular GSM modules.
 **If your board is missing and you have problems connecting, please refer to documentation (provided by the manufacturer).**
 
 **P.S.** If you want to add more modules here, please [open an issue](https://github.com/vshymanskyy/TinyGSM/issues) and specify all the needed information.
@@ -45,7 +45,9 @@ void setup() {
 #include <TinyGsmClient.h>
 
 // Select Serial1 or Serial depending on your module configuration
+#ifndef __AVR_ATmega328P__
 #define SerialAT Serial1
+#endif
 ...
 void setup() {
   ...
@@ -69,7 +71,9 @@ Board configuration is taken directly from [documentation](https://www.elecrow.c
 #define TINY_GSM_MODEM_A7
 #include <TinyGsmClient.h>
 
+#ifndef __AVR_ATmega328P__
 #define SerialAT Serial1
+#endif
 ...
 void setup() {
   ...
@@ -93,7 +97,7 @@ void setup() {
 
 <img src="https://e359b5dd3b395974d145-1ed2211cec421c6d603591ff5fcbd140.ssl.cf5.rackcdn.com/images/dash-hero.png" width="360">
 
-**Hologram Dash** communicates with the GSM module via [System microcontroller](https://hologram.io/docs/reference/dash/datasheet/). Interestingly, it supports the `Passthrough` mode, that allows communicating with the GSM module directly. The only small issue is that the `modem` variable is already occupied by the core library, just pick another name for your modem, like `myModem`.  
+**Hologram Dash** communicates with the GSM module via [System microcontroller](https://hologram.io/docs/reference/dash/datasheet/). Interestingly, it supports the `Passthrough` mode, that allows communicating with the GSM module directly. The only small issue is that the `modem` variable is already occupied by the core library, just pick another name for your modem, like `myModem`.
 **Note**: This was tested with a 3rd party SIM only.
 
 ```cpp
