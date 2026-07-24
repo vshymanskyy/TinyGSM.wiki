@@ -1,3 +1,4 @@
+# Special Board Configurations
 
 Some modules require setting up pins correctly, configuring on-board peripherals and/or triggering the module to turn it on. Here is a list of some popular GSM modules.
 **If your board is missing and you have problems connecting, please refer to documentation (provided by the manufacturer).**
@@ -67,6 +68,7 @@ void setup() {
 <img src="https://www.elecrow.com/wiki/images/thumb/c/cc/32U4_with_GSM_GPS.jpg/400px-32U4_with_GSM_GPS.jpg" >
 
 Board configuration is taken directly from [documentation](https://www.elecrow.com/wiki/index.php?title=32u4_with_A7_GPRS/GSM):
+
 ```cpp
 #define TINY_GSM_MODEM_A7
 #include <TinyGsmClient.h>
@@ -123,6 +125,7 @@ void setup() {
 <img src="https://github.com/Xinyuan-LilyGO/TTGO-T-Call/raw/master/datasheet/board.jpg" width="360">
 
 Board configuration is taken directly from [documentation](https://github.com/Xinyuan-LilyGO/TTGO-T-Call):
+
 ```cpp
 #define TINY_GSM_MODEM_SIM800
 #include <TinyGsmClient.h>
