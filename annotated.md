@@ -1,0 +1,123 @@
+---
+title: Classes
+summary: Class Index
+---
+- [GsmClient](classes/class_gsm_client.md) — The TCP client class.
+- [GsmSecureClient](classes/class_gsm_secure_client.md)
+- [TinyGsmA6](classes/class_tiny_gsm_a6.md) — [TinyGsmA6](class_tiny_gsm_a6.md) is a class for controlling the Ai-Thinker A6 and A7 GSM/GPRS module.
+  - [GsmClientA6](classes/class_tiny_gsm_a6_1_1_gsm_client_a6.md) — Inner client.
+- [TinyGsmA6ModemConfig](classes/struct_tiny_gsm_a6_modem_config.md) — Basic modem configurations for the A6 and A7 modems.
+- [TinyGsmA6TcpConfig](classes/struct_tiny_gsm_a6_tcp_config.md) — TCP behavior and limits for the A6 and A7 modems.
+- [TinyGsmA7672X](classes/class_tiny_gsm_a7672_x.md) — Class for the SIMCom A7672X modem, which is a 4G LTE Cat-M1/NB-IoT modem with GPS and SSL support.
+  - [GsmClientA7672X](classes/class_tiny_gsm_a7672_x_1_1_gsm_client_a7672_x.md) — Inner client.
+    - [TinyGsmA7672X::GsmClientSecureA7672X](classes/class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md) — Inner secure client.
+- [TinyGsmA7672XModemConfig](classes/struct_tiny_gsm_a7672_x_modem_config.md) — Basic modem configurations for SIMCom A7672 modules.
+- [TinyGsmA7672XTcpConfig](classes/struct_tiny_gsm_a7672_x_tcp_config.md) — TCP behavior and limits for SIMCom A7672 modules.
+- [TinyGsmBattery](classes/class_tiny_gsm_battery.md) — The CRTP parent class for battery functions.
+- [TinyGsmBG96](classes/class_tiny_gsm_b_g96.md) — Class for the Quectel BG96 and BG95.
+  - [GsmClientBG96](classes/class_tiny_gsm_b_g96_1_1_gsm_client_b_g96.md) — Inner client.
+    - [TinyGsmBG96::GsmClientSecureBG96](classes/class_tiny_gsm_b_g96_1_1_gsm_client_secure_b_g96.md) — Inner secure client.
+- [TinyGsmBG96ModemConfig](classes/struct_tiny_gsm_b_g96_modem_config.md) — Basic modem configurations for Quectel BG96 and BG95.
+- [TinyGsmBG96TcpConfig](classes/struct_tiny_gsm_b_g96_tcp_config.md) — TCP behavior and limits for Quectel BG96 and BG95.
+- [TinyGsmBluetooth](classes/class_tiny_gsm_bluetooth.md) — The CRTP parent class for Bluetooth functions.
+- [TinyGsmCalling](classes/class_tiny_gsm_calling.md) — The CRTP parent class for voice and DTMF calling functions.
+- [TinyGsmESP32](classes/class_tiny_gsm_e_s_p32.md) — Class for the Espressif ESP32 modem, which is a Wi-Fi module with SSL support.
+  - [GsmClientESP32](classes/class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md) — Inner client.
+    - [TinyGsmESP32::GsmClientSecureESP32](classes/class_tiny_gsm_e_s_p32_1_1_gsm_client_secure_e_s_p32.md) — Inner secure client.
+- [TinyGsmESP32ModemConfig](classes/struct_tiny_gsm_e_s_p32_modem_config.md) — Basic modem configurations for the ESP32.
+- [TinyGsmESP32TcpConfig](classes/struct_tiny_gsm_e_s_p32_tcp_config.md) — TCP behavior and limits for the ESP32.
+- [TinyGsmESP8266](classes/class_tiny_gsm_e_s_p8266.md) — Class for the Espressif ESP8266 modem, which is a Wi-Fi module with SSL support.
+  - [GsmClientESP8266](classes/class_tiny_gsm_e_s_p8266_1_1_gsm_client_e_s_p8266.md) — Inner client.
+    - [TinyGsmESP8266::GsmClientSecureESP8266](classes/class_tiny_gsm_e_s_p8266_1_1_gsm_client_secure_e_s_p8266.md) — Inner secure client.
+- [TinyGsmESP8266ModemConfig](classes/struct_tiny_gsm_e_s_p8266_modem_config.md) — Basic modem configurations for the ESP8266.
+- [TinyGsmESP8266NonOS](classes/class_tiny_gsm_e_s_p8266_non_o_s.md) — Class for the Espressif ESP8266 modem, which is a Wi-Fi module with SSL support.
+  - [GsmClientESP8266NonOS](classes/class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.md) — Inner client.
+    - [TinyGsmESP8266NonOS::GsmClientSecureESP8266NonOS](classes/class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.md) — Inner secure client.
+- [TinyGsmESP8266NonOSModemConfig](classes/struct_tiny_gsm_e_s_p8266_non_o_s_modem_config.md) — Basic modem configurations for the ESP8266 (NonOS).
+- [TinyGsmESP8266NonOSTcpConfig](classes/struct_tiny_gsm_e_s_p8266_non_o_s_tcp_config.md) — TCP behavior and limits for the ESP8266 (NonOS) AT version.
+- [TinyGsmESP8266TcpConfig](classes/struct_tiny_gsm_e_s_p8266_tcp_config.md) — TCP behavior and limits for the ESP8266.
+- [TinyGsmEspressif](classes/class_tiny_gsm_espressif.md) — Parent class for the Espressif ESP8266 and ESP32 modules.
+- [TinyGsmGPRS](classes/class_tiny_gsm_g_p_r_s.md) — The CRTP parent class for GPRS functions.
+- [TinyGsmGPS](classes/class_tiny_gsm_g_p_s.md) — The CRTP parent class for GPS functions.
+- [TinyGsmGSMLocation](classes/class_tiny_gsm_g_s_m_location.md) — The CRTP parent class for GSM location functions.
+- [TinyGsmM590](classes/class_tiny_gsm_m590.md) — Class for the Neoway M590.
+  - [GsmClientM590](classes/class_tiny_gsm_m590_1_1_gsm_client_m590.md) — Inner client.
+- [TinyGsmM590ModemConfig](classes/struct_tiny_gsm_m590_modem_config.md) — Basic modem configurations for the Neoway M590.
+- [TinyGsmM590TcpConfig](classes/struct_tiny_gsm_m590_tcp_config.md) — TCP behavior and limits for the Neoway M590.
+- [TinyGsmM95](classes/class_tiny_gsm_m95.md) — Class for the Quectel M95.
+  - [GsmClientM95](classes/class_tiny_gsm_m95_1_1_gsm_client_m95.md) — Inner client.
+- [TinyGsmM95ModemConfig](classes/struct_tiny_gsm_m95_modem_config.md) — Basic modem configurations for the Quectel M95.
+- [TinyGsmM95TcpConfig](classes/struct_tiny_gsm_m95_tcp_config.md) — TCP behavior and limits for the Quectel M95.
+- [TinyGsmMC60](classes/class_tiny_gsm_m_c60.md) — Class for the Quectel MC60.
+  - [GsmClientMC60](classes/class_tiny_gsm_m_c60_1_1_gsm_client_m_c60.md) — Inner client.
+- [TinyGsmMC60ModemConfig](classes/struct_tiny_gsm_m_c60_modem_config.md) — Basic modem configurations for the Quectel MC60 and MC60E.
+- [TinyGsmMC60TcpConfig](classes/struct_tiny_gsm_m_c60_tcp_config.md) — TCP behavior and limits for the Quectel MC60 and MC60E.
+- [TinyGsmModem](classes/class_tiny_gsm_modem.md) — The CRTP parent class for basic modem functions.
+- [TinyGsmModemConfigPreset](classes/struct_tiny_gsm_modem_config_preset.md) — Template class for modem config traits.
+- [TinyGsmNTP](classes/class_tiny_gsm_n_t_p.md) — The CRTP parent class for network time protocol (NTP) configuration and synchronization functions.
+- [TinyGsmSaraR4](classes/class_tiny_gsm_sara_r4.md) — Class for the u-blox SARA-R4.
+  - [GsmClientSaraR4](classes/class_tiny_gsm_sara_r4_1_1_gsm_client_sara_r4.md) — Inner client.
+    - [TinyGsmSaraR4::GsmClientSecureSaraR4](classes/class_tiny_gsm_sara_r4_1_1_gsm_client_secure_sara_r4.md) — Inner secure client.
+- [TinyGsmSaraR4ModemConfig](classes/struct_tiny_gsm_sara_r4_modem_config.md) — Basic modem configurations for the u-blox SARA-R4.
+- [TinyGsmSaraR4TcpConfig](classes/struct_tiny_gsm_sara_r4_tcp_config.md) — TCP behavior and limits for the u-blox SARA-R4.
+- [TinyGsmSaraR5](classes/class_tiny_gsm_sara_r5.md) — Class for the u-blox SARA-R5.
+  - [GsmClientSaraR5](classes/class_tiny_gsm_sara_r5_1_1_gsm_client_sara_r5.md) — Inner client.
+    - [TinyGsmSaraR5::GsmClientSecureSaraR5](classes/class_tiny_gsm_sara_r5_1_1_gsm_client_secure_sara_r5.md) — Inner secure client.
+- [TinyGsmSaraR5ModemConfig](classes/struct_tiny_gsm_sara_r5_modem_config.md) — Basic modem configurations for the SARA-R5.
+- [TinyGsmSaraR5TcpConfig](classes/struct_tiny_gsm_sara_r5_tcp_config.md) — TCP behavior and limits for the SARA-R5.
+- [TinyGsmSequansMonarch](classes/class_tiny_gsm_sequans_monarch.md) — Class for the Sequans Monarch.
+  - [GsmClientSequansMonarch](classes/class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.md) — Inner client.
+    - [TinyGsmSequansMonarch::GsmClientSecureSequansMonarch](classes/class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.md) — Inner secure client.
+- [TinyGsmSequansMonarchModemConfig](classes/struct_tiny_gsm_sequans_monarch_modem_config.md) — Basic modem configurations for the Sequans Monarch.
+- [TinyGsmSequansMonarchTcpConfig](classes/struct_tiny_gsm_sequans_monarch_tcp_config.md) — TCP behavior and limits for the Sequans Monarch.
+- [TinyGsmSim5360](classes/class_tiny_gsm_sim5360.md) — Class for the SIMCOM SIM5360, SIM5300, SIM5320, and SIM7100.
+  - [GsmClientSim5360](classes/class_tiny_gsm_sim5360_1_1_gsm_client_sim5360.md) — Inner client.
+- [TinyGsmSim5360ModemConfig](classes/struct_tiny_gsm_sim5360_modem_config.md) — Basic modem configurations for the SIMCom SIM5360 modem family.
+- [TinyGsmSim5360TcpConfig](classes/struct_tiny_gsm_sim5360_tcp_config.md) — TCP behavior and limits for the SIMCom SIM5360 modem family.
+- [TinyGsmSim7000](classes/class_tiny_gsm_sim7000.md) — Class for the SIMCOM SIM7000 using the TCP-IP toolkit.
+  - [GsmClientSim7000](classes/class_tiny_gsm_sim7000_1_1_gsm_client_sim7000.md) — Inner client.
+- [TinyGsmSim7000ModemConfig](classes/struct_tiny_gsm_sim7000_modem_config.md) — Basic modem configurations for the SIMCom SIM7000.
+- [TinyGsmSim7000SSL](classes/class_tiny_gsm_sim7000_s_s_l.md) — Class for the SIMCOM SIM7000 with SSL support using the SSL application.
+  - [GsmClientSim7000SSL](classes/class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_sim7000_s_s_l.md) — Inner client.
+    - [TinyGsmSim7000SSL::GsmClientSecureSim7000SSL](classes/class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_secure_sim7000_s_s_l.md) — Inner secure client.
+- [TinyGsmSim7000SSLModemConfig](classes/struct_tiny_gsm_sim7000_s_s_l_modem_config.md) — Basic modem configurations for the SIMCom SIM7000 (SSL toolkit).
+- [TinyGsmSim7000SSLTcpConfig](classes/struct_tiny_gsm_sim7000_s_s_l_tcp_config.md) — TCP behavior and limits for the SIMCom SIM7000 (SSL toolkit).
+- [TinyGsmSim7000TcpConfig](classes/struct_tiny_gsm_sim7000_tcp_config.md) — TCP behavior and limits for the SIMCom SIM7000.
+- [TinyGsmSim7080](classes/class_tiny_gsm_sim7080.md) — Class for the SIMCOM SIM7070, SIM7080, and SIM7090.
+  - [GsmClientSim7080](classes/class_tiny_gsm_sim7080_1_1_gsm_client_sim7080.md) — Inner client.
+    - [TinyGsmSim7080::GsmClientSecureSim7080](classes/class_tiny_gsm_sim7080_1_1_gsm_client_secure_sim7080.md) — Inner secure client.
+- [TinyGsmSim7080ModemConfig](classes/struct_tiny_gsm_sim7080_modem_config.md) — Basic modem configurations for the SIMCom SIM7080 modem family.
+- [TinyGsmSim7080TcpConfig](classes/struct_tiny_gsm_sim7080_tcp_config.md) — TCP behavior and limits for the SIMCom SIM7080 modem family.
+- [TinyGsmSim70xx](classes/class_tiny_gsm_sim70xx.md) — Parent class for the SIMCom SIM70xx family of modems.
+- [TinyGsmSim7600](classes/class_tiny_gsm_sim7600.md) — Class for the SIMCOM SIM7600, SIM7500, and SIM7800.
+  - [GsmClientSim7600](classes/class_tiny_gsm_sim7600_1_1_gsm_client_sim7600.md) — Inner client.
+    - [TinyGsmSim7600::GsmClientSecureSim7600](classes/class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md) — Inner secure client.
+- [TinyGsmSim7600ModemConfig](classes/struct_tiny_gsm_sim7600_modem_config.md) — Basic modem configurations for the SIMCom SIM7600 modem family.
+- [TinyGsmSim7600TcpConfig](classes/struct_tiny_gsm_sim7600_tcp_config.md) — TCP behavior and limits for the SIMCom SIM7600 modem family.
+- [TinyGsmSim800](classes/class_tiny_gsm_sim800.md) — Class for the SIMCOM SIM800 and SIM900 (with some limitations).
+  - [GsmClientSim800](classes/class_tiny_gsm_sim800_1_1_gsm_client_sim800.md) — Inner client.
+    - [TinyGsmSim800::GsmClientSecureSim800](classes/class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800.md) — Inner secure client.
+  - [TinyGsmSim808](classes/class_tiny_gsm_sim808.md) — Class for the SIMCOM SIM808 and SIM868, which extends the SIM800 with GPS and Bluetooth support.
+- [TinyGsmSim800ModemConfig](classes/struct_tiny_gsm_sim800_modem_config.md) — Basic modem configurations for SIMCom SIM800 variants.
+- [TinyGsmSim800TcpConfig](classes/struct_tiny_gsm_sim800_tcp_config.md) — TCP behavior and limits for SIMCom SIM800 variants.
+- [TinyGsmSMS](classes/class_tiny_gsm_s_m_s.md) — The CRTP parent class for Short Message Service (SMS) functions.
+- [TinyGsmSSL](classes/class_tiny_gsm_s_s_l.md) — The CRTP parent class for Secure Socket Layer (SSL) functions.
+- [TinyGsmTCP](classes/class_tiny_gsm_t_c_p.md) — The CRTP parent class for TCP functions of the modem.
+- [TinyGsmTcpConfigPreset](classes/struct_tiny_gsm_tcp_config_preset.md) — Template class for modem TCP config traits.
+- [TinyGsmTemperature](classes/class_tiny_gsm_temperature.md) — Provides temperature-related functions for the modem.
+- [TinyGsmTime](classes/class_tiny_gsm_time.md) — The CRTP parent class for time printing and retrieval functions.
+- [TinyGsmUBLOX](classes/class_tiny_gsm_u_b_l_o_x.md) — Class for the u-blox family of modems.
+  - [GsmClientUBLOX](classes/class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md) — Inner client.
+    - [TinyGsmUBLOX::GsmClientSecureUBLOX](classes/class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_secure_u_b_l_o_x.md) — Inner secure client.
+- [TinyGsmUBLOXModemConfig](classes/struct_tiny_gsm_u_b_l_o_x_modem_config.md) — Basic modem configurations for the UBLOX modem family.
+- [TinyGsmUBLOXTcpConfig](classes/struct_tiny_gsm_u_b_l_o_x_tcp_config.md) — TCP behavior and limits for the u-blox family.
+- [TinyGsmWifi](classes/class_tiny_gsm_wifi.md) — The CRTP parent class for WiFi functions.
+- [TinyGsmXBee](classes/class_tiny_gsm_x_bee.md) — Class for the Digi XBee family of modems.
+  - [GsmClientXBee](classes/class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md) — Inner client.
+    - [TinyGsmXBee::GsmClientSecureXBee](classes/class_tiny_gsm_x_bee_1_1_gsm_client_secure_x_bee.md) — Inner secure client.
+- [TinyGsmXBeeModemConfig](classes/struct_tiny_gsm_x_bee_modem_config.md) — Basic modem configurations for the Digi XBee and XBee3.
+- [TinyGsmXBeeTcpConfig](classes/struct_tiny_gsm_x_bee_tcp_config.md) — TCP behavior and limits for the Digi XBee and XBee3.
+
+-------------------------------
+
+Generated by [Doxygen](https://www.doxygen.nl) and [m.css](https://mcss.mosra.cz/) with templates from [doxybook2](https://github.com/matusnovak/doxybook2)
