@@ -4,7 +4,7 @@ title: SIMCom SIM7000
 
 # SIMCom SIM7000 (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom SIM70xx (SIM7000, SIM7070, SIM7080, SIM7090)](group__simcom__sim70xx.html)** **/** **[SIMCom SIM7000](group__simcom__sim7000.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom SIM70xx (SIM7000, SIM7070, SIM7080, SIM7090)](group__simcom__sim70xx.html)** **/** **[SIMCom SIM7000](group__simcom__sim7000.html)**
 
 Manufacturer: SIMCom. Models: SIM7000.
 

@@ -4,19 +4,19 @@ title: TinyGsmSequansMonarchModemConfig
 
 # TinyGsmSequansMonarchModemConfig (struct)
 
-**Module:** **[TinyGsmSequansMonarchModemConfig](struct_tiny_gsm_sequans_monarch_modem_config.html)** **/**
+**Module:** **[TinyGsmSequansMonarchModemConfig](struct_tiny_gsm_sequans_monarch_modem_config.html)**
 
 Basic modem configurations for the Sequans Monarch.
 
 `#include <src/TinyGsmClientSequansMonarch.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;MonarchRegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;MonarchRegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [MonarchRegStatus](../modules/group__sequans__monarch.md#gac1a8f0b0b73c7a34006033c557ebb511) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

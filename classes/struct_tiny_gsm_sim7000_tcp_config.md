@@ -4,13 +4,13 @@ title: TinyGsmSim7000TcpConfig
 
 # TinyGsmSim7000TcpConfig (struct)
 
-**Module:** **[TinyGsmSim7000TcpConfig](struct_tiny_gsm_sim7000_tcp_config.html)** **/**
+**Module:** **[TinyGsmSim7000TcpConfig](struct_tiny_gsm_sim7000_tcp_config.html)**
 
 TCP behavior and limits for the SIMCom SIM7000.
 
 `#include <src/TinyGsmClientSIM7000.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 8&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 8&gt;
 
 -------------------------------
 

@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::has_time
 
 # TinyGsmCapabilities::has_time (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_time](struct_tiny_gsm_capabilities_1_1has__time.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_time](struct_tiny_gsm_capabilities_1_1has__time.html)**
 
 Detect if a modem type has time/clock functions.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmTime&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmTime&lt;T&gt;, T&gt;
 
 -------------------------------
 

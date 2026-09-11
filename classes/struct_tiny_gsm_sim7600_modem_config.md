@@ -4,19 +4,19 @@ title: TinyGsmSim7600ModemConfig
 
 # TinyGsmSim7600ModemConfig (struct)
 
-**Module:** **[TinyGsmSim7600ModemConfig](struct_tiny_gsm_sim7600_modem_config.html)** **/**
+**Module:** **[TinyGsmSim7600ModemConfig](struct_tiny_gsm_sim7600_modem_config.html)**
 
 Basic modem configurations for the SIMCom SIM7600 modem family.
 
 `#include <src/TinyGsmClientSIM7600.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;Sim7600RegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;Sim7600RegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [Sim7600RegStatus](../modules/group__simcom__sim7600.md#ga8a75251b1d635980b09eaf7a4434ee0c) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

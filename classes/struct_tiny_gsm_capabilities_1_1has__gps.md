@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::has_gps
 
 # TinyGsmCapabilities::has_gps (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_gps](struct_tiny_gsm_capabilities_1_1has__gps.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_gps](struct_tiny_gsm_capabilities_1_1has__gps.html)**
 
 Detect if a modem type has GPS/GNSS support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmGPS&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmGPS&lt;T&gt;, T&gt;
 
 -------------------------------
 

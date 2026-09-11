@@ -4,7 +4,7 @@ title: u-blox SARA-R5
 
 # u-blox SARA-R5 (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[u-blox](group__group__ublox.html)** **/** **[u-blox SARA-R5](group__ublox__sara__r5.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[u-blox](group__group__ublox.html)** **/** **[u-blox SARA-R5](group__ublox__sara__r5.html)**
 
 Manufacturer: u-blox. Models: SARA-R5.
 
@@ -165,7 +165,7 @@ Manufacturer: u-blox. Models: SARA-R5.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [SaraR5RegStatus](#ga97de2b40b9a2e4ac1221ad8f9d512612) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4, REG_SMS_ONLY_HOME = 6, REG_SMS_ONLY_ROAMING = 7, REG_EMERGENCY_ONLY = 8, REG_NO_FALLBACK_LTE_HOME = 9, REG_NO_FALLBACK_LTE_ROAMING = 10,  } <br>Registration status. |
+| enum class | [SaraR5RegStatus](#ga97de2b40b9a2e4ac1221ad8f9d512612) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4, REG_SMS_ONLY_HOME = 6, REG_SMS_ONLY_ROAMING = 7, REG_EMERGENCY_ONLY = 8, REG_NO_FALLBACK_LTE_HOME = 9, REG_NO_FALLBACK_LTE_ROAMING = 10 } <br>Registration status. |
 ### SaraR5RegStatus
 <a id="ga97de2b40b9a2e4ac1221ad8f9d512612"></a>
 

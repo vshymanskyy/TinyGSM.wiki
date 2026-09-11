@@ -4,7 +4,7 @@ title: u-blox
 
 # u-blox (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[u-blox](group__group__ublox.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[u-blox](group__group__ublox.html)**
 
 Modules manufactured by [u-blox](https://www.u-blox.com/).
 

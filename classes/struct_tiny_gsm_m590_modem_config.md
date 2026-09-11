@@ -4,19 +4,19 @@ title: TinyGsmM590ModemConfig
 
 # TinyGsmM590ModemConfig (struct)
 
-**Module:** **[TinyGsmM590ModemConfig](struct_tiny_gsm_m590_modem_config.html)** **/**
+**Module:** **[TinyGsmM590ModemConfig](struct_tiny_gsm_m590_modem_config.html)**
 
 Basic modem configurations for the Neoway M590.
 
 `#include <src/TinyGsmClientM590.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;M590RegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;M590RegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [M590RegStatus](../modules/group__neoway__m590.md#ga0489bf124b54370a8518222912d9e6ea) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

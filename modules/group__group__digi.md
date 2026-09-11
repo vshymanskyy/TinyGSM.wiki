@@ -4,7 +4,7 @@ title: Digi
 
 # Digi (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Digi](group__group__digi.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Digi](group__group__digi.html)**
 
 Modules manufactured by [Digi](https://www.digi.com/).
 

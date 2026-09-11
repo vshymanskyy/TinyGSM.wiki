@@ -4,7 +4,7 @@ title: TinyGsmGPS
 
 # TinyGsmGPS (class)
 
-**Module:** **[TinyGsmGPS](class_tiny_gsm_g_p_s.html)** **/**
+**Module:** **[TinyGsmGPS](class_tiny_gsm_g_p_s.html)**
 
 The CRTP parent class for GPS functions.
 
@@ -19,13 +19,13 @@ The CRTP parent class for GPS functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[enableGPS](#a2e2ba379f9703e75cd9fcccbaa612b14)**() <br>Enable the GPS module. |
-|  | **[disableGPS](#a0a241f7bc6888f1f3029bf05a3eb7447)**() <br>Disable the GPS module. |
-|  | **[getGPSraw](#a72ee31b48c9c88b9e58e0990a49fc070)**() <br>Get the raw GPS data string. |
-|  | **[getGPS](#a74e228fb9ee58595c6d009a1cc1ed299)**( lat = ,  lon = ,  speed = 0,  alt = 0,  vsat = 0,  usat = 0,  accuracy = 0,  year = 0,  month = 0,  day = 0,  hour = 0,  minute = 0,  second = 0, ) <br>Get the GPS location data. |
-|  | **[getGPSTime](#a80b8c15b45600f4ea898ed3a6050c0d4)**( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = , ) <br>Get the time associated with the GPS data. |
-|  | **[setGNSSMode](#a06c014af9726e678f7ca075a7861b840)**( mode = ,  dpo = , ) <br>Set the GNSS mode. |
-|  | **[getGNSSMode](#a4890bbf0e624e696509d5fb196d50b3a)**() <br>Get the current GNSS mode. |
+| bool | **[enableGPS](#a2e2ba379f9703e75cd9fcccbaa612b14)**() <br>Enable the GPS module. |
+| bool | **[disableGPS](#a0a241f7bc6888f1f3029bf05a3eb7447)**() <br>Disable the GPS module. |
+| String | **[getGPSraw](#a72ee31b48c9c88b9e58e0990a49fc070)**() <br>Get the raw GPS data string. |
+| bool | **[getGPS](#a74e228fb9ee58595c6d009a1cc1ed299)**(float * lat, float * lon, float * speed = 0, float * alt = 0, int * vsat = 0, int * usat = 0, float * accuracy = 0, int * year = 0, int * month = 0, int * day = 0, int * hour = 0, int * minute = 0, int * second = 0) <br>Get the GPS location data. |
+| bool | **[getGPSTime](#a80b8c15b45600f4ea898ed3a6050c0d4)**(int * year, int * month, int * day, int * hour, int * minute, int * second) <br>Get the time associated with the GPS data. |
+| String | **[setGNSSMode](#a06c014af9726e678f7ca075a7861b840)**(uint8_t mode, bool dpo) <br>Set the GNSS mode. |
+| uint8_t | **[getGNSSMode](#a4890bbf0e624e696509d5fb196d50b3a)**() <br>Get the current GNSS mode. |
 
 ## Public Functions Documentation
 
@@ -37,7 +37,8 @@ The CRTP parent class for GPS functions.
 <a id="a2e2ba379f9703e75cd9fcccbaa612b14"></a>
 
 ```cpp
- enableGPS()
+bool enableGPS()
+
 ```
 
 
@@ -48,7 +49,8 @@ The CRTP parent class for GPS functions.
 <a id="a0a241f7bc6888f1f3029bf05a3eb7447"></a>
 
 ```cpp
- disableGPS()
+bool disableGPS()
+
 ```
 
 
@@ -59,7 +61,8 @@ The CRTP parent class for GPS functions.
 <a id="a72ee31b48c9c88b9e58e0990a49fc070"></a>
 
 ```cpp
- getGPSraw()
+String getGPSraw()
+
 ```
 
 
@@ -70,7 +73,8 @@ The CRTP parent class for GPS functions.
 <a id="a74e228fb9ee58595c6d009a1cc1ed299"></a>
 
 ```cpp
- getGPS( lat = ,  lon = ,  speed = 0,  alt = 0,  vsat = 0,  usat = 0,  accuracy = 0,  year = 0,  month = 0,  day = 0,  hour = 0,  minute = 0,  second = 0, )
+bool getGPS(float * lat, float * lon, float * speed = 0, float * alt = 0, int * vsat = 0, int * usat = 0, float * accuracy = 0, int * year = 0, int * month = 0, int * day = 0, int * hour = 0, int * minute = 0, int * second = 0)
+
 ```
 
 
@@ -95,7 +99,8 @@ The CRTP parent class for GPS functions.
 <a id="a80b8c15b45600f4ea898ed3a6050c0d4"></a>
 
 ```cpp
- getGPSTime( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = , )
+bool getGPSTime(int * year, int * month, int * day, int * hour, int * minute, int * second)
+
 ```
 
 
@@ -113,7 +118,8 @@ The CRTP parent class for GPS functions.
 <a id="a06c014af9726e678f7ca075a7861b840"></a>
 
 ```cpp
- setGNSSMode( mode = ,  dpo = , )
+String setGNSSMode(uint8_t mode, bool dpo)
+
 ```
 
 
@@ -127,7 +133,8 @@ The CRTP parent class for GPS functions.
 <a id="a4890bbf0e624e696509d5fb196d50b3a"></a>
 
 ```cpp
- getGNSSMode()
+uint8_t getGNSSMode()
+
 ```
 
 

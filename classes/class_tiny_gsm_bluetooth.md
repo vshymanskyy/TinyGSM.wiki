@@ -4,7 +4,7 @@ title: TinyGsmBluetooth
 
 # TinyGsmBluetooth (class)
 
-**Module:** **[TinyGsmBluetooth](class_tiny_gsm_bluetooth.html)** **/**
+**Module:** **[TinyGsmBluetooth](class_tiny_gsm_bluetooth.html)**
 
 The CRTP parent class for Bluetooth functions.
 
@@ -19,10 +19,10 @@ The CRTP parent class for Bluetooth functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[enableBluetooth](#a495ebed12f0fd5cda6c42190ee61d815)**() <br>Enable module Bluetooth. |
-|  | **[disableBluetooth](#add9a2820b23a6170fbf4e6e42b85f4b7)**() <br>Disable module Bluetooth. |
-|  | **[setBluetoothVisibility](#a38291783d84cf0f8eee11d07d147fd79)**( visible = , ) <br>Set the Bluetooth visibility. |
-|  | **[setBluetoothHostName](#a0be1bed0865059ee233c7aba5ea5073f)**( name = , ) <br>Set the Bluetooth host name. |
+| bool | **[enableBluetooth](#a495ebed12f0fd5cda6c42190ee61d815)**() <br>Enable module Bluetooth. |
+| bool | **[disableBluetooth](#add9a2820b23a6170fbf4e6e42b85f4b7)**() <br>Disable module Bluetooth. |
+| bool | **[setBluetoothVisibility](#a38291783d84cf0f8eee11d07d147fd79)**(bool visible) <br>Set the Bluetooth visibility. |
+| bool | **[setBluetoothHostName](#a0be1bed0865059ee233c7aba5ea5073f)**(const char * name) <br>Set the Bluetooth host name. |
 
 ## Public Functions Documentation
 
@@ -34,7 +34,8 @@ The CRTP parent class for Bluetooth functions.
 <a id="a495ebed12f0fd5cda6c42190ee61d815"></a>
 
 ```cpp
- enableBluetooth()
+bool enableBluetooth()
+
 ```
 
 
@@ -45,7 +46,8 @@ The CRTP parent class for Bluetooth functions.
 <a id="add9a2820b23a6170fbf4e6e42b85f4b7"></a>
 
 ```cpp
- disableBluetooth()
+bool disableBluetooth()
+
 ```
 
 
@@ -56,7 +58,8 @@ The CRTP parent class for Bluetooth functions.
 <a id="a38291783d84cf0f8eee11d07d147fd79"></a>
 
 ```cpp
- setBluetoothVisibility( visible = , )
+bool setBluetoothVisibility(bool visible)
+
 ```
 
 
@@ -69,7 +72,8 @@ The CRTP parent class for Bluetooth functions.
 <a id="a0be1bed0865059ee233c7aba5ea5073f"></a>
 
 ```cpp
- setBluetoothHostName( name = , )
+bool setBluetoothHostName(const char * name)
+
 ```
 
 

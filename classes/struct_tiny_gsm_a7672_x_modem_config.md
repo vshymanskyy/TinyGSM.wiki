@@ -4,19 +4,19 @@ title: TinyGsmA7672XModemConfig
 
 # TinyGsmA7672XModemConfig (struct)
 
-**Module:** **[TinyGsmA7672XModemConfig](struct_tiny_gsm_a7672_x_modem_config.html)** **/**
+**Module:** **[TinyGsmA7672XModemConfig](struct_tiny_gsm_a7672_x_modem_config.html)**
 
 Basic modem configurations for SIMCom A7672 modules.
 
 `#include <src/TinyGsmClientA7672x.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;A7672XRegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;A7672XRegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [A7672XRegStatus](../modules/group__simcom__a7672x.md#ga7297fafb2538f697749f583e85e5c018) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

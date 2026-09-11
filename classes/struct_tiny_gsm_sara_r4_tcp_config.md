@@ -4,7 +4,7 @@ title: TinyGsmSaraR4TcpConfig
 
 # TinyGsmSaraR4TcpConfig (struct)
 
-**Module:** **[TinyGsmSaraR4TcpConfig](struct_tiny_gsm_sara_r4_tcp_config.html)** **/**
+**Module:** **[TinyGsmSaraR4TcpConfig](struct_tiny_gsm_sara_r4_tcp_config.html)**
 
 TCP behavior and limits for the u-blox SARA-R4.
 
@@ -21,7 +21,7 @@ The send data command, USOWR, accepts up to 1024 bytes in "normal" and "binary e
 
 `#include <src/TinyGsmClientSaraR4.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Dynamic, 7, 1024, 120, 135&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Dynamic, 7, 1024, 120, 135&gt;
 
 -------------------------------
 

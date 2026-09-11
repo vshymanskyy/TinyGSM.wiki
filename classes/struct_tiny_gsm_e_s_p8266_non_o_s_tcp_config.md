@@ -4,7 +4,7 @@ title: TinyGsmESP8266NonOSTcpConfig
 
 # TinyGsmESP8266NonOSTcpConfig (struct)
 
-**Module:** **[TinyGsmESP8266NonOSTcpConfig](struct_tiny_gsm_e_s_p8266_non_o_s_tcp_config.html)** **/**
+**Module:** **[TinyGsmESP8266NonOSTcpConfig](struct_tiny_gsm_e_s_p8266_non_o_s_tcp_config.html)**
 
 TCP behavior and limits for the ESP8266 (NonOS) AT version.
 
@@ -17,7 +17,7 @@ The ESP8266 devices can receive 2048 bytes and send 1460 bytes at most in a sing
 
 `#include <src/TinyGsmClientESP8266NonOS.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::NoModemBuffer, TinyGsmTcpMuxMode::Static, 5, 1460, 75, 5&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::NoModemBuffer, TinyGsmTcpMuxMode::Static, 5, 1460, 75, 5&gt;
 
 -------------------------------
 

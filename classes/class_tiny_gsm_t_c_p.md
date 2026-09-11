@@ -4,7 +4,7 @@ title: TinyGsmTCP
 
 # TinyGsmTCP (class)
 
-**Module:** **[TinyGsmTCP](class_tiny_gsm_t_c_p.html)** **/**
+**Module:** **[TinyGsmTCP](class_tiny_gsm_t_c_p.html)**
 
 The CRTP parent class for TCP functions of the modem.
 
@@ -19,7 +19,7 @@ The CRTP parent class for TCP functions of the modem.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[maintain](#a35e2f8d26fd77dd0c217631b153d41bc)**() <br>Maintain the modem connection and check for incoming data. |
+| void | **[maintain](#a35e2f8d26fd77dd0c217631b153d41bc)**() <br>Maintain the modem connection and check for incoming data. |
 
 ## Public Functions Documentation
 
@@ -31,7 +31,8 @@ The CRTP parent class for TCP functions of the modem.
 <a id="a35e2f8d26fd77dd0c217631b153d41bc"></a>
 
 ```cpp
- maintain()
+void maintain()
+
 ```
 
 

@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::has_calling
 
 # TinyGsmCapabilities::has_calling (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_calling](struct_tiny_gsm_capabilities_1_1has__calling.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_calling](struct_tiny_gsm_capabilities_1_1has__calling.html)**
 
 Detect if a modem type has voice calling support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmCalling&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmCalling&lt;T&gt;, T&gt;
 
 -------------------------------
 

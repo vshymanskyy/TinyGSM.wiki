@@ -4,7 +4,7 @@ title: TinyGsmESP32TcpConfig
 
 # TinyGsmESP32TcpConfig (struct)
 
-**Module:** **[TinyGsmESP32TcpConfig](struct_tiny_gsm_e_s_p32_tcp_config.html)** **/**
+**Module:** **[TinyGsmESP32TcpConfig](struct_tiny_gsm_e_s_p32_tcp_config.html)**
 
 TCP behavior and limits for the ESP32.
 
@@ -17,7 +17,7 @@ The ESP32 devices can receive 8192 bytes and send 2920 bytes at most in one sing
 
 `#include <src/TinyGsmClientESP32.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 5, 2920, 75, 5&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 5, 2920, 75, 5&gt;
 
 -------------------------------
 

@@ -4,7 +4,7 @@ title: TinyGsmA7672XTcpConfig
 
 # TinyGsmA7672XTcpConfig (struct)
 
-**Module:** **[TinyGsmA7672XTcpConfig](struct_tiny_gsm_a7672_x_tcp_config.html)** **/**
+**Module:** **[TinyGsmA7672XTcpConfig](struct_tiny_gsm_a7672_x_tcp_config.html)**
 
 TCP behavior and limits for SIMCom A7672 modules.
 
@@ -19,7 +19,7 @@ The secure send data command, CCHSEND, can handle up to 2048 bytes of input, but
 
 `#include <src/TinyGsmClientA7672x.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 10&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 10&gt;
 
 -------------------------------
 

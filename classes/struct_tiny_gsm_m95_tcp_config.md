@@ -4,7 +4,7 @@ title: TinyGsmM95TcpConfig
 
 # TinyGsmM95TcpConfig (struct)
 
-**Module:** **[TinyGsmM95TcpConfig](struct_tiny_gsm_m95_tcp_config.html)** **/**
+**Module:** **[TinyGsmM95TcpConfig](struct_tiny_gsm_m95_tcp_config.html)**
 
 TCP behavior and limits for the Quectel M95.
 
@@ -13,7 +13,7 @@ The send data command, QISEND, accepts up to 1460 bytes of input.
 
 `#include <src/TinyGsmClientM95.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadNoCheck, TinyGsmTcpMuxMode::Static, 6, 1460, 75, 75&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadNoCheck, TinyGsmTcpMuxMode::Static, 6, 1460, 75, 75&gt;
 
 -------------------------------
 

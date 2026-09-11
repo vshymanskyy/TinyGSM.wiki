@@ -4,7 +4,7 @@ title: Ai-Thinker
 
 # Ai-Thinker (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Ai-Thinker](group__group__ai__thinker.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Ai-Thinker](group__group__ai__thinker.html)**
 
 Modules manufactured by [Ai-Thinker](https://www.ai-thinker.com/).
 

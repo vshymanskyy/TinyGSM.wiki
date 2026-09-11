@@ -4,7 +4,7 @@ title: TinyGsmTemperature
 
 # TinyGsmTemperature (class)
 
-**Module:** **[TinyGsmTemperature](class_tiny_gsm_temperature.html)** **/**
+**Module:** **[TinyGsmTemperature](class_tiny_gsm_temperature.html)**
 
 Provides temperature-related functions for the modem.
 
@@ -22,7 +22,7 @@ This class allows you to access the modem's temperature sensor and retrieve the 
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[getTemperature](#aab76cfbab3183877b3fa4f005cdbc394)**() <br>Get the modem chip temperature in degrees celsius. |
+| float | **[getTemperature](#aab76cfbab3183877b3fa4f005cdbc394)**() <br>Get the modem chip temperature in degrees celsius. |
 
 ## Public Functions Documentation
 
@@ -34,7 +34,8 @@ This class allows you to access the modem's temperature sensor and retrieve the 
 <a id="aab76cfbab3183877b3fa4f005cdbc394"></a>
 
 ```cpp
- getTemperature()
+float getTemperature()
+
 ```
 
 

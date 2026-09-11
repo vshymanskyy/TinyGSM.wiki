@@ -4,7 +4,7 @@ title: Ai-Thinker A6 and A7
 
 # Ai-Thinker A6 and A7 (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Ai-Thinker](group__group__ai__thinker.html)** **/** **[Ai-Thinker A6 and A7](group__aithinker__a6.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Ai-Thinker](group__group__ai__thinker.html)** **/** **[Ai-Thinker A6 and A7](group__aithinker__a6.html)**
 
 Manufacturer: Ai-Thinker. Models: A6, A7.
 
@@ -132,7 +132,7 @@ Manufacturer: Ai-Thinker. Models: A6, A7.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [A6RegStatus](#gae5416a7fef2067e15992a73692ee530f) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [A6RegStatus](#gae5416a7fef2067e15992a73692ee530f) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### A6RegStatus
 <a id="gae5416a7fef2067e15992a73692ee530f"></a>
 

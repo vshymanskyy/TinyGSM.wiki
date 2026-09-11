@@ -4,19 +4,19 @@ title: TinyGsmUBLOXModemConfig
 
 # TinyGsmUBLOXModemConfig (struct)
 
-**Module:** **[TinyGsmUBLOXModemConfig](struct_tiny_gsm_u_b_l_o_x_modem_config.html)** **/**
+**Module:** **[TinyGsmUBLOXModemConfig](struct_tiny_gsm_u_b_l_o_x_modem_config.html)**
 
 Basic modem configurations for the UBLOX modem family.
 
 `#include <src/TinyGsmClientUBLOX.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;UBLOXRegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;UBLOXRegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [UBLOXRegStatus](../modules/group__ublox__cellular.md#gaede97bdd2b4c6dc67f535f77ac99fee7) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

@@ -4,7 +4,7 @@ title: TinyGsmCapabilities::integral_constant
 
 # TinyGsmCapabilities::integral_constant (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[integral_constant](struct_tiny_gsm_capabilities_1_1integral__constant.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[integral_constant](struct_tiny_gsm_capabilities_1_1integral__constant.html)**
 
 Custom [integral_constant](struct_tiny_gsm_capabilities_1_1integral__constant.md) (like std::integral_constant).
 

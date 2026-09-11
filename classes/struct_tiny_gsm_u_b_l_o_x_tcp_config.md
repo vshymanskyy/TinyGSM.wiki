@@ -4,7 +4,7 @@ title: TinyGsmUBLOXTcpConfig
 
 # TinyGsmUBLOXTcpConfig (struct)
 
-**Module:** **[TinyGsmUBLOXTcpConfig](struct_tiny_gsm_u_b_l_o_x_tcp_config.html)** **/**
+**Module:** **[TinyGsmUBLOXTcpConfig](struct_tiny_gsm_u_b_l_o_x_tcp_config.html)**
 
 TCP behavior and limits for the u-blox family.
 
@@ -20,7 +20,7 @@ The send data command, USOWR, accepts up to 1024 bytes in "normal" and "binary e
 
 `#include <src/TinyGsmClientUBLOX.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Dynamic, 7, 1024, 120&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Dynamic, 7, 1024, 120&gt;
 
 -------------------------------
 

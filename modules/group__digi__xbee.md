@@ -4,7 +4,7 @@ title: Digi XBee and XBee3 cellular and WiFi modules
 
 # Digi XBee and XBee3 cellular and WiFi modules (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Digi](group__group__digi.html)** **/** **[Digi XBee and XBee3 cellular and WiFi modules](group__digi__xbee.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Digi](group__group__digi.html)** **/** **[Digi XBee and XBee3 cellular and WiFi modules](group__digi__xbee.html)**
 
 Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
 
@@ -164,8 +164,8 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [XBeeRegStatus](#gabb2f083476b151f9f987f4f13b490c61) { REG_OK = 0, REG_UNREGISTERED = 1, REG_SEARCHING = 2, REG_DENIED = 3, REG_UNKNOWN = 4,  } <br>Registration status. |
-| enum class  | [XBeeType](#ga500f7d35073f8590502262b80638047a) { XBEE_UNKNOWN = 0, XBEE_S6B_WIFI = 0x601, XBEE_LTE1_VZN = 0xB01, XBEE_3G = 0xB02, XBEE3_LTE1_ATT = 0xB06, XBEE3_LTEM_ATT = 0xB08, XBEE3_LTEM3 = 0xB0E,  } <br>The known types of XBees The values are responses to the HS command to get &quot;hardware series&quot;. |
+| enum class | [XBeeRegStatus](#gabb2f083476b151f9f987f4f13b490c61) { REG_OK = 0, REG_UNREGISTERED = 1, REG_SEARCHING = 2, REG_DENIED = 3, REG_UNKNOWN = 4 } <br>Registration status. |
+| enum class | [XBeeType](#ga500f7d35073f8590502262b80638047a) { XBEE_UNKNOWN = 0, XBEE_S6B_WIFI = 0x601, XBEE_LTE1_VZN = 0xB01, XBEE_3G = 0xB02, XBEE3_LTE1_ATT = 0xB06, XBEE3_LTEM_ATT = 0xB08, XBEE3_LTEM3 = 0xB0E } <br>The known types of XBees The values are responses to the HS command to get &quot;hardware series&quot;. |
 ### XBeeRegStatus
 <a id="gabb2f083476b151f9f987f4f13b490c61"></a>
 

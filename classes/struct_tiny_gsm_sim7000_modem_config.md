@@ -4,19 +4,19 @@ title: TinyGsmSim7000ModemConfig
 
 # TinyGsmSim7000ModemConfig (struct)
 
-**Module:** **[TinyGsmSim7000ModemConfig](struct_tiny_gsm_sim7000_modem_config.html)** **/**
+**Module:** **[TinyGsmSim7000ModemConfig](struct_tiny_gsm_sim7000_modem_config.html)**
 
 Basic modem configurations for the SIMCom SIM7000.
 
 `#include <src/TinyGsmClientSIM7000.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;Sim70xxRegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;Sim70xxRegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [Sim70xxRegStatus](../modules/group__simcom__sim70xx.md#ga1a1a4b2205048e9327b5df1468487481) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

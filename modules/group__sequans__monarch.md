@@ -4,7 +4,7 @@ title: Sequans Monarch
 
 # Sequans Monarch (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Sequans](group__group__sequans.html)** **/** **[Sequans Monarch](group__sequans__monarch.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Sequans](group__group__sequans.html)** **/** **[Sequans Monarch](group__sequans__monarch.html)**
 
 Manufacturer: Sequans. Models: Monarch.
 
@@ -147,7 +147,7 @@ Manufacturer: Sequans. Models: Monarch.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [MonarchRegStatus](#gac1a8f0b0b73c7a34006033c557ebb511) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [MonarchRegStatus](#gac1a8f0b0b73c7a34006033c557ebb511) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### MonarchRegStatus
 <a id="gac1a8f0b0b73c7a34006033c557ebb511"></a>
 

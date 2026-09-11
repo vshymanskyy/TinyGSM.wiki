@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::is_base_of
 
 # TinyGsmCapabilities::is_base_of (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[is_base_of](struct_tiny_gsm_capabilities_1_1is__base__of.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[is_base_of](struct_tiny_gsm_capabilities_1_1is__base__of.html)**
 
 Custom [is_base_of](struct_tiny_gsm_capabilities_1_1is__base__of.md) implementation (simplified) Tests if Base is a base class of Derived.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from integral_constant&lt;bool, is_base_of_impl&lt;Base, Derived&gt;::value&gt;, 
+Inherits from integral_constant&lt;bool, is_base_of_impl&lt;Base, Derived&gt;::value&gt;
 
 -------------------------------
 

@@ -4,7 +4,7 @@ title: TinyGsmSaraR5TcpConfig
 
 # TinyGsmSaraR5TcpConfig (struct)
 
-**Module:** **[TinyGsmSaraR5TcpConfig](struct_tiny_gsm_sara_r5_tcp_config.html)** **/**
+**Module:** **[TinyGsmSaraR5TcpConfig](struct_tiny_gsm_sara_r5_tcp_config.html)**
 
 TCP behavior and limits for the SARA-R5.
 
@@ -18,7 +18,7 @@ The send data command, USOWR, accepts up to 1024 bytes in "normal" and "binary e
 
 `#include <src/TinyGsmClientSaraR5.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Dynamic, 7, 1024, 120&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Dynamic, 7, 1024, 120&gt;
 
 -------------------------------
 

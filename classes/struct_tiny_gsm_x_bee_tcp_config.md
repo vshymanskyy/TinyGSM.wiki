@@ -4,7 +4,7 @@ title: TinyGsmXBeeTcpConfig
 
 # TinyGsmXBeeTcpConfig (struct)
 
-**Module:** **[TinyGsmXBeeTcpConfig](struct_tiny_gsm_x_bee_tcp_config.html)** **/**
+**Module:** **[TinyGsmXBeeTcpConfig](struct_tiny_gsm_x_bee_tcp_config.html)**
 
 TCP behavior and limits for the Digi XBee and XBee3.
 
@@ -13,7 +13,7 @@ Bee's do not support multiplexing in transparent/command mode. The much more com
 
 `#include <src/TinyGsmClientXBee.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::NoModemBuffer, TinyGsmTcpMuxMode::Static, 1, 1500, 75, 5&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::NoModemBuffer, TinyGsmTcpMuxMode::Static, 1, 1500, 75, 5&gt;
 
 -------------------------------
 

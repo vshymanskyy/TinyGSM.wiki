@@ -4,7 +4,7 @@ title: TinyGsmSim5360TcpConfig
 
 # TinyGsmSim5360TcpConfig (struct)
 
-**Module:** **[TinyGsmSim5360TcpConfig](struct_tiny_gsm_sim5360_tcp_config.html)** **/**
+**Module:** **[TinyGsmSim5360TcpConfig](struct_tiny_gsm_sim5360_tcp_config.html)**
 
 TCP behavior and limits for the SIMCom SIM5360 modem family.
 
@@ -13,7 +13,7 @@ The SIM5360 can send up to 1500 bytes at a time with AT+CIPSEND
 
 `#include <src/TinyGsmClientSIM5360.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 10, 1500, 15&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 10, 1500, 15&gt;
 
 -------------------------------
 

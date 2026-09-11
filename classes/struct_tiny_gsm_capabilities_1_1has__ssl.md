@@ -4,7 +4,7 @@ title: TinyGsmCapabilities::has_ssl
 
 # TinyGsmCapabilities::has_ssl (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_ssl](struct_tiny_gsm_capabilities_1_1has__ssl.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_ssl](struct_tiny_gsm_capabilities_1_1has__ssl.html)**
 
 Detect if a modem type has SSL/TLS support.
 
@@ -15,7 +15,7 @@ Detect if a modem type has SSL/TLS support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmSSL&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmSSL&lt;T&gt;, T&gt;
 
 -------------------------------
 

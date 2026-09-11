@@ -4,19 +4,19 @@ title: TinyGsmESP32ModemConfig
 
 # TinyGsmESP32ModemConfig (struct)
 
-**Module:** **[TinyGsmESP32ModemConfig](struct_tiny_gsm_e_s_p32_modem_config.html)** **/**
+**Module:** **[TinyGsmESP32ModemConfig](struct_tiny_gsm_e_s_p32_modem_config.html)**
 
 Basic modem configurations for the ESP32.
 
 `#include <src/TinyGsmClientESP32.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;ESP32RegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;ESP32RegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [ESP32RegStatus](../modules/group__espressif__esp32.md#gad66900239d14bfe89e92613a9c678db9) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

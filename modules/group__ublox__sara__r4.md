@@ -4,7 +4,7 @@ title: u-blox SARA-R4
 
 # u-blox SARA-R4 (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[u-blox](group__group__ublox.html)** **/** **[u-blox SARA-R4](group__ublox__sara__r4.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[u-blox](group__group__ublox.html)** **/** **[u-blox SARA-R4](group__ublox__sara__r4.html)**
 
 Manufacturer: u-blox. Models: SARA-R4.
 
@@ -163,7 +163,7 @@ Manufacturer: u-blox. Models: SARA-R4.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [SaraR4RegStatus](#gad44e05aaff0980f6c7e2c203a64e08da) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [SaraR4RegStatus](#gad44e05aaff0980f6c7e2c203a64e08da) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### SaraR4RegStatus
 <a id="gad44e05aaff0980f6c7e2c203a64e08da"></a>
 

@@ -4,7 +4,7 @@ title: TinyGsmTime
 
 # TinyGsmTime (class)
 
-**Module:** **[TinyGsmTime](class_tiny_gsm_time.html)** **/**
+**Module:** **[TinyGsmTime](class_tiny_gsm_time.html)**
 
 The CRTP parent class for time printing and retrieval functions.
 
@@ -19,10 +19,10 @@ The CRTP parent class for time printing and retrieval functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[getGSMDateTime](#adaaa4aba622ee5d874fcc2abc6109e84)**( format = , ) <br>Get the Date Time as a String. |
-|  | **[getNetworkTime](#a68d9baf6ba1f006441b3d71e5e058cdb)**( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = ,  timezone = , ) <br>Get the date and time as parts. |
-|  | **[getNetworkUTCTime](#ae8e03f2f8c124b8758383ac8c109bc9e)**( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = ,  timezone = , ) <br>Get the date and time as parts in UTC. |
-|  | **[getNetworkEpoch](#a96cf8b52cd88938c4211d17de826376e)**( epoch = <a href="_tiny_gsm_time_8tpp.html#a5addcc95a1822928505c18c8b9b9a277a15395d0642f86c5992abbca5e56e2b29" class="m-doc">TinyGSM_EpochStart::<wbr />UNIX</a>, ) <br>Get the Date/Time as an epoch value. |
+| String | **[getGSMDateTime](#adaaa4aba622ee5d874fcc2abc6109e84)**([TinyGSMDateTimeFormat](../files/_tiny_gsm_time_8tpp.md#a4d77a5e8d7107365e5ca6f8815ac5714) format) <br>Get the Date Time as a String. |
+| bool | **[getNetworkTime](#a68d9baf6ba1f006441b3d71e5e058cdb)**(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone) <br>Get the date and time as parts. |
+| bool | **[getNetworkUTCTime](#ae8e03f2f8c124b8758383ac8c109bc9e)**(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone) <br>Get the date and time as parts in UTC. |
+| uint32_t | **[getNetworkEpoch](#a96cf8b52cd88938c4211d17de826376e)**([TinyGSM_EpochStart](../files/_tiny_gsm_time_8tpp.md#a5addcc95a1822928505c18c8b9b9a277) epoch = <a href="_tiny_gsm_time_8tpp.html#a5addcc95a1822928505c18c8b9b9a277a15395d0642f86c5992abbca5e56e2b29" class="m-doc">TinyGSM_EpochStart::<wbr />UNIX</a>) <br>Get the Date/Time as an epoch value. |
 
 ## Public Functions Documentation
 
@@ -34,7 +34,8 @@ The CRTP parent class for time printing and retrieval functions.
 <a id="adaaa4aba622ee5d874fcc2abc6109e84"></a>
 
 ```cpp
- getGSMDateTime( format = , )
+String getGSMDateTime([TinyGSMDateTimeFormat](../files/_tiny_gsm_time_8tpp.md#a4d77a5e8d7107365e5ca6f8815ac5714) format)
+
 ```
 
 
@@ -47,7 +48,8 @@ The CRTP parent class for time printing and retrieval functions.
 <a id="a68d9baf6ba1f006441b3d71e5e058cdb"></a>
 
 ```cpp
- getNetworkTime( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = ,  timezone = , )
+bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
+
 ```
 
 
@@ -66,7 +68,8 @@ The CRTP parent class for time printing and retrieval functions.
 <a id="ae8e03f2f8c124b8758383ac8c109bc9e"></a>
 
 ```cpp
- getNetworkUTCTime( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = ,  timezone = , )
+bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
+
 ```
 
 
@@ -85,7 +88,8 @@ The CRTP parent class for time printing and retrieval functions.
 <a id="a96cf8b52cd88938c4211d17de826376e"></a>
 
 ```cpp
- getNetworkEpoch( epoch = <a href="_tiny_gsm_time_8tpp.html#a5addcc95a1822928505c18c8b9b9a277a15395d0642f86c5992abbca5e56e2b29" class="m-doc">TinyGSM_EpochStart::<wbr />UNIX</a>, )
+uint32_t getNetworkEpoch([TinyGSM_EpochStart](../files/_tiny_gsm_time_8tpp.md#a5addcc95a1822928505c18c8b9b9a277) epoch = <a href="_tiny_gsm_time_8tpp.html#a5addcc95a1822928505c18c8b9b9a277a15395d0642f86c5992abbca5e56e2b29" class="m-doc">TinyGSM_EpochStart::<wbr />UNIX</a>)
+
 ```
 
 

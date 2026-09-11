@@ -4,7 +4,7 @@ title: SIMCom
 
 # SIMCom (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)**
 
 Modules manufactured by [SIMCom](https://www.simcom.com/).
 

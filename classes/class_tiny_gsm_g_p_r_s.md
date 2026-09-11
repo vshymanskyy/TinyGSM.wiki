@@ -4,7 +4,7 @@ title: TinyGsmGPRS
 
 # TinyGsmGPRS (class)
 
-**Module:** **[TinyGsmGPRS](class_tiny_gsm_g_p_r_s.html)** **/**
+**Module:** **[TinyGsmGPRS](class_tiny_gsm_g_p_r_s.html)**
 
 The CRTP parent class for GPRS functions.
 
@@ -19,11 +19,11 @@ The CRTP parent class for GPRS functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[simUnlock](#a466fae623fa90d89e3b899f8ad9b6770)**( pin = , ) <br>Unlock the SIM card with a PIN code. |
-|  | **[getSimCCID](#a8ba9e16bbba657b10ebb7da122c21d54)**() <br>Get the SIM card&#x27;s CCID via AT+CCID. |
-|  | **[getIMEI](#a27acb4e97886f54e2d741c5554a25aa4)**() <br>Get the modem&#x27;s TA Serial Number Identification (IMEI) via AT+GSN. |
-|  | **[getIMSI](#a33c0b782e1076262c262063857d648a2)**() <br>Get the modem&#x27;s International Mobile Subscriber Identity (IMSI) via AT+CIMI. |
-|  | **[getSimStatus](#a04fe0ca24dc592e8e564c9669fd4a314)**( timeout_ms = 10000L, ) <br>Get the SIM card status. |
+| bool | **[simUnlock](#a466fae623fa90d89e3b899f8ad9b6770)**(const char * pin) <br>Unlock the SIM card with a PIN code. |
+| String | **[getSimCCID](#a8ba9e16bbba657b10ebb7da122c21d54)**() <br>Get the SIM card&#x27;s CCID via AT+CCID. |
+| String | **[getIMEI](#a27acb4e97886f54e2d741c5554a25aa4)**() <br>Get the modem&#x27;s TA Serial Number Identification (IMEI) via AT+GSN. |
+| String | **[getIMSI](#a33c0b782e1076262c262063857d648a2)**() <br>Get the modem&#x27;s International Mobile Subscriber Identity (IMSI) via AT+CIMI. |
+| [SimStatus](../files/_tiny_gsm_g_p_r_s_8tpp.md#a88faf9e645594ddb7300d159bc0fe5e0) | **[getSimStatus](#a04fe0ca24dc592e8e564c9669fd4a314)**(uint32_t timeout_ms = 10000L) <br>Get the SIM card status. |
 
 ## GPRS functions
 
@@ -33,11 +33,11 @@ The CRTP parent class for GPRS functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[gprsConnect](#a23ddc191f39cb31d183d91bc89b4bd44)**( apn = ,  user = nullptr,  pwd = nullptr, ) <br>Connect to a GPRS network. |
-|  | **[gprsDisconnect](#aa6decbde976ddbdee7e0d5a0047f46da)**() <br>Disconnect from the GPRS network. |
-|  | **[isGprsConnected](#a047ca5d9e0d99bcc87e5dbce11403aec)**() <br>Check if currently attached to GPRS/EPS service. |
-|  | **[getOperator](#aa80d4559b92f4ab0d4a1142013364821)**() <br>Get the current network operator. |
-|  | **[getProvider](#ab7e7f9a40980a4430c9320f307c0713d)**() <br>Get the current network provider. |
+| bool | **[gprsConnect](#a23ddc191f39cb31d183d91bc89b4bd44)**(const char * apn, const char * user = nullptr, const char * pwd = nullptr) <br>Connect to a GPRS network. |
+| bool | **[gprsDisconnect](#aa6decbde976ddbdee7e0d5a0047f46da)**() <br>Disconnect from the GPRS network. |
+| bool | **[isGprsConnected](#a047ca5d9e0d99bcc87e5dbce11403aec)**() <br>Check if currently attached to GPRS/EPS service. |
+| String | **[getOperator](#aa80d4559b92f4ab0d4a1142013364821)**() <br>Get the current network operator. |
+| String | **[getProvider](#ab7e7f9a40980a4430c9320f307c0713d)**() <br>Get the current network provider. |
 
 ## Public Functions Documentation
 
@@ -49,7 +49,8 @@ The CRTP parent class for GPRS functions.
 <a id="a466fae623fa90d89e3b899f8ad9b6770"></a>
 
 ```cpp
- simUnlock( pin = , )
+bool simUnlock(const char * pin)
+
 ```
 
 
@@ -62,7 +63,8 @@ The CRTP parent class for GPRS functions.
 <a id="a8ba9e16bbba657b10ebb7da122c21d54"></a>
 
 ```cpp
- getSimCCID()
+String getSimCCID()
+
 ```
 
 
@@ -73,7 +75,8 @@ The CRTP parent class for GPRS functions.
 <a id="a27acb4e97886f54e2d741c5554a25aa4"></a>
 
 ```cpp
- getIMEI()
+String getIMEI()
+
 ```
 
 
@@ -84,7 +87,8 @@ The CRTP parent class for GPRS functions.
 <a id="a33c0b782e1076262c262063857d648a2"></a>
 
 ```cpp
- getIMSI()
+String getIMSI()
+
 ```
 
 
@@ -95,7 +99,8 @@ The CRTP parent class for GPRS functions.
 <a id="a04fe0ca24dc592e8e564c9669fd4a314"></a>
 
 ```cpp
- getSimStatus( timeout_ms = 10000L, )
+[SimStatus](../files/_tiny_gsm_g_p_r_s_8tpp.md#a88faf9e645594ddb7300d159bc0fe5e0) getSimStatus(uint32_t timeout_ms = 10000L)
+
 ```
 
 
@@ -112,7 +117,8 @@ The CRTP parent class for GPRS functions.
 <a id="a23ddc191f39cb31d183d91bc89b4bd44"></a>
 
 ```cpp
- gprsConnect( apn = ,  user = nullptr,  pwd = nullptr, )
+bool gprsConnect(const char * apn, const char * user = nullptr, const char * pwd = nullptr)
+
 ```
 
 
@@ -127,7 +133,8 @@ The CRTP parent class for GPRS functions.
 <a id="aa6decbde976ddbdee7e0d5a0047f46da"></a>
 
 ```cpp
- gprsDisconnect()
+bool gprsDisconnect()
+
 ```
 
 
@@ -138,7 +145,8 @@ The CRTP parent class for GPRS functions.
 <a id="a047ca5d9e0d99bcc87e5dbce11403aec"></a>
 
 ```cpp
- isGprsConnected()
+bool isGprsConnected()
+
 ```
 
 
@@ -149,7 +157,8 @@ The CRTP parent class for GPRS functions.
 <a id="aa80d4559b92f4ab0d4a1142013364821"></a>
 
 ```cpp
- getOperator()
+String getOperator()
+
 ```
 
 
@@ -160,7 +169,8 @@ The CRTP parent class for GPRS functions.
 <a id="ab7e7f9a40980a4430c9320f307c0713d"></a>
 
 ```cpp
- getProvider()
+String getProvider()
+
 ```
 
 

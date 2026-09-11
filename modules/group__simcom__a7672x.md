@@ -4,7 +4,7 @@ title: SIMCom A7672 Series
 
 # SIMCom A7672 Series (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom A7672 Series](group__simcom__a7672x.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom A7672 Series](group__simcom__a7672x.html)**
 
 Manufacturer: SIMCom. Models: A7672x (A7672E, A7672SA, A7672S, A7672G).
 
@@ -208,7 +208,7 @@ Manufacturer: SIMCom. Models: A7672x (A7672E, A7672SA, A7672S, A7672G).
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [A7672XRegStatus](#ga7297fafb2538f697749f583e85e5c018) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [A7672XRegStatus](#ga7297fafb2538f697749f583e85e5c018) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### A7672XRegStatus
 <a id="ga7297fafb2538f697749f583e85e5c018"></a>
 

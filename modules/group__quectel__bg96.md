@@ -4,7 +4,7 @@ title: Quectel BG96 and BG95
 
 # Quectel BG96 and BG95 (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Quectel](group__group__quectel.html)** **/** **[Quectel BG96 and BG95](group__quectel__bg96.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Quectel](group__group__quectel.html)** **/** **[Quectel BG96 and BG95](group__quectel__bg96.html)**
 
 Manufacturer: Quectel. Models: BG95, BG96.
 
@@ -205,7 +205,7 @@ Manufacturer: Quectel. Models: BG95, BG96.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [BG96RegStatus](#gadfd0a2bc7a0cb48b03bacc8a352cff7a) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [BG96RegStatus](#gadfd0a2bc7a0cb48b03bacc8a352cff7a) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### BG96RegStatus
 <a id="gadfd0a2bc7a0cb48b03bacc8a352cff7a"></a>
 

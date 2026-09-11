@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::has_gprs
 
 # TinyGsmCapabilities::has_gprs (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_gprs](struct_tiny_gsm_capabilities_1_1has__gprs.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_gprs](struct_tiny_gsm_capabilities_1_1has__gprs.html)**
 
 Detect if a modem type has GPRS/cellular data support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmGPRS&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmGPRS&lt;T&gt;, T&gt;
 
 -------------------------------
 

@@ -4,7 +4,7 @@ title: SIMCom SIM7500, SIM7600, SIM7800
 
 # SIMCom SIM7500, SIM7600, SIM7800 (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom SIM7500, SIM7600, SIM7800](group__simcom__sim7600.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom SIM7500, SIM7600, SIM7800](group__simcom__sim7600.html)**
 
 Manufacturer: SIMCom. Models: SIM7500, SIM7600, SIM7800.
 
@@ -216,7 +216,7 @@ Manufacturer: SIMCom. Models: SIM7500, SIM7600, SIM7800.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [Sim7600RegStatus](#ga8a75251b1d635980b09eaf7a4434ee0c) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [Sim7600RegStatus](#ga8a75251b1d635980b09eaf7a4434ee0c) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### Sim7600RegStatus
 <a id="ga8a75251b1d635980b09eaf7a4434ee0c"></a>
 

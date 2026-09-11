@@ -4,13 +4,13 @@ title: TinyGsmXBee::GsmClientSecureXBee
 
 # TinyGsmXBee::GsmClientSecureXBee (class)
 
-**Module:** **[TinyGsmXBee](class_tiny_gsm_x_bee.html)** **/** **[GsmClientXBee](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.html)** **/** **[TinyGsmXBee::GsmClientSecureXBee](class_tiny_gsm_x_bee_1_1_gsm_client_secure_x_bee.html)** **/**
+**Module:** **[TinyGsmXBee](class_tiny_gsm_x_bee.html)** **/** **[GsmClientXBee](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.html)** **/** **[TinyGsmXBee::GsmClientSecureXBee](class_tiny_gsm_x_bee_1_1_gsm_client_secure_x_bee.html)**
 
 Inner secure client.
 
 `#include <src/TinyGsmClientXBee.h>`
 
-Inherits from TinyGsmXBee::GsmClientXBee, GsmSecureClient, 
+Inherits from TinyGsmXBee::GsmClientXBee, GsmSecureClient
 
 ## Extended Client API
 
@@ -23,10 +23,10 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[getMux](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0)**() <br>Get the <strong>zero-indexed</strong> position of the client in the corresponding modem&#x27;s socket array. |
-|  | **[getConnectionID](class_gsm_client.md#a198f6e1698d43841c3a1ab287bca914d)**() <br>Get the number that the modem uses internally to identify the connection. In most cases, this is the same as the socket position. |
-|  | **[beginWrite](class_gsm_client.md#a3faf91fd6a17294a5915ce57ac5bdc0d)**( size = , ) <br>Begin writing to the modem client. |
-|  | **[endWrite](class_gsm_client.md#a36e18c3adb596ab7d299796e658f42a5)**( expected_size = 0, ) <br>Conclude a write to the module. |
+| uint8_t | **[getMux](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0)**() <br>Get the <strong>zero-indexed</strong> position of the client in the corresponding modem&#x27;s socket array. |
+| uint8_t | **[getConnectionID](class_gsm_client.md#a198f6e1698d43841c3a1ab287bca914d)**() <br>Get the number that the modem uses internally to identify the connection. In most cases, this is the same as the socket position. |
+| bool | **[beginWrite](class_gsm_client.md#a3faf91fd6a17294a5915ce57ac5bdc0d)**(uint16_t size) <br>Begin writing to the modem client. |
+| bool | **[endWrite](class_gsm_client.md#a36e18c3adb596ab7d299796e658f42a5)**(uint16_t expected_size = 0) <br>Conclude a write to the module. |
 
 ## Client SSL configuration functions
 
@@ -36,9 +36,9 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual  | **[setSSLContextIndex](class_gsm_secure_client.md#a2bc46f89e3e2e15ddaf137a760e51e61)**( sslCtxIndex = , ) <br>Set the SSL context index or identifier to use for this connection. |
-| virtual  | **[setSSLAuthMode](class_gsm_secure_client.md#a4b46715fbe03e7814302861c720ab022)**( mode = , ) <br>Set the SSL authorization mode to use for this connection. |
-| virtual  | **[setSSLVersion](class_gsm_secure_client.md#a90fa586822a2848ef1c0799b5f86a72d)**( version = , ) <br>Set the SSL version to use for this connection. |
+| *virtual*<br>void | **[setSSLContextIndex](class_gsm_secure_client.md#a2bc46f89e3e2e15ddaf137a760e51e61)**(uint8_t sslCtxIndex) <br>Set the SSL context index or identifier to use for this connection. |
+| *virtual*<br>void | **[setSSLAuthMode](class_gsm_secure_client.md#a4b46715fbe03e7814302861c720ab022)**([SSLAuthMode](../files/_tiny_gsm_s_s_l_8tpp.md#ae4aaaef78c1c56ea03b96c5d9fbc7de6) mode) <br>Set the SSL authorization mode to use for this connection. |
+| *virtual*<br>void | **[setSSLVersion](class_gsm_secure_client.md#a90fa586822a2848ef1c0799b5f86a72d)**([SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) version) <br>Set the SSL version to use for this connection. |
 
 ## Client certificate assignment functions
 
@@ -48,12 +48,12 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual  | **[setCACertName](class_gsm_secure_client.md#a6e4efbb501cc444aa5533ac83e818660)**( CAcertName = , ) <br>Set the CA certificate name to use for this connection. |
-| virtual  | **[setCACertName](class_gsm_secure_client.md#a9c531872f5eea9ebb7d7242480af40e8)**( CAcertName = , ) <br>Set the CA certificate name to use for this connection. |
-| virtual  | **[setClientCertName](class_gsm_secure_client.md#ad748837d7cbd8094d19bf0db83d8c250)**( clientCertName = , ) <br>Set the client certificate name to use for this connection. |
-| virtual  | **[setClientCertName](class_gsm_secure_client.md#a409325e292e26ca63477c9fb5a7012ce)**( clientCertName = , ) <br>Set the client certificate name to use for this connection. |
-| virtual  | **[setPrivateKeyName](class_gsm_secure_client.md#a9c94b672781edf4f0ffbb474825ffa99)**( clientKeyName = , ) <br>Set the client private key name to use for this connection. |
-| virtual  | **[setPrivateKeyName](class_gsm_secure_client.md#ad9aa73781d1ce7022242b4eda36a0c27)**( clientKeyName = , ) <br>Set the client private key name to use for this connection. |
+| *virtual*<br>void | **[setCACertName](class_gsm_secure_client.md#a6e4efbb501cc444aa5533ac83e818660)**(const char * CAcertName) <br>Set the CA certificate name to use for this connection. |
+| *virtual*<br>void | **[setCACertName](class_gsm_secure_client.md#a9c531872f5eea9ebb7d7242480af40e8)**(const String & CAcertName) <br>Set the CA certificate name to use for this connection. |
+| *virtual*<br>void | **[setClientCertName](class_gsm_secure_client.md#ad748837d7cbd8094d19bf0db83d8c250)**(const char * clientCertName) <br>Set the client certificate name to use for this connection. |
+| *virtual*<br>void | **[setClientCertName](class_gsm_secure_client.md#a409325e292e26ca63477c9fb5a7012ce)**(const String & clientCertName) <br>Set the client certificate name to use for this connection. |
+| *virtual*<br>void | **[setPrivateKeyName](class_gsm_secure_client.md#a9c94b672781edf4f0ffbb474825ffa99)**(const char * clientKeyName) <br>Set the client private key name to use for this connection. |
+| *virtual*<br>void | **[setPrivateKeyName](class_gsm_secure_client.md#ad9aa73781d1ce7022242b4eda36a0c27)**(const String & clientKeyName) <br>Set the client private key name to use for this connection. |
 
 ## Client PSK assignment functions
 
@@ -63,30 +63,30 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual  | **[setPSKTableName](class_gsm_secure_client.md#a64c8288ba08845f36933f2b551346d59)**( pskTableName = , ) <br>Set the PSK table name to use for this connection. |
-| virtual  | **[setPSKTableName](class_gsm_secure_client.md#ada834301f0221d06538c70cbd84f378b)**( pskTableName = , ) <br>Set the PSK table name to use for this connection. |
-| virtual  | **[setPreSharedKey](class_gsm_secure_client.md#aed7d395100a2c79405bb1aa75fea7b14)**( pskIdent = ,  psKey = , ) <br>Set the pre-shared key and identity to use for this connection. |
-| virtual  | **[setPreSharedKey](class_gsm_secure_client.md#abba6fff24f0aa3d7e350a5d412c4906e)**( pskIdent = ,  psKey = , ) <br>Set the pre-shared key and identity to use for this connection. |
+| *virtual*<br>void | **[setPSKTableName](class_gsm_secure_client.md#a64c8288ba08845f36933f2b551346d59)**(const char * pskTableName) <br>Set the PSK table name to use for this connection. |
+| *virtual*<br>void | **[setPSKTableName](class_gsm_secure_client.md#ada834301f0221d06538c70cbd84f378b)**(const String & pskTableName) <br>Set the PSK table name to use for this connection. |
+| *virtual*<br>void | **[setPreSharedKey](class_gsm_secure_client.md#aed7d395100a2c79405bb1aa75fea7b14)**(const char * pskIdent, const char * psKey) <br>Set the pre-shared key and identity to use for this connection. |
+| *virtual*<br>void | **[setPreSharedKey](class_gsm_secure_client.md#abba6fff24f0aa3d7e350a5d412c4906e)**(const String & pskIdent, const String & psKey) <br>Set the pre-shared key and identity to use for this connection. |
 
 ## Public Functions
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual  | **[connect](#a11b3b08eab473c8750c3128a5560391f)**( host = ,  port = ,  timeout_s = , ) override <br>Connect to a server using a host name and port number, with a specified timeout. |
-|  | **[connect](#a40b4b293e14190d414fb3da6c74d2be7)**( host = ,  port = , ) override <br>Connect to a server using a host name and port number. |
-|  | **[connect](#acd63798ba05b8603dc182e556ac071c4)**( ip = ,  port = ,  timeout_s = , ) override <br>Connect to a server using an IPAddress and port number, with a specified timeout. |
-|  | **[connect](#a376bb50f8616e8ee60d8c95213c25c76)**( ip = ,  port = , ) override <br>Connect to a server using an IPAddress and port number. |
-| virtual  | **[stop](#af5f978302d868851e321d0a1e1a1ac61)**( maxWaitMs = , ) override <br>Close the client connection, with a specified maximum wait time for the operation. |
-| virtual  | **[init](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a0212186fe8e1e04c8fa4f81232ca591a)**( modem = ,   = 0, ) override <br>Initialize the TCP client with a modem. |
-|  | **[write](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#ab51e800c7a1dfa177f1ae5d09adc63dc)**( buf = ,  size = , ) override <br>Writes data out on the client using the modem send functionality. |
-|  | **[write](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a59bd6e6029ebe98006dd898a7c42c237)**( c = , ) override <br>Writes a single byte of data to the modem for sending. |
-|  | **[available](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a21ee4acbd514b72b098aa4898cd47667)**() override <br>Get the number of bytes available for in the client&#x27;s receive buffer. This returns the combined total of the number of bytes available in the TinyGSM fifo and the modem chip&#x27;s internal fifo (where supported). |
-|  | **[read](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a41748f9870588b6456eff57d1f452c9d)**( buf = ,  size = , ) override <br>Read data from the client&#x27;s receive buffer into a user provided buffer. |
-|  | **[read](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a761df3d45f302234917c02b3cb7ae544)**() override <br>Read a single byte from the client&#x27;s receive buffer. |
-|  | **[peek](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a0952b90601b370f4563c084a0ead9660)**() override <br>Peek at the next byte in the client&#x27;s receive buffer without removing it. |
-|  | **[flush](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a87793d47cabaaa0fc0b1ea377a559377)**() override <br>Flush the client&#x27;s send buffer (ie, wait for all data to be sent). |
-|  | **[connected](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a292bf81509bec5a79245f29df758dd86)**() override <br>Check if the client is connected. |
-|  | **[remoteIP](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a52bfe5db6336dc2c2a64ca9b50717168)**() <br>Get the remote IP address of the connected client. |
+| *virtual*<br>*override*<br>int | **[connect](#a11b3b08eab473c8750c3128a5560391f)**(const char * host, uint16_t port, int timeout_s) <br>Connect to a server using a host name and port number, with a specified timeout. |
+| *override*<br>int | **[connect](#a40b4b293e14190d414fb3da6c74d2be7)**(const char * host, uint16_t port) <br>Connect to a server using a host name and port number. |
+| *override*<br>int | **[connect](#acd63798ba05b8603dc182e556ac071c4)**(IPAddress ip, uint16_t port, int timeout_s) <br>Connect to a server using an IPAddress and port number, with a specified timeout. |
+| *override*<br>int | **[connect](#a376bb50f8616e8ee60d8c95213c25c76)**(IPAddress ip, uint16_t port) <br>Connect to a server using an IPAddress and port number. |
+| *virtual*<br>*override*<br>void | **[stop](#af5f978302d868851e321d0a1e1a1ac61)**(uint32_t maxWaitMs) <br>Close the client connection, with a specified maximum wait time for the operation. |
+| *virtual*<br>*override*<br>bool | **[init](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a0212186fe8e1e04c8fa4f81232ca591a)**([TinyGsmXBee](class_tiny_gsm_x_bee.md) * modem, uint8_t  = 0) <br>Initialize the TCP client with a modem. |
+| *override*<br>size_t | **[write](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#ab51e800c7a1dfa177f1ae5d09adc63dc)**(const uint8_t * buf, size_t size) <br>Writes data out on the client using the modem send functionality. |
+| *override*<br>size_t | **[write](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a59bd6e6029ebe98006dd898a7c42c237)**(uint8_t c) <br>Writes a single byte of data to the modem for sending. |
+| *override*<br>int | **[available](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a21ee4acbd514b72b098aa4898cd47667)**() <br>Get the number of bytes available for in the client&#x27;s receive buffer. This returns the combined total of the number of bytes available in the TinyGSM fifo and the modem chip&#x27;s internal fifo (where supported). |
+| *override*<br>int | **[read](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a41748f9870588b6456eff57d1f452c9d)**(uint8_t * buf, size_t size) <br>Read data from the client&#x27;s receive buffer into a user provided buffer. |
+| *override*<br>int | **[read](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a761df3d45f302234917c02b3cb7ae544)**() <br>Read a single byte from the client&#x27;s receive buffer. |
+| *override*<br>int | **[peek](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a0952b90601b370f4563c084a0ead9660)**() <br>Peek at the next byte in the client&#x27;s receive buffer without removing it. |
+| *override*<br>void | **[flush](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a87793d47cabaaa0fc0b1ea377a559377)**() <br>Flush the client&#x27;s send buffer (ie, wait for all data to be sent). |
+| *override*<br>uint8_t | **[connected](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a292bf81509bec5a79245f29df758dd86)**() <br>Check if the client is connected. |
+| String | **[remoteIP](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a52bfe5db6336dc2c2a64ca9b50717168)**() <br>Get the remote IP address of the connected client. |
 
 ## Public Functions Documentation
 
@@ -94,7 +94,8 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 <a id="a11b3b08eab473c8750c3128a5560391f"></a>
 
 ```cpp
-virtual  connect( host = ,  port = ,  timeout_s = , ) override
+virtual int connect(const char * host, uint16_t port, int timeout_s) override
+
 ```
 
 
@@ -119,7 +120,8 @@ virtual  connect( host = ,  port = ,  timeout_s = , ) override
 <a id="a40b4b293e14190d414fb3da6c74d2be7"></a>
 
 ```cpp
- connect( host = ,  port = , ) override
+int connect(const char * host, uint16_t port) override
+
 ```
 
 
@@ -133,7 +135,8 @@ virtual  connect( host = ,  port = ,  timeout_s = , ) override
 <a id="acd63798ba05b8603dc182e556ac071c4"></a>
 
 ```cpp
- connect( ip = ,  port = ,  timeout_s = , ) override
+int connect(IPAddress ip, uint16_t port, int timeout_s) override
+
 ```
 
 
@@ -150,7 +153,8 @@ timeout_s)](class_tiny_gsm_x_bee_1_1_gsm_client_secure_x_bee.md#a11b3b08eab473c8
 <a id="a376bb50f8616e8ee60d8c95213c25c76"></a>
 
 ```cpp
- connect( ip = ,  port = , ) override
+int connect(IPAddress ip, uint16_t port) override
+
 ```
 
 
@@ -164,7 +168,8 @@ timeout_s)](class_tiny_gsm_x_bee_1_1_gsm_client_secure_x_bee.md#a11b3b08eab473c8
 <a id="af5f978302d868851e321d0a1e1a1ac61"></a>
 
 ```cpp
-virtual  stop( maxWaitMs = , ) override
+virtual void stop(uint32_t maxWaitMs) override
+
 ```
 
 
@@ -185,7 +190,8 @@ Because settings are saved in flash, the XBEE will attempt to reconnect to the p
 <a id="a0212186fe8e1e04c8fa4f81232ca591a"></a>
 
 ```cpp
-virtual  init( modem = ,   = 0, ) override
+virtual bool init([TinyGsmXBee](class_tiny_gsm_x_bee.md) * modem, uint8_t  = 0) override
+
 ```
 
 
@@ -204,7 +210,8 @@ virtual  init( modem = ,   = 0, ) override
 <a id="ab51e800c7a1dfa177f1ae5d09adc63dc"></a>
 
 ```cpp
- write( buf = ,  size = , ) override
+size_t write(const uint8_t * buf, size_t size) override
+
 ```
 
 
@@ -218,7 +225,8 @@ virtual  init( modem = ,   = 0, ) override
 <a id="a59bd6e6029ebe98006dd898a7c42c237"></a>
 
 ```cpp
- write( c = , ) override
+size_t write(uint8_t c) override
+
 ```
 
 
@@ -237,7 +245,8 @@ virtual  init( modem = ,   = 0, ) override
 <a id="a21ee4acbd514b72b098aa4898cd47667"></a>
 
 ```cpp
- available() override
+int available() override
+
 ```
 
 
@@ -248,7 +257,8 @@ virtual  init( modem = ,   = 0, ) override
 <a id="a41748f9870588b6456eff57d1f452c9d"></a>
 
 ```cpp
- read( buf = ,  size = , ) override
+int read(uint8_t * buf, size_t size) override
+
 ```
 
 
@@ -262,7 +272,8 @@ virtual  init( modem = ,   = 0, ) override
 <a id="a761df3d45f302234917c02b3cb7ae544"></a>
 
 ```cpp
- read() override
+int read() override
+
 ```
 
 
@@ -273,7 +284,8 @@ virtual  init( modem = ,   = 0, ) override
 <a id="a0952b90601b370f4563c084a0ead9660"></a>
 
 ```cpp
- peek() override
+int peek() override
+
 ```
 
 
@@ -284,7 +296,8 @@ virtual  init( modem = ,   = 0, ) override
 <a id="a87793d47cabaaa0fc0b1ea377a559377"></a>
 
 ```cpp
- flush() override
+void flush() override
+
 ```
 
 
@@ -293,7 +306,8 @@ virtual  init( modem = ,   = 0, ) override
 <a id="a292bf81509bec5a79245f29df758dd86"></a>
 
 ```cpp
- connected() override
+uint8_t connected() override
+
 ```
 
 
@@ -304,7 +318,8 @@ virtual  init( modem = ,   = 0, ) override
 <a id="a52bfe5db6336dc2c2a64ca9b50717168"></a>
 
 ```cpp
- remoteIP()
+String remoteIP()
+
 ```
 
 
@@ -328,7 +343,8 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 <a id="a9dc458d3a5eced0cfecdbdc72e06d6c0"></a>
 
 ```cpp
- getMux()
+uint8_t getMux()
+
 ```
 
 
@@ -339,7 +355,8 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 <a id="a198f6e1698d43841c3a1ab287bca914d"></a>
 
 ```cpp
- getConnectionID()
+uint8_t getConnectionID()
+
 ```
 
 
@@ -350,7 +367,8 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 <a id="a3faf91fd6a17294a5915ce57ac5bdc0d"></a>
 
 ```cpp
- beginWrite( size = , )
+bool beginWrite(uint16_t size)
+
 ```
 
 
@@ -364,7 +382,8 @@ Use this to have the modem initiate a send data prompt which you can then fill u
 <a id="a36e18c3adb596ab7d299796e658f42a5"></a>
 
 ```cpp
- endWrite( expected_size = 0, )
+bool endWrite(uint16_t expected_size = 0)
+
 ```
 
 
@@ -381,7 +400,8 @@ Use this to have the modem initiate a send data prompt which you can then fill u
 <a id="a2bc46f89e3e2e15ddaf137a760e51e61"></a>
 
 ```cpp
-virtual  setSSLContextIndex( sslCtxIndex = , )
+virtual void setSSLContextIndex(uint8_t sslCtxIndex)
+
 ```
 
 
@@ -402,7 +422,8 @@ virtual  setSSLContextIndex( sslCtxIndex = , )
 <a id="a4b46715fbe03e7814302861c720ab022"></a>
 
 ```cpp
-virtual  setSSLAuthMode( mode = , )
+virtual void setSSLAuthMode([SSLAuthMode](../files/_tiny_gsm_s_s_l_8tpp.md#ae4aaaef78c1c56ea03b96c5d9fbc7de6) mode)
+
 ```
 
 
@@ -414,7 +435,8 @@ virtual  setSSLAuthMode( mode = , )
 <a id="a90fa586822a2848ef1c0799b5f86a72d"></a>
 
 ```cpp
-virtual  setSSLVersion( version = , )
+virtual void setSSLVersion([SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) version)
+
 ```
 
 
@@ -430,7 +452,8 @@ virtual  setSSLVersion( version = , )
 <a id="a6e4efbb501cc444aa5533ac83e818660"></a>
 
 ```cpp
-virtual  setCACertName( CAcertName = , )
+virtual void setCACertName(const char * CAcertName)
+
 ```
 
 
@@ -442,7 +465,8 @@ virtual  setCACertName( CAcertName = , )
 <a id="a9c531872f5eea9ebb7d7242480af40e8"></a>
 
 ```cpp
-virtual  setCACertName( CAcertName = , )
+virtual void setCACertName(const String & CAcertName)
+
 ```
 
 
@@ -454,7 +478,8 @@ virtual  setCACertName( CAcertName = , )
 <a id="ad748837d7cbd8094d19bf0db83d8c250"></a>
 
 ```cpp
-virtual  setClientCertName( clientCertName = , )
+virtual void setClientCertName(const char * clientCertName)
+
 ```
 
 
@@ -466,7 +491,8 @@ virtual  setClientCertName( clientCertName = , )
 <a id="a409325e292e26ca63477c9fb5a7012ce"></a>
 
 ```cpp
-virtual  setClientCertName( clientCertName = , )
+virtual void setClientCertName(const String & clientCertName)
+
 ```
 
 
@@ -478,7 +504,8 @@ virtual  setClientCertName( clientCertName = , )
 <a id="a9c94b672781edf4f0ffbb474825ffa99"></a>
 
 ```cpp
-virtual  setPrivateKeyName( clientKeyName = , )
+virtual void setPrivateKeyName(const char * clientKeyName)
+
 ```
 
 
@@ -490,7 +517,8 @@ virtual  setPrivateKeyName( clientKeyName = , )
 <a id="ad9aa73781d1ce7022242b4eda36a0c27"></a>
 
 ```cpp
-virtual  setPrivateKeyName( clientKeyName = , )
+virtual void setPrivateKeyName(const String & clientKeyName)
+
 ```
 
 
@@ -506,7 +534,8 @@ virtual  setPrivateKeyName( clientKeyName = , )
 <a id="a64c8288ba08845f36933f2b551346d59"></a>
 
 ```cpp
-virtual  setPSKTableName( pskTableName = , )
+virtual void setPSKTableName(const char * pskTableName)
+
 ```
 
 
@@ -518,7 +547,8 @@ virtual  setPSKTableName( pskTableName = , )
 <a id="ada834301f0221d06538c70cbd84f378b"></a>
 
 ```cpp
-virtual  setPSKTableName( pskTableName = , )
+virtual void setPSKTableName(const String & pskTableName)
+
 ```
 
 
@@ -530,7 +560,8 @@ virtual  setPSKTableName( pskTableName = , )
 <a id="aed7d395100a2c79405bb1aa75fea7b14"></a>
 
 ```cpp
-virtual  setPreSharedKey( pskIdent = ,  psKey = , )
+virtual void setPreSharedKey(const char * pskIdent, const char * psKey)
+
 ```
 
 
@@ -543,7 +574,8 @@ virtual  setPreSharedKey( pskIdent = ,  psKey = , )
 <a id="abba6fff24f0aa3d7e350a5d412c4906e"></a>
 
 ```cpp
-virtual  setPreSharedKey( pskIdent = ,  psKey = , )
+virtual void setPreSharedKey(const String & pskIdent, const String & psKey)
+
 ```
 
 

@@ -4,7 +4,7 @@ title: TinyGsmM590TcpConfig
 
 # TinyGsmM590TcpConfig (struct)
 
-**Module:** **[TinyGsmM590TcpConfig](struct_tiny_gsm_m590_tcp_config.html)** **/**
+**Module:** **[TinyGsmM590TcpConfig](struct_tiny_gsm_m590_tcp_config.html)**
 
 TCP behavior and limits for the Neoway M590.
 
@@ -13,7 +13,7 @@ The M590 can send up to 2000 bytes at a time with TCPSEND
 
 `#include <src/TinyGsmClientM590.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::NoModemBuffer, TinyGsmTcpMuxMode::Static, 2, 2000, 75, 1&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::NoModemBuffer, TinyGsmTcpMuxMode::Static, 2, 2000, 75, 1&gt;
 
 -------------------------------
 

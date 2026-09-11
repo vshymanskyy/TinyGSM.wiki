@@ -4,7 +4,7 @@ title: TinyGsmCalling
 
 # TinyGsmCalling (class)
 
-**Module:** **[TinyGsmCalling](class_tiny_gsm_calling.html)** **/**
+**Module:** **[TinyGsmCalling](class_tiny_gsm_calling.html)**
 
 The CRTP parent class for voice and DTMF calling functions.
 
@@ -19,10 +19,10 @@ The CRTP parent class for voice and DTMF calling functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[callAnswer](#a6b4a239a88045684c75450ba1fed7357)**() <br>Answer an incoming phone call. |
-|  | **[callNumber](#ac37617522cec7757a026ff4afde827e2)**( number = , ) <br>Make a phone call. |
-|  | **[callHangup](#ad526aeba6fa6c5cadfc62bf0be261cb7)**() <br>Hang up an in-progress phone call. |
-|  | **[dtmfSend](#a8bcc2a98729f0c4fe2b4a67d1a1e3cfc)**( cmd = ,  duration_ms = 100, ) <br>Sent a DTMF (dual tone multi frequency) message over a phone call. |
+| bool | **[callAnswer](#a6b4a239a88045684c75450ba1fed7357)**() <br>Answer an incoming phone call. |
+| bool | **[callNumber](#ac37617522cec7757a026ff4afde827e2)**(const String & number) <br>Make a phone call. |
+| bool | **[callHangup](#ad526aeba6fa6c5cadfc62bf0be261cb7)**() <br>Hang up an in-progress phone call. |
+| bool | **[dtmfSend](#a8bcc2a98729f0c4fe2b4a67d1a1e3cfc)**(char cmd, int duration_ms = 100) <br>Sent a DTMF (dual tone multi frequency) message over a phone call. |
 
 ## Public Functions Documentation
 
@@ -34,7 +34,8 @@ The CRTP parent class for voice and DTMF calling functions.
 <a id="a6b4a239a88045684c75450ba1fed7357"></a>
 
 ```cpp
- callAnswer()
+bool callAnswer()
+
 ```
 
 
@@ -45,7 +46,8 @@ The CRTP parent class for voice and DTMF calling functions.
 <a id="ac37617522cec7757a026ff4afde827e2"></a>
 
 ```cpp
- callNumber( number = , )
+bool callNumber(const String & number)
+
 ```
 
 
@@ -58,7 +60,8 @@ The CRTP parent class for voice and DTMF calling functions.
 <a id="ad526aeba6fa6c5cadfc62bf0be261cb7"></a>
 
 ```cpp
- callHangup()
+bool callHangup()
+
 ```
 
 
@@ -69,7 +72,8 @@ The CRTP parent class for voice and DTMF calling functions.
 <a id="a8bcc2a98729f0c4fe2b4a67d1a1e3cfc"></a>
 
 ```cpp
- dtmfSend( cmd = ,  duration_ms = 100, )
+bool dtmfSend(char cmd, int duration_ms = 100)
+
 ```
 
 

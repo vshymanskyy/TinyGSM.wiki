@@ -4,7 +4,7 @@ title: TinyGsmCapabilities::can_specify_certs
 
 # TinyGsmCapabilities::can_specify_certs (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[can_specify_certs](struct_tiny_gsm_capabilities_1_1can__specify__certs.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[can_specify_certs](struct_tiny_gsm_capabilities_1_1can__specify__certs.html)**
 
 Detect if a modem type can specify certificates.
 
@@ -15,7 +15,7 @@ Detect if a modem type can specify certificates.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmSSL&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmSSL&lt;T&gt;, T&gt;
 
 -------------------------------
 

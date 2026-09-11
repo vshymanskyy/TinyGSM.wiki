@@ -4,19 +4,19 @@ title: TinyGsmA6ModemConfig
 
 # TinyGsmA6ModemConfig (struct)
 
-**Module:** **[TinyGsmA6ModemConfig](struct_tiny_gsm_a6_modem_config.html)** **/**
+**Module:** **[TinyGsmA6ModemConfig](struct_tiny_gsm_a6_modem_config.html)**
 
 Basic modem configurations for the A6 and A7 modems.
 
 `#include <src/TinyGsmClientA6.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;A6RegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;A6RegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [A6RegStatus](../modules/group__aithinker__a6.md#gae5416a7fef2067e15992a73692ee530f) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

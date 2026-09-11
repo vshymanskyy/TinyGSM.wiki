@@ -4,19 +4,19 @@ title: TinyGsmESP8266NonOSModemConfig
 
 # TinyGsmESP8266NonOSModemConfig (struct)
 
-**Module:** **[TinyGsmESP8266NonOSModemConfig](struct_tiny_gsm_e_s_p8266_non_o_s_modem_config.html)** **/**
+**Module:** **[TinyGsmESP8266NonOSModemConfig](struct_tiny_gsm_e_s_p8266_non_o_s_modem_config.html)**
 
 Basic modem configurations for the ESP8266 (NonOS).
 
 `#include <src/TinyGsmClientESP8266NonOS.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;ESP8266NonOSRegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;ESP8266NonOSRegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [ESP8266NonOSRegStatus](../modules/group__espressif__esp8266__nonos.md#ga80b205ca7c2feeadab267cf0bc853171) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

@@ -4,7 +4,7 @@ title: TinyGsmSim800TcpConfig
 
 # TinyGsmSim800TcpConfig (struct)
 
-**Module:** **[TinyGsmSim800TcpConfig](struct_tiny_gsm_sim800_tcp_config.html)** **/**
+**Module:** **[TinyGsmSim800TcpConfig](struct_tiny_gsm_sim800_tcp_config.html)**
 
 TCP behavior and limits for SIMCom SIM800 variants.
 
@@ -13,7 +13,7 @@ TCP behavior and limits for SIMCom SIM800 variants.
 
 `#include <src/TinyGsmClientSIM800.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 8&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 8&gt;
 
 -------------------------------
 

@@ -4,7 +4,7 @@ title: TinyGsmGSMLocation
 
 # TinyGsmGSMLocation (class)
 
-**Module:** **[TinyGsmGSMLocation](class_tiny_gsm_g_s_m_location.html)** **/**
+**Module:** **[TinyGsmGSMLocation](class_tiny_gsm_g_s_m_location.html)**
 
 The CRTP parent class for GSM location functions.
 
@@ -19,10 +19,10 @@ The CRTP parent class for GSM location functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[getGsmLocationRaw](#af00b039ec514996fda8e509f84c48066)**() <br>Get the raw GSM location data. |
-|  | **[getGsmLocation](#a58c3f3447ffd2b0971193c01cd3b249c)**() <br>Get the GSM location data. |
-|  | **[getGsmLocation](#afbf9f143d98c93d4c19e18655ce51d6d)**( lat = ,  lon = ,  accuracy = 0,  year = 0,  month = 0,  day = 0,  hour = 0,  minute = 0,  second = 0, ) <br>Get the GSM location data with detailed information. |
-|  | **[getGsmLocationTime](#ad75df6e99b6198fa36a881747526b86b)**( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = , ) <br>Get the time attached to the GSM location data. |
+| String | **[getGsmLocationRaw](#af00b039ec514996fda8e509f84c48066)**() <br>Get the raw GSM location data. |
+| String | **[getGsmLocation](#a58c3f3447ffd2b0971193c01cd3b249c)**() <br>Get the GSM location data. |
+| bool | **[getGsmLocation](#afbf9f143d98c93d4c19e18655ce51d6d)**(float * lat, float * lon, float * accuracy = 0, int * year = 0, int * month = 0, int * day = 0, int * hour = 0, int * minute = 0, int * second = 0) <br>Get the GSM location data with detailed information. |
+| bool | **[getGsmLocationTime](#ad75df6e99b6198fa36a881747526b86b)**(int * year, int * month, int * day, int * hour, int * minute, int * second) <br>Get the time attached to the GSM location data. |
 
 ## Public Functions Documentation
 
@@ -34,7 +34,8 @@ The CRTP parent class for GSM location functions.
 <a id="af00b039ec514996fda8e509f84c48066"></a>
 
 ```cpp
- getGsmLocationRaw()
+String getGsmLocationRaw()
+
 ```
 
 
@@ -45,7 +46,8 @@ The CRTP parent class for GSM location functions.
 <a id="a58c3f3447ffd2b0971193c01cd3b249c"></a>
 
 ```cpp
- getGsmLocation()
+String getGsmLocation()
+
 ```
 
 
@@ -56,7 +58,8 @@ The CRTP parent class for GSM location functions.
 <a id="afbf9f143d98c93d4c19e18655ce51d6d"></a>
 
 ```cpp
- getGsmLocation( lat = ,  lon = ,  accuracy = 0,  year = 0,  month = 0,  day = 0,  hour = 0,  minute = 0,  second = 0, )
+bool getGsmLocation(float * lat, float * lon, float * accuracy = 0, int * year = 0, int * month = 0, int * day = 0, int * hour = 0, int * minute = 0, int * second = 0)
+
 ```
 
 
@@ -77,7 +80,8 @@ The CRTP parent class for GSM location functions.
 <a id="ad75df6e99b6198fa36a881747526b86b"></a>
 
 ```cpp
- getGsmLocationTime( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = , )
+bool getGsmLocationTime(int * year, int * month, int * day, int * hour, int * minute, int * second)
+
 ```
 
 

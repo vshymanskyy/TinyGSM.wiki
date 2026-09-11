@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::has_sms
 
 # TinyGsmCapabilities::has_sms (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_sms](struct_tiny_gsm_capabilities_1_1has__sms.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_sms](struct_tiny_gsm_capabilities_1_1has__sms.html)**
 
 Detect if a modem type has SMS messaging support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmSMS&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmSMS&lt;T&gt;, T&gt;
 
 -------------------------------
 

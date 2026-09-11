@@ -4,7 +4,7 @@ title: TinyGsmTcpConfigPreset
 
 # TinyGsmTcpConfigPreset (struct)
 
-**Module:** **[TinyGsmTcpConfigPreset](struct_tiny_gsm_tcp_config_preset.html)** **/**
+**Module:** **[TinyGsmTcpConfigPreset](struct_tiny_gsm_tcp_config_preset.html)**
 
 Template class for modem TCP config traits.
 

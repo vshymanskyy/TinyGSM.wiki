@@ -4,7 +4,7 @@ title: TinyGsmCapabilities::is_base_of_impl
 
 # TinyGsmCapabilities::is_base_of_impl (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[is_base_of_impl](struct_tiny_gsm_capabilities_1_1is__base__of__impl.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[is_base_of_impl](struct_tiny_gsm_capabilities_1_1is__base__of__impl.html)**
 
 Helper for [is_base_of](struct_tiny_gsm_capabilities_1_1is__base__of.md) - computes inheritance relationship.
 

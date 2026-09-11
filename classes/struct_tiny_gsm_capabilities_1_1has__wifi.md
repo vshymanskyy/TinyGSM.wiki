@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::has_wifi
 
 # TinyGsmCapabilities::has_wifi (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_wifi](struct_tiny_gsm_capabilities_1_1has__wifi.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_wifi](struct_tiny_gsm_capabilities_1_1has__wifi.html)**
 
 Detect if a modem type has WiFi support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmWifi&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmWifi&lt;T&gt;, T&gt;
 
 -------------------------------
 

@@ -4,19 +4,19 @@ title: TinyGsmBG96ModemConfig
 
 # TinyGsmBG96ModemConfig (struct)
 
-**Module:** **[TinyGsmBG96ModemConfig](struct_tiny_gsm_b_g96_modem_config.html)** **/**
+**Module:** **[TinyGsmBG96ModemConfig](struct_tiny_gsm_b_g96_modem_config.html)**
 
 Basic modem configurations for Quectel BG96 and BG95.
 
 `#include <src/TinyGsmClientBG96.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;BG96RegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;BG96RegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [BG96RegStatus](../modules/group__quectel__bg96.md#gadfd0a2bc7a0cb48b03bacc8a352cff7a) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

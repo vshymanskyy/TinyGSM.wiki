@@ -4,19 +4,19 @@ title: TinyGsmSaraR4ModemConfig
 
 # TinyGsmSaraR4ModemConfig (struct)
 
-**Module:** **[TinyGsmSaraR4ModemConfig](struct_tiny_gsm_sara_r4_modem_config.html)** **/**
+**Module:** **[TinyGsmSaraR4ModemConfig](struct_tiny_gsm_sara_r4_modem_config.html)**
 
 Basic modem configurations for the u-blox SARA-R4.
 
 `#include <src/TinyGsmClientSaraR4.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;SaraR4RegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;SaraR4RegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [SaraR4RegStatus](../modules/group__ublox__sara__r4.md#gad44e05aaff0980f6c7e2c203a64e08da) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

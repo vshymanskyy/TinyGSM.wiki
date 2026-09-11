@@ -4,7 +4,7 @@ title: TinyGsmSim7600TcpConfig
 
 # TinyGsmSim7600TcpConfig (struct)
 
-**Module:** **[TinyGsmSim7600TcpConfig](struct_tiny_gsm_sim7600_tcp_config.html)** **/**
+**Module:** **[TinyGsmSim7600TcpConfig](struct_tiny_gsm_sim7600_tcp_config.html)**
 
 TCP behavior and limits for the SIMCom SIM7600 modem family.
 
@@ -17,7 +17,7 @@ The secure send data command, CCHSEND, can handle up to 2048 bytes of input, but
 
 `#include <src/TinyGsmClientSIM7600.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 10&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 10&gt;
 
 -------------------------------
 

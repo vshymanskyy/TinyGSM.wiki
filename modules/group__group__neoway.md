@@ -4,7 +4,7 @@ title: Neoway
 
 # Neoway (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Neoway](group__group__neoway.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Neoway](group__group__neoway.html)**
 
 Modules manufactured by [Neoway](https://www.neoway.com/).
 

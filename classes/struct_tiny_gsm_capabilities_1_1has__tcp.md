@@ -4,7 +4,7 @@ title: TinyGsmCapabilities::has_tcp
 
 # TinyGsmCapabilities::has_tcp (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_tcp](struct_tiny_gsm_capabilities_1_1has__tcp.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_tcp](struct_tiny_gsm_capabilities_1_1has__tcp.html)**
 
 Detect if a modem type has TCP socket support.
 
@@ -15,7 +15,7 @@ Detect if a modem type has TCP socket support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from integral_constant&lt;bool, true&gt;, 
+Inherits from integral_constant&lt;bool, true&gt;
 
 -------------------------------
 

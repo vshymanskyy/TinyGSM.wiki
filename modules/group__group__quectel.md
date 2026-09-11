@@ -4,7 +4,7 @@ title: Quectel
 
 # Quectel (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Quectel](group__group__quectel.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Quectel](group__group__quectel.html)**
 
 Modules manufactured by [Quectel](https://www.quectel.com/).
 

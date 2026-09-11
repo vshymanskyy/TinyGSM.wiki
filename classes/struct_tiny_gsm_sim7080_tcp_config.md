@@ -4,7 +4,7 @@ title: TinyGsmSim7080TcpConfig
 
 # TinyGsmSim7080TcpConfig (struct)
 
-**Module:** **[TinyGsmSim7080TcpConfig](struct_tiny_gsm_sim7080_tcp_config.html)** **/**
+**Module:** **[TinyGsmSim7080TcpConfig](struct_tiny_gsm_sim7080_tcp_config.html)**
 
 TCP behavior and limits for the SIMCom SIM7080 modem family.
 
@@ -17,7 +17,7 @@ In my testing, if the check for available space in the send buffer reports anyth
 
 `#include <src/TinyGsmClientSIM7080.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 12, 1360, 75, 15, 1360&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 12, 1360, 75, 15, 1360&gt;
 
 -------------------------------
 

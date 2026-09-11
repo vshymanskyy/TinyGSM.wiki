@@ -4,7 +4,7 @@ title: TinyGsmModemConfigPreset
 
 # TinyGsmModemConfigPreset (struct)
 
-**Module:** **[TinyGsmModemConfigPreset](struct_tiny_gsm_modem_config_preset.html)** **/**
+**Module:** **[TinyGsmModemConfigPreset](struct_tiny_gsm_modem_config_preset.html)**
 
 Template class for modem config traits.
 
@@ -18,7 +18,7 @@ Most modems share common defaults; this base lets modem-specific config structs 
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef regStatusType | [RegStatus](#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

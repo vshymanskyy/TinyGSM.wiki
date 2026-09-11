@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::has_battery
 
 # TinyGsmCapabilities::has_battery (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_battery](struct_tiny_gsm_capabilities_1_1has__battery.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_battery](struct_tiny_gsm_capabilities_1_1has__battery.html)**
 
 Detect if a modem type has battery status support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmBattery&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmBattery&lt;T&gt;, T&gt;
 
 -------------------------------
 

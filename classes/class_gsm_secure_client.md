@@ -4,7 +4,7 @@ title: GsmSecureClient
 
 # GsmSecureClient (class)
 
-**Module:** **[GsmSecureClient](class_gsm_secure_client.html)** **/**
+**Module:** **[GsmSecureClient](class_gsm_secure_client.html)**
 
 The secure client class
 
@@ -14,7 +14,7 @@ The secure client class
 
 `#include <src/TinyGsmSSL.tpp>`
 
-Inherited by TinyGsmA7672X::GsmClientSecureA7672X, TinyGsmBG96::GsmClientSecureBG96, TinyGsmESP32::GsmClientSecureESP32, TinyGsmESP8266::GsmClientSecureESP8266, TinyGsmSim7000SSL::GsmClientSecureSim7000SSL, TinyGsmSim7080::GsmClientSecureSim7080, TinyGsmSim7600::GsmClientSecureSim7600, TinyGsmXBee::GsmClientSecureXBee, 
+Inherited by TinyGsmA7672X::GsmClientSecureA7672X, TinyGsmBG96::GsmClientSecureBG96, TinyGsmESP32::GsmClientSecureESP32, TinyGsmESP8266::GsmClientSecureESP8266, TinyGsmSim7000SSL::GsmClientSecureSim7000SSL, TinyGsmSim7080::GsmClientSecureSim7080, TinyGsmSim7600::GsmClientSecureSim7600, TinyGsmXBee::GsmClientSecureXBee
 
 ## Client SSL configuration functions
 
@@ -24,9 +24,9 @@ Inherited by TinyGsmA7672X::GsmClientSecureA7672X, TinyGsmBG96::GsmClientSecureB
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual  | **[setSSLContextIndex](#a2bc46f89e3e2e15ddaf137a760e51e61)**( sslCtxIndex = , ) <br>Set the SSL context index or identifier to use for this connection. |
-| virtual  | **[setSSLAuthMode](#a4b46715fbe03e7814302861c720ab022)**( mode = , ) <br>Set the SSL authorization mode to use for this connection. |
-| virtual  | **[setSSLVersion](#a90fa586822a2848ef1c0799b5f86a72d)**( version = , ) <br>Set the SSL version to use for this connection. |
+| *virtual*<br>void | **[setSSLContextIndex](#a2bc46f89e3e2e15ddaf137a760e51e61)**(uint8_t sslCtxIndex) <br>Set the SSL context index or identifier to use for this connection. |
+| *virtual*<br>void | **[setSSLAuthMode](#a4b46715fbe03e7814302861c720ab022)**([SSLAuthMode](../files/_tiny_gsm_s_s_l_8tpp.md#ae4aaaef78c1c56ea03b96c5d9fbc7de6) mode) <br>Set the SSL authorization mode to use for this connection. |
+| *virtual*<br>void | **[setSSLVersion](#a90fa586822a2848ef1c0799b5f86a72d)**([SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) version) <br>Set the SSL version to use for this connection. |
 
 ## Client certificate assignment functions
 
@@ -36,12 +36,12 @@ Inherited by TinyGsmA7672X::GsmClientSecureA7672X, TinyGsmBG96::GsmClientSecureB
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual  | **[setCACertName](#a6e4efbb501cc444aa5533ac83e818660)**( CAcertName = , ) <br>Set the CA certificate name to use for this connection. |
-| virtual  | **[setCACertName](#a9c531872f5eea9ebb7d7242480af40e8)**( CAcertName = , ) <br>Set the CA certificate name to use for this connection. |
-| virtual  | **[setClientCertName](#ad748837d7cbd8094d19bf0db83d8c250)**( clientCertName = , ) <br>Set the client certificate name to use for this connection. |
-| virtual  | **[setClientCertName](#a409325e292e26ca63477c9fb5a7012ce)**( clientCertName = , ) <br>Set the client certificate name to use for this connection. |
-| virtual  | **[setPrivateKeyName](#a9c94b672781edf4f0ffbb474825ffa99)**( clientKeyName = , ) <br>Set the client private key name to use for this connection. |
-| virtual  | **[setPrivateKeyName](#ad9aa73781d1ce7022242b4eda36a0c27)**( clientKeyName = , ) <br>Set the client private key name to use for this connection. |
+| *virtual*<br>void | **[setCACertName](#a6e4efbb501cc444aa5533ac83e818660)**(const char * CAcertName) <br>Set the CA certificate name to use for this connection. |
+| *virtual*<br>void | **[setCACertName](#a9c531872f5eea9ebb7d7242480af40e8)**(const String & CAcertName) <br>Set the CA certificate name to use for this connection. |
+| *virtual*<br>void | **[setClientCertName](#ad748837d7cbd8094d19bf0db83d8c250)**(const char * clientCertName) <br>Set the client certificate name to use for this connection. |
+| *virtual*<br>void | **[setClientCertName](#a409325e292e26ca63477c9fb5a7012ce)**(const String & clientCertName) <br>Set the client certificate name to use for this connection. |
+| *virtual*<br>void | **[setPrivateKeyName](#a9c94b672781edf4f0ffbb474825ffa99)**(const char * clientKeyName) <br>Set the client private key name to use for this connection. |
+| *virtual*<br>void | **[setPrivateKeyName](#ad9aa73781d1ce7022242b4eda36a0c27)**(const String & clientKeyName) <br>Set the client private key name to use for this connection. |
 
 ## Client PSK assignment functions
 
@@ -51,10 +51,10 @@ Inherited by TinyGsmA7672X::GsmClientSecureA7672X, TinyGsmBG96::GsmClientSecureB
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual  | **[setPSKTableName](#a64c8288ba08845f36933f2b551346d59)**( pskTableName = , ) <br>Set the PSK table name to use for this connection. |
-| virtual  | **[setPSKTableName](#ada834301f0221d06538c70cbd84f378b)**( pskTableName = , ) <br>Set the PSK table name to use for this connection. |
-| virtual  | **[setPreSharedKey](#aed7d395100a2c79405bb1aa75fea7b14)**( pskIdent = ,  psKey = , ) <br>Set the pre-shared key and identity to use for this connection. |
-| virtual  | **[setPreSharedKey](#abba6fff24f0aa3d7e350a5d412c4906e)**( pskIdent = ,  psKey = , ) <br>Set the pre-shared key and identity to use for this connection. |
+| *virtual*<br>void | **[setPSKTableName](#a64c8288ba08845f36933f2b551346d59)**(const char * pskTableName) <br>Set the PSK table name to use for this connection. |
+| *virtual*<br>void | **[setPSKTableName](#ada834301f0221d06538c70cbd84f378b)**(const String & pskTableName) <br>Set the PSK table name to use for this connection. |
+| *virtual*<br>void | **[setPreSharedKey](#aed7d395100a2c79405bb1aa75fea7b14)**(const char * pskIdent, const char * psKey) <br>Set the pre-shared key and identity to use for this connection. |
+| *virtual*<br>void | **[setPreSharedKey](#abba6fff24f0aa3d7e350a5d412c4906e)**(const String & pskIdent, const String & psKey) <br>Set the pre-shared key and identity to use for this connection. |
 
 ## Public Functions Documentation
 
@@ -66,7 +66,8 @@ Inherited by TinyGsmA7672X::GsmClientSecureA7672X, TinyGsmBG96::GsmClientSecureB
 <a id="a2bc46f89e3e2e15ddaf137a760e51e61"></a>
 
 ```cpp
-virtual  setSSLContextIndex( sslCtxIndex = , )
+virtual void setSSLContextIndex(uint8_t sslCtxIndex)
+
 ```
 
 
@@ -87,7 +88,8 @@ virtual  setSSLContextIndex( sslCtxIndex = , )
 <a id="a4b46715fbe03e7814302861c720ab022"></a>
 
 ```cpp
-virtual  setSSLAuthMode( mode = , )
+virtual void setSSLAuthMode([SSLAuthMode](../files/_tiny_gsm_s_s_l_8tpp.md#ae4aaaef78c1c56ea03b96c5d9fbc7de6) mode)
+
 ```
 
 
@@ -99,7 +101,8 @@ virtual  setSSLAuthMode( mode = , )
 <a id="a90fa586822a2848ef1c0799b5f86a72d"></a>
 
 ```cpp
-virtual  setSSLVersion( version = , )
+virtual void setSSLVersion([SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) version)
+
 ```
 
 
@@ -115,7 +118,8 @@ virtual  setSSLVersion( version = , )
 <a id="a6e4efbb501cc444aa5533ac83e818660"></a>
 
 ```cpp
-virtual  setCACertName( CAcertName = , )
+virtual void setCACertName(const char * CAcertName)
+
 ```
 
 
@@ -127,7 +131,8 @@ virtual  setCACertName( CAcertName = , )
 <a id="a9c531872f5eea9ebb7d7242480af40e8"></a>
 
 ```cpp
-virtual  setCACertName( CAcertName = , )
+virtual void setCACertName(const String & CAcertName)
+
 ```
 
 
@@ -139,7 +144,8 @@ virtual  setCACertName( CAcertName = , )
 <a id="ad748837d7cbd8094d19bf0db83d8c250"></a>
 
 ```cpp
-virtual  setClientCertName( clientCertName = , )
+virtual void setClientCertName(const char * clientCertName)
+
 ```
 
 
@@ -151,7 +157,8 @@ virtual  setClientCertName( clientCertName = , )
 <a id="a409325e292e26ca63477c9fb5a7012ce"></a>
 
 ```cpp
-virtual  setClientCertName( clientCertName = , )
+virtual void setClientCertName(const String & clientCertName)
+
 ```
 
 
@@ -163,7 +170,8 @@ virtual  setClientCertName( clientCertName = , )
 <a id="a9c94b672781edf4f0ffbb474825ffa99"></a>
 
 ```cpp
-virtual  setPrivateKeyName( clientKeyName = , )
+virtual void setPrivateKeyName(const char * clientKeyName)
+
 ```
 
 
@@ -175,7 +183,8 @@ virtual  setPrivateKeyName( clientKeyName = , )
 <a id="ad9aa73781d1ce7022242b4eda36a0c27"></a>
 
 ```cpp
-virtual  setPrivateKeyName( clientKeyName = , )
+virtual void setPrivateKeyName(const String & clientKeyName)
+
 ```
 
 
@@ -191,7 +200,8 @@ virtual  setPrivateKeyName( clientKeyName = , )
 <a id="a64c8288ba08845f36933f2b551346d59"></a>
 
 ```cpp
-virtual  setPSKTableName( pskTableName = , )
+virtual void setPSKTableName(const char * pskTableName)
+
 ```
 
 
@@ -203,7 +213,8 @@ virtual  setPSKTableName( pskTableName = , )
 <a id="ada834301f0221d06538c70cbd84f378b"></a>
 
 ```cpp
-virtual  setPSKTableName( pskTableName = , )
+virtual void setPSKTableName(const String & pskTableName)
+
 ```
 
 
@@ -215,7 +226,8 @@ virtual  setPSKTableName( pskTableName = , )
 <a id="aed7d395100a2c79405bb1aa75fea7b14"></a>
 
 ```cpp
-virtual  setPreSharedKey( pskIdent = ,  psKey = , )
+virtual void setPreSharedKey(const char * pskIdent, const char * psKey)
+
 ```
 
 
@@ -228,7 +240,8 @@ virtual  setPreSharedKey( pskIdent = ,  psKey = , )
 <a id="abba6fff24f0aa3d7e350a5d412c4906e"></a>
 
 ```cpp
-virtual  setPreSharedKey( pskIdent = ,  psKey = , )
+virtual void setPreSharedKey(const String & pskIdent, const String & psKey)
+
 ```
 
 

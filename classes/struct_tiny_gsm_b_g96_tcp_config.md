@@ -4,7 +4,7 @@ title: TinyGsmBG96TcpConfig
 
 # TinyGsmBG96TcpConfig (struct)
 
-**Module:** **[TinyGsmBG96TcpConfig](struct_tiny_gsm_b_g96_tcp_config.html)** **/**
+**Module:** **[TinyGsmBG96TcpConfig](struct_tiny_gsm_b_g96_tcp_config.html)**
 
 TCP behavior and limits for Quectel BG96 and BG95.
 
@@ -17,7 +17,7 @@ When sending data QISEND and QSSLSEND both accept up to 1460 bytes of input.
 
 `#include <src/TinyGsmClientBG96.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 12, 1460, 150&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 12, 1460, 150&gt;
 
 -------------------------------
 

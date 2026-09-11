@@ -4,7 +4,7 @@ title: Sequans
 
 # Sequans (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Sequans](group__group__sequans.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Sequans](group__group__sequans.html)**
 
 Modules manufactured by [Sequans](https://www.sequans.com/).
 

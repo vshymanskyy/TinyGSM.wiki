@@ -4,7 +4,7 @@ title: Quectel M95
 
 # Quectel M95 (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Quectel](group__group__quectel.html)** **/** **[Quectel M95](group__quectel__m95.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Quectel](group__group__quectel.html)** **/** **[Quectel M95](group__quectel__m95.html)**
 
 Manufacturer: Quectel. Models: M95.
 
@@ -133,7 +133,7 @@ Manufacturer: Quectel. Models: M95.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [M95RegStatus](#ga017b67312ffded4d87e14c32482fa0a1) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [M95RegStatus](#ga017b67312ffded4d87e14c32482fa0a1) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### M95RegStatus
 <a id="ga017b67312ffded4d87e14c32482fa0a1"></a>
 

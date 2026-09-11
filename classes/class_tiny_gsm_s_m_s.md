@@ -4,7 +4,7 @@ title: TinyGsmSMS
 
 # TinyGsmSMS (class)
 
-**Module:** **[TinyGsmSMS](class_tiny_gsm_s_m_s.html)** **/**
+**Module:** **[TinyGsmSMS](class_tiny_gsm_s_m_s.html)**
 
 The CRTP parent class for Short Message Service (SMS) functions.
 
@@ -19,9 +19,9 @@ The CRTP parent class for Short Message Service (SMS) functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[sendUSSD](#a0d0e6c715e06650381620ec1417edcfd)**( code = , ) <br>Send a USSD code to the network. |
-|  | **[sendSMS](#afbbd31f4c58b16319bef3e3b9e42b5dd)**( number = ,  text = , ) <br>Send an SMS message. |
-|  | **[sendSMS_UTF16](#a430127e129d6fb41b643a0364deca94b)**( number = ,  text = ,  len = , ) <br>Send an SMS message in UTF-16 encoding. |
+| String | **[sendUSSD](#a0d0e6c715e06650381620ec1417edcfd)**(const String & code) <br>Send a USSD code to the network. |
+| bool | **[sendSMS](#afbbd31f4c58b16319bef3e3b9e42b5dd)**(const String & number, const String & text) <br>Send an SMS message. |
+| bool | **[sendSMS_UTF16](#a430127e129d6fb41b643a0364deca94b)**(const char *const number, const void * text, size_t len) <br>Send an SMS message in UTF-16 encoding. |
 
 ## Public Functions Documentation
 
@@ -33,7 +33,8 @@ The CRTP parent class for Short Message Service (SMS) functions.
 <a id="a0d0e6c715e06650381620ec1417edcfd"></a>
 
 ```cpp
- sendUSSD( code = , )
+String sendUSSD(const String & code)
+
 ```
 
 
@@ -46,7 +47,8 @@ The CRTP parent class for Short Message Service (SMS) functions.
 <a id="afbbd31f4c58b16319bef3e3b9e42b5dd"></a>
 
 ```cpp
- sendSMS( number = ,  text = , )
+bool sendSMS(const String & number, const String & text)
+
 ```
 
 
@@ -60,7 +62,8 @@ The CRTP parent class for Short Message Service (SMS) functions.
 <a id="a430127e129d6fb41b643a0364deca94b"></a>
 
 ```cpp
- sendSMS_UTF16( number = ,  text = ,  len = , )
+bool sendSMS_UTF16(const char *const number, const void * text, size_t len)
+
 ```
 
 

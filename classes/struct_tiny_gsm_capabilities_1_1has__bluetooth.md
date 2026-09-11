@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::has_bluetooth
 
 # TinyGsmCapabilities::has_bluetooth (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_bluetooth](struct_tiny_gsm_capabilities_1_1has__bluetooth.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_bluetooth](struct_tiny_gsm_capabilities_1_1has__bluetooth.html)**
 
 Detect if a modem type has Bluetooth support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmBluetooth&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmBluetooth&lt;T&gt;, T&gt;
 
 -------------------------------
 

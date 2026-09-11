@@ -4,19 +4,19 @@ title: TinyGsmSim5360ModemConfig
 
 # TinyGsmSim5360ModemConfig (struct)
 
-**Module:** **[TinyGsmSim5360ModemConfig](struct_tiny_gsm_sim5360_modem_config.html)** **/**
+**Module:** **[TinyGsmSim5360ModemConfig](struct_tiny_gsm_sim5360_modem_config.html)**
 
 Basic modem configurations for the SIMCom SIM5360 modem family.
 
 `#include <src/TinyGsmClientSIM5360.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;Sim5360RegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;Sim5360RegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [Sim5360RegStatus](../modules/group__simcom__sim5360.md#ga896bd435e7916f82a80300d2e670d741) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

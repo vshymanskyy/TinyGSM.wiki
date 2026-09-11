@@ -4,19 +4,19 @@ title: TinyGsmESP8266ModemConfig
 
 # TinyGsmESP8266ModemConfig (struct)
 
-**Module:** **[TinyGsmESP8266ModemConfig](struct_tiny_gsm_e_s_p8266_modem_config.html)** **/**
+**Module:** **[TinyGsmESP8266ModemConfig](struct_tiny_gsm_e_s_p8266_modem_config.html)**
 
 Basic modem configurations for the ESP8266.
 
 `#include <src/TinyGsmClientESP8266.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;ESP8266RegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;ESP8266RegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [ESP8266RegStatus](../modules/group__espressif__esp8266.md#ga330c8847c38a2c95ccfcb28d1dc9090c) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

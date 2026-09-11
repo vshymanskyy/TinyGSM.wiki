@@ -4,20 +4,20 @@ title: TinyGsmM590
 
 # TinyGsmM590 (class)
 
-**Module:** **[TinyGsmM590](class_tiny_gsm_m590.html)** **/**
+**Module:** **[TinyGsmM590](class_tiny_gsm_m590.html)**
 
 Class for the Neoway M590.
 
 `#include <src/TinyGsmClientM590.h>`
 
-Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGPRS&lt;TinyGsmM590&gt;, TinyGsmTCP&lt;TinyGsmM590, TinyGsmM590TcpConfig&gt;, TinyGsmSMS&lt;TinyGsmM590&gt;, TinyGsmTime&lt;TinyGsmM590&gt;, 
+Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGPRS&lt;TinyGsmM590&gt;, TinyGsmTCP&lt;TinyGsmM590, TinyGsmM590TcpConfig&gt;, TinyGsmSMS&lt;TinyGsmM590&gt;, TinyGsmTime&lt;TinyGsmM590&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
 | class | GsmClientM590 <br>Inner client. |
-| typedef  | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) <br> |
+| typedef typename [ModemConfig::RegStatus](../modules/group__neoway__m590.md#ga0489bf124b54370a8518222912d9e6ea) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
 
 ## Basic functions
 
@@ -27,22 +27,22 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[begin](class_tiny_gsm_modem.md#ae4397a65939a770e478e29c718d13e59)**( pin = nullptr, ) <br>Sets up the GSM module. |
-|  | **[init](class_tiny_gsm_modem.md#a27f7f71fb1a2008dc57f6d454564022c)**( pin = nullptr, ) <br>Sets up the GSM module. |
-|  | **[sendAT](class_tiny_gsm_modem.md#afa190e606feb7831c86094577064d2e6)**( cmd = , ) <br>Recursive variadic template to send AT commands. |
-|  | **[setBaud](class_tiny_gsm_modem.md#a279bffb4e905f1150dadab726e8482f2)**( baud = , ) <br>Set the module baud rate. |
-|  | **[setDefaultBaud](class_tiny_gsm_modem.md#ac0a4b1d359f20a7bf54667858141b591)**( baud = , ) <br>Set the default baud rate for the modem, ie, the baud rate that the modem will use after a reset or power cycle. |
-|  | **[forceModemBaud](class_tiny_gsm_modem.md#a0ff68001b77fed375db7e048bc5ab5f4)**( at_serial = ,  targetBaud = , ) <br>Attempt to set the modem baud rate by trying set the command to change the baud rate to various common baud rates and seeing if the modem responds to AT commands at that baud rate. |
-|  | **[testAT](class_tiny_gsm_modem.md#a5bfedec6b19edfbcbc0a5832fff7d603)**( timeout_ms = 10000L, ) <br>Test response to AT commands. |
-|  | **[waitResponse](class_tiny_gsm_modem.md#a4416426fc61492fcb761139b85f1535b)**( timeout_ms = ,  data = ,  r1 = <a href="struct_tiny_gsm_modem_config_preset.html#a50e1676b71360a06d5fa70da58021658" class="m-doc">ModemConfig::<wbr />GSM_OK</a>,  r2 = <a href="struct_tiny_gsm_modem_config_preset.html#ac0ad8f1d209af52405adf767c46cff52" class="m-doc">ModemConfig::<wbr />GSM_ERROR</a>,  r3 = nullptr,  r4 = nullptr,  r5 = nullptr,  r6 = nullptr,  r7 = nullptr,  r8 = nullptr, ) <br>Listen for responses to commands and handle URCs. |
-|  | **[getConfiguredModem](class_tiny_gsm_modem.md#a2f9a76aa8ef51867e560196a8261c170)**() <br>Gets the configured modem manufacture and model based on the compile-time traits. |
-|  | **[getModemInfo](class_tiny_gsm_modem.md#a587c942eefa8b4905da4cfaf79d04c53)**() <br>Asks for modem information via the 3GPP TS 27.007 standard ATI command. |
-|  | **[getModemName](class_tiny_gsm_modem.md#a500246b8d736f654ffd91db17664e42a)**() <br>Get the modem name - a combination of the manufacturer and model, as the modem calls itself. |
-|  | **[getModemManufacturer](class_tiny_gsm_modem.md#a3bf0eb3d18cefc70a0277103719873aa)**() <br>Get the modem manufacturer. |
-|  | **[getModemModel](class_tiny_gsm_modem.md#ae0ca787c0bb16776f3b326a899c39d4e)**() <br>Get the modem model. |
-|  | **[getModemRevision](class_tiny_gsm_modem.md#a748dce8b32f1a5d4ca0f9bf9a5ea55a2)**() <br>Get the modem revision information. |
-|  | **[getModemSerialNumber](class_tiny_gsm_modem.md#a3a13f308ec6beb7e2a270d1ece67978e)**() <br>Get the modem serial number. |
-|  | **[factoryDefault](class_tiny_gsm_modem.md#a229a18e6a1226a51301ba3a41f75947d)**() <br>Reset the module to factory defaults. |
+| bool | **[begin](class_tiny_gsm_modem.md#ae4397a65939a770e478e29c718d13e59)**(const char * pin = nullptr) <br>Sets up the GSM module. |
+| bool | **[init](class_tiny_gsm_modem.md#a27f7f71fb1a2008dc57f6d454564022c)**(const char * pin = nullptr) <br>Sets up the GSM module. |
+| void | **[sendAT](class_tiny_gsm_modem.md#afa190e606feb7831c86094577064d2e6)**(Args... cmd) <br>Recursive variadic template to send AT commands. |
+| bool | **[setBaud](class_tiny_gsm_modem.md#a279bffb4e905f1150dadab726e8482f2)**(uint32_t baud) <br>Set the module baud rate. |
+| bool | **[setDefaultBaud](class_tiny_gsm_modem.md#ac0a4b1d359f20a7bf54667858141b591)**(uint32_t baud) <br>Set the default baud rate for the modem, ie, the baud rate that the modem will use after a reset or power cycle. |
+| bool | **[forceModemBaud](class_tiny_gsm_modem.md#a0ff68001b77fed375db7e048bc5ab5f4)**(StreamObject & at_serial, uint32_t targetBaud) <br>Attempt to set the modem baud rate by trying set the command to change the baud rate to various common baud rates and seeing if the modem responds to AT commands at that baud rate. |
+| bool | **[testAT](class_tiny_gsm_modem.md#a5bfedec6b19edfbcbc0a5832fff7d603)**(uint32_t timeout_ms = 10000L) <br>Test response to AT commands. |
+| int8_t | **[waitResponse](class_tiny_gsm_modem.md#a4416426fc61492fcb761139b85f1535b)**(uint32_t timeout_ms, String & data, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r1 = <a href="struct_tiny_gsm_modem_config_preset.html#a50e1676b71360a06d5fa70da58021658" class="m-doc">ModemConfig::<wbr />GSM_OK</a>, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r2 = <a href="struct_tiny_gsm_modem_config_preset.html#ac0ad8f1d209af52405adf767c46cff52" class="m-doc">ModemConfig::<wbr />GSM_ERROR</a>, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r3 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r4 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r5 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r6 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r7 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r8 = nullptr) <br>Listen for responses to commands and handle URCs. |
+| String | **[getConfiguredModem](class_tiny_gsm_modem.md#a2f9a76aa8ef51867e560196a8261c170)**() <br>Gets the configured modem manufacture and model based on the compile-time traits. |
+| String | **[getModemInfo](class_tiny_gsm_modem.md#a587c942eefa8b4905da4cfaf79d04c53)**() <br>Asks for modem information via the 3GPP TS 27.007 standard ATI command. |
+| String | **[getModemName](class_tiny_gsm_modem.md#a500246b8d736f654ffd91db17664e42a)**() <br>Get the modem name - a combination of the manufacturer and model, as the modem calls itself. |
+| String | **[getModemManufacturer](class_tiny_gsm_modem.md#a3bf0eb3d18cefc70a0277103719873aa)**() <br>Get the modem manufacturer. |
+| String | **[getModemModel](class_tiny_gsm_modem.md#ae0ca787c0bb16776f3b326a899c39d4e)**() <br>Get the modem model. |
+| String | **[getModemRevision](class_tiny_gsm_modem.md#a748dce8b32f1a5d4ca0f9bf9a5ea55a2)**() <br>Get the modem revision information. |
+| String | **[getModemSerialNumber](class_tiny_gsm_modem.md#a3a13f308ec6beb7e2a270d1ece67978e)**() <br>Get the modem serial number. |
+| bool | **[factoryDefault](class_tiny_gsm_modem.md#a229a18e6a1226a51301ba3a41f75947d)**() <br>Reset the module to factory defaults. |
 
 ## Power functions
 
@@ -52,12 +52,12 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[restart](class_tiny_gsm_modem.md#a986567555e19bc82fc3f4f154f89de40)**( pin = nullptr, ) <br>Restart the module. |
-|  | **[poweroff](class_tiny_gsm_modem.md#ab46d127fe8c4352aa21925e429c799d0)**() <br>Power off the module. |
-|  | **[powerOff](class_tiny_gsm_modem.md#ac6d0ce36377992e00b0d38c5cb1a9126)**() <br>Power off the module. |
-|  | **[radioOff](class_tiny_gsm_modem.md#a084efec47f33f71933c2084bf4c3fead)**() <br>Turn off the module radio. |
-|  | **[sleepEnable](class_tiny_gsm_modem.md#ae293a3c9ef0c55ce7dbc05a29dd5c3a7)**( enable = true, ) <br>Enable sleep on the module. |
-|  | **[setPhoneFunctionality](class_tiny_gsm_modem.md#a496f2e6fb026bea432f2f3d31b50d2be)**( fun = ,  reset = false, ) <br>Set the phone functionality. |
+| bool | **[restart](class_tiny_gsm_modem.md#a986567555e19bc82fc3f4f154f89de40)**(const char * pin = nullptr) <br>Restart the module. |
+| bool | **[poweroff](class_tiny_gsm_modem.md#ab46d127fe8c4352aa21925e429c799d0)**() <br>Power off the module. |
+| bool | **[powerOff](class_tiny_gsm_modem.md#ac6d0ce36377992e00b0d38c5cb1a9126)**() <br>Power off the module. |
+| bool | **[radioOff](class_tiny_gsm_modem.md#a084efec47f33f71933c2084bf4c3fead)**() <br>Turn off the module radio. |
+| bool | **[sleepEnable](class_tiny_gsm_modem.md#ae293a3c9ef0c55ce7dbc05a29dd5c3a7)**(bool enable = true) <br>Enable sleep on the module. |
+| bool | **[setPhoneFunctionality](class_tiny_gsm_modem.md#a496f2e6fb026bea432f2f3d31b50d2be)**(uint8_t fun, bool reset = false) <br>Set the phone functionality. |
 
 ## Generic network functions
 
@@ -67,12 +67,12 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[getRegistrationStatus](class_tiny_gsm_modem.md#a75286fdda3bb1672f1c88a06d010c04d)**() <br>Get the modem registration status on the network. |
-|  | **[isNetworkConnected](class_tiny_gsm_modem.md#ac6923f6667d67ec47e88a15d34d365fe)**() <br>Confirm whether the module is currently connected to the GSM/GPRS/LTE network. |
-|  | **[waitForNetwork](class_tiny_gsm_modem.md#a8cdad3a71c520124dd1d5aed16ee726b)**( timeout_ms = 60000L,  check_signal = false, ) <br>Wait until the module has connected to the network. |
-|  | **[getSignalQuality](class_tiny_gsm_modem.md#a714c21a155a823bb32a7be87fde815bd)**() <br>Get the signal quality report. |
-|  | **[getLocalIP](class_tiny_gsm_modem.md#a69cbe284005cf8831b0155f5ba721d87)**() <br>Get the Local IP address assigned to the module by the network as a String. |
-|  | **[localIP](class_tiny_gsm_modem.md#ab6aae9d6513ea9496f79704367eeff44)**() <br>Get the Local IP address assigned to the module by the network as an IPAddress object. |
+| regStatusType | **[getRegistrationStatus](class_tiny_gsm_modem.md#a75286fdda3bb1672f1c88a06d010c04d)**() <br>Get the modem registration status on the network. |
+| bool | **[isNetworkConnected](class_tiny_gsm_modem.md#ac6923f6667d67ec47e88a15d34d365fe)**() <br>Confirm whether the module is currently connected to the GSM/GPRS/LTE network. |
+| bool | **[waitForNetwork](class_tiny_gsm_modem.md#a8cdad3a71c520124dd1d5aed16ee726b)**(uint32_t timeout_ms = 60000L, bool check_signal = false) <br>Wait until the module has connected to the network. |
+| int16_t | **[getSignalQuality](class_tiny_gsm_modem.md#a714c21a155a823bb32a7be87fde815bd)**() <br>Get the signal quality report. |
+| String | **[getLocalIP](class_tiny_gsm_modem.md#a69cbe284005cf8831b0155f5ba721d87)**() <br>Get the Local IP address assigned to the module by the network as a String. |
+| IPAddress | **[localIP](class_tiny_gsm_modem.md#ab6aae9d6513ea9496f79704367eeff44)**() <br>Get the Local IP address assigned to the module by the network as an IPAddress object. |
 
 ## Utilities
 
@@ -82,9 +82,9 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[streamWrite](class_tiny_gsm_modem.md#aa03b38efd4eb8437c9e5ed92aac89742)**( last = , ) <br>Write a value to the modem stream. |
-|  | **[streamClear](class_tiny_gsm_modem.md#a7879aad8a0f9def7cd8d7450800b2d64)**() <br>Clear the modem stream attempting to parse any URC&#x27;s in it. |
-|  | **[streamDump](class_tiny_gsm_modem.md#a20ccc061bab4e038a8800c244e761ecd)**( expected_len = , ) <br>Dump the modem stream, completely discarding any data in it without attempting to parse any URC&#x27;s in it. |
+| void | **[streamWrite](class_tiny_gsm_modem.md#aa03b38efd4eb8437c9e5ed92aac89742)**(T last) <br>Write a value to the modem stream. |
+| void | **[streamClear](class_tiny_gsm_modem.md#a7879aad8a0f9def7cd8d7450800b2d64)**() <br>Clear the modem stream attempting to parse any URC&#x27;s in it. |
+| void | **[streamDump](class_tiny_gsm_modem.md#a20ccc061bab4e038a8800c244e761ecd)**(int16_t expected_len) <br>Dump the modem stream, completely discarding any data in it without attempting to parse any URC&#x27;s in it. |
 
 ## SIM card functions
 
@@ -94,11 +94,11 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[simUnlock](class_tiny_gsm_g_p_r_s.md#a466fae623fa90d89e3b899f8ad9b6770)**( pin = , ) <br>Unlock the SIM card with a PIN code. |
-|  | **[getSimCCID](class_tiny_gsm_g_p_r_s.md#a8ba9e16bbba657b10ebb7da122c21d54)**() <br>Get the SIM card&#x27;s CCID via AT+CCID. |
-|  | **[getIMEI](class_tiny_gsm_g_p_r_s.md#a27acb4e97886f54e2d741c5554a25aa4)**() <br>Get the modem&#x27;s TA Serial Number Identification (IMEI) via AT+GSN. |
-|  | **[getIMSI](class_tiny_gsm_g_p_r_s.md#a33c0b782e1076262c262063857d648a2)**() <br>Get the modem&#x27;s International Mobile Subscriber Identity (IMSI) via AT+CIMI. |
-|  | **[getSimStatus](class_tiny_gsm_g_p_r_s.md#a04fe0ca24dc592e8e564c9669fd4a314)**( timeout_ms = 10000L, ) <br>Get the SIM card status. |
+| bool | **[simUnlock](class_tiny_gsm_g_p_r_s.md#a466fae623fa90d89e3b899f8ad9b6770)**(const char * pin) <br>Unlock the SIM card with a PIN code. |
+| String | **[getSimCCID](class_tiny_gsm_g_p_r_s.md#a8ba9e16bbba657b10ebb7da122c21d54)**() <br>Get the SIM card&#x27;s CCID via AT+CCID. |
+| String | **[getIMEI](class_tiny_gsm_g_p_r_s.md#a27acb4e97886f54e2d741c5554a25aa4)**() <br>Get the modem&#x27;s TA Serial Number Identification (IMEI) via AT+GSN. |
+| String | **[getIMSI](class_tiny_gsm_g_p_r_s.md#a33c0b782e1076262c262063857d648a2)**() <br>Get the modem&#x27;s International Mobile Subscriber Identity (IMSI) via AT+CIMI. |
+| [SimStatus](../files/_tiny_gsm_g_p_r_s_8tpp.md#a88faf9e645594ddb7300d159bc0fe5e0) | **[getSimStatus](class_tiny_gsm_g_p_r_s.md#a04fe0ca24dc592e8e564c9669fd4a314)**(uint32_t timeout_ms = 10000L) <br>Get the SIM card status. |
 
 ## GPRS functions
 
@@ -108,11 +108,11 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[gprsConnect](class_tiny_gsm_g_p_r_s.md#a23ddc191f39cb31d183d91bc89b4bd44)**( apn = ,  user = nullptr,  pwd = nullptr, ) <br>Connect to a GPRS network. |
-|  | **[gprsDisconnect](class_tiny_gsm_g_p_r_s.md#aa6decbde976ddbdee7e0d5a0047f46da)**() <br>Disconnect from the GPRS network. |
-|  | **[isGprsConnected](class_tiny_gsm_g_p_r_s.md#a047ca5d9e0d99bcc87e5dbce11403aec)**() <br>Check if currently attached to GPRS/EPS service. |
-|  | **[getOperator](class_tiny_gsm_g_p_r_s.md#aa80d4559b92f4ab0d4a1142013364821)**() <br>Get the current network operator. |
-|  | **[getProvider](class_tiny_gsm_g_p_r_s.md#ab7e7f9a40980a4430c9320f307c0713d)**() <br>Get the current network provider. |
+| bool | **[gprsConnect](class_tiny_gsm_g_p_r_s.md#a23ddc191f39cb31d183d91bc89b4bd44)**(const char * apn, const char * user = nullptr, const char * pwd = nullptr) <br>Connect to a GPRS network. |
+| bool | **[gprsDisconnect](class_tiny_gsm_g_p_r_s.md#aa6decbde976ddbdee7e0d5a0047f46da)**() <br>Disconnect from the GPRS network. |
+| bool | **[isGprsConnected](class_tiny_gsm_g_p_r_s.md#a047ca5d9e0d99bcc87e5dbce11403aec)**() <br>Check if currently attached to GPRS/EPS service. |
+| String | **[getOperator](class_tiny_gsm_g_p_r_s.md#aa80d4559b92f4ab0d4a1142013364821)**() <br>Get the current network operator. |
+| String | **[getProvider](class_tiny_gsm_g_p_r_s.md#ab7e7f9a40980a4430c9320f307c0713d)**() <br>Get the current network provider. |
 
 ## Socket listening functions
 
@@ -122,7 +122,7 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**() <br>Maintain the modem connection and check for incoming data. |
+| void | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**() <br>Maintain the modem connection and check for incoming data. |
 
 ## Text messaging (SMS) functions
 
@@ -132,9 +132,9 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[sendUSSD](class_tiny_gsm_s_m_s.md#a0d0e6c715e06650381620ec1417edcfd)**( code = , ) <br>Send a USSD code to the network. |
-|  | **[sendSMS](class_tiny_gsm_s_m_s.md#afbbd31f4c58b16319bef3e3b9e42b5dd)**( number = ,  text = , ) <br>Send an SMS message. |
-|  | **[sendSMS_UTF16](class_tiny_gsm_s_m_s.md#a430127e129d6fb41b643a0364deca94b)**( number = ,  text = ,  len = , ) <br>Send an SMS message in UTF-16 encoding. |
+| String | **[sendUSSD](class_tiny_gsm_s_m_s.md#a0d0e6c715e06650381620ec1417edcfd)**(const String & code) <br>Send a USSD code to the network. |
+| bool | **[sendSMS](class_tiny_gsm_s_m_s.md#afbbd31f4c58b16319bef3e3b9e42b5dd)**(const String & number, const String & text) <br>Send an SMS message. |
+| bool | **[sendSMS_UTF16](class_tiny_gsm_s_m_s.md#a430127e129d6fb41b643a0364deca94b)**(const char *const number, const void * text, size_t len) <br>Send an SMS message in UTF-16 encoding. |
 
 ## Time functions
 
@@ -144,16 +144,16 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[getGSMDateTime](class_tiny_gsm_time.md#adaaa4aba622ee5d874fcc2abc6109e84)**( format = , ) <br>Get the Date Time as a String. |
-|  | **[getNetworkTime](class_tiny_gsm_time.md#a68d9baf6ba1f006441b3d71e5e058cdb)**( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = ,  timezone = , ) <br>Get the date and time as parts. |
-|  | **[getNetworkUTCTime](class_tiny_gsm_time.md#ae8e03f2f8c124b8758383ac8c109bc9e)**( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = ,  timezone = , ) <br>Get the date and time as parts in UTC. |
-|  | **[getNetworkEpoch](class_tiny_gsm_time.md#a96cf8b52cd88938c4211d17de826376e)**( epoch = <a href="_tiny_gsm_time_8tpp.html#a5addcc95a1822928505c18c8b9b9a277a15395d0642f86c5992abbca5e56e2b29" class="m-doc">TinyGSM_EpochStart::<wbr />UNIX</a>, ) <br>Get the Date/Time as an epoch value. |
+| String | **[getGSMDateTime](class_tiny_gsm_time.md#adaaa4aba622ee5d874fcc2abc6109e84)**([TinyGSMDateTimeFormat](../files/_tiny_gsm_time_8tpp.md#a4d77a5e8d7107365e5ca6f8815ac5714) format) <br>Get the Date Time as a String. |
+| bool | **[getNetworkTime](class_tiny_gsm_time.md#a68d9baf6ba1f006441b3d71e5e058cdb)**(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone) <br>Get the date and time as parts. |
+| bool | **[getNetworkUTCTime](class_tiny_gsm_time.md#ae8e03f2f8c124b8758383ac8c109bc9e)**(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone) <br>Get the date and time as parts in UTC. |
+| uint32_t | **[getNetworkEpoch](class_tiny_gsm_time.md#a96cf8b52cd88938c4211d17de826376e)**([TinyGSM_EpochStart](../files/_tiny_gsm_time_8tpp.md#a5addcc95a1822928505c18c8b9b9a277) epoch = <a href="_tiny_gsm_time_8tpp.html#a5addcc95a1822928505c18c8b9b9a277a15395d0642f86c5992abbca5e56e2b29" class="m-doc">TinyGSM_EpochStart::<wbr />UNIX</a>) <br>Get the Date/Time as an epoch value. |
 
 ## Public Attributes
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[stream](#a891db6e8bf3dc8c3e39d27baace15890)** <br>Stream used to communicate with the modem. |
+| Stream & | **[stream](#a891db6e8bf3dc8c3e39d27baace15890)** <br>Stream used to communicate with the modem. |
 
 ## Public Types Documentation
 
@@ -175,7 +175,7 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 <a id="a891db6e8bf3dc8c3e39d27baace15890"></a>
 
 ```cpp
- stream;
+Stream & stream;
 ```
 
 
@@ -190,7 +190,8 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 <a id="ae4397a65939a770e478e29c718d13e59"></a>
 
 ```cpp
- begin( pin = nullptr, )
+bool begin(const char * pin = nullptr)
+
 ```
 
 
@@ -203,7 +204,8 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 <a id="a27f7f71fb1a2008dc57f6d454564022c"></a>
 
 ```cpp
- init( pin = nullptr, )
+bool init(const char * pin = nullptr)
+
 ```
 
 
@@ -216,7 +218,8 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 <a id="afa190e606feb7831c86094577064d2e6"></a>
 
 ```cpp
- sendAT( cmd = , )
+void sendAT(Args... cmd)
+
 ```
 
 
@@ -228,7 +231,8 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 <a id="a279bffb4e905f1150dadab726e8482f2"></a>
 
 ```cpp
- setBaud( baud = , )
+bool setBaud(uint32_t baud)
+
 ```
 
 
@@ -246,7 +250,8 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 <a id="ac0a4b1d359f20a7bf54667858141b591"></a>
 
 ```cpp
- setDefaultBaud( baud = , )
+bool setDefaultBaud(uint32_t baud)
+
 ```
 
 
@@ -259,11 +264,13 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmGP
 <a id="a0ff68001b77fed375db7e048bc5ab5f4"></a>
 
 ```cpp
- forceModemBaud( at_serial = ,  targetBaud = , )
+bool forceModemBaud(StreamObject & at_serial, uint32_t targetBaud)
+
 ```
 
 
 Unlike TinyGsmAutoBaud, this function will try to set the baud rate on the modem and will attempt to communicate with the modem at the new baud rate whether or not it gets a response at the old baud rate. This is useful in cases where the modem is set to a baud rate that is just a little too fast for the processor, where you might get a response but it will be garbled and not recognized as a response, because in this case you still want to try to set the baud rate.
+
 
 
 
@@ -280,7 +287,8 @@ Unlike TinyGsmAutoBaud, this function will try to set the baud rate on the modem
 <a id="a5bfedec6b19edfbcbc0a5832fff7d603"></a>
 
 ```cpp
- testAT( timeout_ms = 10000L, )
+bool testAT(uint32_t timeout_ms = 10000L)
+
 ```
 
 
@@ -293,7 +301,8 @@ Unlike TinyGsmAutoBaud, this function will try to set the baud rate on the modem
 <a id="a4416426fc61492fcb761139b85f1535b"></a>
 
 ```cpp
- waitResponse( timeout_ms = ,  data = ,  r1 = <a href="struct_tiny_gsm_modem_config_preset.html#a50e1676b71360a06d5fa70da58021658" class="m-doc">ModemConfig::<wbr />GSM_OK</a>,  r2 = <a href="struct_tiny_gsm_modem_config_preset.html#ac0ad8f1d209af52405adf767c46cff52" class="m-doc">ModemConfig::<wbr />GSM_ERROR</a>,  r3 = nullptr,  r4 = nullptr,  r5 = nullptr,  r6 = nullptr,  r7 = nullptr,  r8 = nullptr, )
+int8_t waitResponse(uint32_t timeout_ms, String & data, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r1 = <a href="struct_tiny_gsm_modem_config_preset.html#a50e1676b71360a06d5fa70da58021658" class="m-doc">ModemConfig::<wbr />GSM_OK</a>, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r2 = <a href="struct_tiny_gsm_modem_config_preset.html#ac0ad8f1d209af52405adf767c46cff52" class="m-doc">ModemConfig::<wbr />GSM_ERROR</a>, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r3 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r4 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r5 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r6 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r7 = nullptr, [GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r8 = nullptr)
+
 ```
 
 
@@ -315,7 +324,8 @@ Unlike TinyGsmAutoBaud, this function will try to set the baud rate on the modem
 <a id="a2f9a76aa8ef51867e560196a8261c170"></a>
 
 ```cpp
- getConfiguredModem()
+String getConfiguredModem()
+
 ```
 
 
@@ -329,7 +339,8 @@ Unlike TinyGsmAutoBaud, this function will try to set the baud rate on the modem
 <a id="a587c942eefa8b4905da4cfaf79d04c53"></a>
 
 ```cpp
- getModemInfo()
+String getModemInfo()
+
 ```
 
 
@@ -343,7 +354,8 @@ Unlike TinyGsmAutoBaud, this function will try to set the baud rate on the modem
 <a id="a500246b8d736f654ffd91db17664e42a"></a>
 
 ```cpp
- getModemName()
+String getModemName()
+
 ```
 
 
@@ -354,7 +366,8 @@ Unlike TinyGsmAutoBaud, this function will try to set the baud rate on the modem
 <a id="a3bf0eb3d18cefc70a0277103719873aa"></a>
 
 ```cpp
- getModemManufacturer()
+String getModemManufacturer()
+
 ```
 
 
@@ -365,7 +378,8 @@ Unlike TinyGsmAutoBaud, this function will try to set the baud rate on the modem
 <a id="ae0ca787c0bb16776f3b326a899c39d4e"></a>
 
 ```cpp
- getModemModel()
+String getModemModel()
+
 ```
 
 
@@ -376,7 +390,8 @@ Unlike TinyGsmAutoBaud, this function will try to set the baud rate on the modem
 <a id="a748dce8b32f1a5d4ca0f9bf9a5ea55a2"></a>
 
 ```cpp
- getModemRevision()
+String getModemRevision()
+
 ```
 
 
@@ -388,7 +403,8 @@ What is returned as the revision may be either a hardware or a firmware version 
 <a id="a3a13f308ec6beb7e2a270d1ece67978e"></a>
 
 ```cpp
- getModemSerialNumber()
+String getModemSerialNumber()
+
 ```
 
 
@@ -400,7 +416,8 @@ This is usually equivalent to the IMEI for cellular modems and the MAC address f
 <a id="a229a18e6a1226a51301ba3a41f75947d"></a>
 
 ```cpp
- factoryDefault()
+bool factoryDefault()
+
 ```
 
 
@@ -416,7 +433,8 @@ This generally restarts the module as well.
 <a id="a986567555e19bc82fc3f4f154f89de40"></a>
 
 ```cpp
- restart( pin = nullptr, )
+bool restart(const char * pin = nullptr)
+
 ```
 
 
@@ -429,7 +447,8 @@ This generally restarts the module as well.
 <a id="ab46d127fe8c4352aa21925e429c799d0"></a>
 
 ```cpp
- poweroff()
+bool poweroff()
+
 ```
 
 
@@ -444,7 +463,8 @@ deprecated
 <a id="ac6d0ce36377992e00b0d38c5cb1a9126"></a>
 
 ```cpp
- powerOff()
+bool powerOff()
+
 ```
 
 
@@ -455,7 +475,8 @@ deprecated
 <a id="a084efec47f33f71933c2084bf4c3fead"></a>
 
 ```cpp
- radioOff()
+bool radioOff()
+
 ```
 
 
@@ -466,7 +487,8 @@ deprecated
 <a id="ae293a3c9ef0c55ce7dbc05a29dd5c3a7"></a>
 
 ```cpp
- sleepEnable( enable = true, )
+bool sleepEnable(bool enable = true)
+
 ```
 
 
@@ -480,7 +502,8 @@ For some modules this immediately puts the module to sleep, for others this sets
 <a id="a496f2e6fb026bea432f2f3d31b50d2be"></a>
 
 ```cpp
- setPhoneFunctionality( fun = ,  reset = false, )
+bool setPhoneFunctionality(uint8_t fun, bool reset = false)
+
 ```
 
 
@@ -498,7 +521,8 @@ For some modules this immediately puts the module to sleep, for others this sets
 <a id="a75286fdda3bb1672f1c88a06d010c04d"></a>
 
 ```cpp
- getRegistrationStatus()
+regStatusType getRegistrationStatus()
+
 ```
 
 
@@ -509,7 +533,8 @@ For some modules this immediately puts the module to sleep, for others this sets
 <a id="ac6923f6667d67ec47e88a15d34d365fe"></a>
 
 ```cpp
- isNetworkConnected()
+bool isNetworkConnected()
+
 ```
 
 
@@ -520,7 +545,8 @@ For some modules this immediately puts the module to sleep, for others this sets
 <a id="a8cdad3a71c520124dd1d5aed16ee726b"></a>
 
 ```cpp
- waitForNetwork( timeout_ms = 60000L,  check_signal = false, )
+bool waitForNetwork(uint32_t timeout_ms = 60000L, bool check_signal = false)
+
 ```
 
 
@@ -534,7 +560,8 @@ For some modules this immediately puts the module to sleep, for others this sets
 <a id="a714c21a155a823bb32a7be87fde815bd"></a>
 
 ```cpp
- getSignalQuality()
+int16_t getSignalQuality()
+
 ```
 
 
@@ -546,7 +573,8 @@ This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percen
 <a id="a69cbe284005cf8831b0155f5ba721d87"></a>
 
 ```cpp
- getLocalIP()
+String getLocalIP()
+
 ```
 
 
@@ -557,7 +585,8 @@ This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percen
 <a id="ab6aae9d6513ea9496f79704367eeff44"></a>
 
 ```cpp
- localIP()
+IPAddress localIP()
+
 ```
 
 
@@ -572,7 +601,8 @@ This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percen
 <a id="aa03b38efd4eb8437c9e5ed92aac89742"></a>
 
 ```cpp
- streamWrite( last = , )
+void streamWrite(T last)
+
 ```
 
 
@@ -584,7 +614,8 @@ This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percen
 <a id="a7879aad8a0f9def7cd8d7450800b2d64"></a>
 
 ```cpp
- streamClear()
+void streamClear()
+
 ```
 
 
@@ -598,7 +629,8 @@ This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percen
 <a id="a20ccc061bab4e038a8800c244e761ecd"></a>
 
 ```cpp
- streamDump( expected_len = , )
+void streamDump(int16_t expected_len)
+
 ```
 
 
@@ -618,7 +650,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a466fae623fa90d89e3b899f8ad9b6770"></a>
 
 ```cpp
- simUnlock( pin = , )
+bool simUnlock(const char * pin)
+
 ```
 
 
@@ -631,7 +664,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a8ba9e16bbba657b10ebb7da122c21d54"></a>
 
 ```cpp
- getSimCCID()
+String getSimCCID()
+
 ```
 
 
@@ -642,7 +676,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a27acb4e97886f54e2d741c5554a25aa4"></a>
 
 ```cpp
- getIMEI()
+String getIMEI()
+
 ```
 
 
@@ -653,7 +688,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a33c0b782e1076262c262063857d648a2"></a>
 
 ```cpp
- getIMSI()
+String getIMSI()
+
 ```
 
 
@@ -664,7 +700,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a04fe0ca24dc592e8e564c9669fd4a314"></a>
 
 ```cpp
- getSimStatus( timeout_ms = 10000L, )
+[SimStatus](../files/_tiny_gsm_g_p_r_s_8tpp.md#a88faf9e645594ddb7300d159bc0fe5e0) getSimStatus(uint32_t timeout_ms = 10000L)
+
 ```
 
 
@@ -681,7 +718,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a23ddc191f39cb31d183d91bc89b4bd44"></a>
 
 ```cpp
- gprsConnect( apn = ,  user = nullptr,  pwd = nullptr, )
+bool gprsConnect(const char * apn, const char * user = nullptr, const char * pwd = nullptr)
+
 ```
 
 
@@ -696,7 +734,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="aa6decbde976ddbdee7e0d5a0047f46da"></a>
 
 ```cpp
- gprsDisconnect()
+bool gprsDisconnect()
+
 ```
 
 
@@ -707,7 +746,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a047ca5d9e0d99bcc87e5dbce11403aec"></a>
 
 ```cpp
- isGprsConnected()
+bool isGprsConnected()
+
 ```
 
 
@@ -718,7 +758,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="aa80d4559b92f4ab0d4a1142013364821"></a>
 
 ```cpp
- getOperator()
+String getOperator()
+
 ```
 
 
@@ -729,7 +770,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="ab7e7f9a40980a4430c9320f307c0713d"></a>
 
 ```cpp
- getProvider()
+String getProvider()
+
 ```
 
 
@@ -744,7 +786,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a35e2f8d26fd77dd0c217631b153d41bc"></a>
 
 ```cpp
- maintain()
+void maintain()
+
 ```
 
 
@@ -757,7 +800,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a0d0e6c715e06650381620ec1417edcfd"></a>
 
 ```cpp
- sendUSSD( code = , )
+String sendUSSD(const String & code)
+
 ```
 
 
@@ -770,7 +814,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="afbbd31f4c58b16319bef3e3b9e42b5dd"></a>
 
 ```cpp
- sendSMS( number = ,  text = , )
+bool sendSMS(const String & number, const String & text)
+
 ```
 
 
@@ -784,7 +829,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a430127e129d6fb41b643a0364deca94b"></a>
 
 ```cpp
- sendSMS_UTF16( number = ,  text = ,  len = , )
+bool sendSMS_UTF16(const char *const number, const void * text, size_t len)
+
 ```
 
 
@@ -803,7 +849,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="adaaa4aba622ee5d874fcc2abc6109e84"></a>
 
 ```cpp
- getGSMDateTime( format = , )
+String getGSMDateTime([TinyGSMDateTimeFormat](../files/_tiny_gsm_time_8tpp.md#a4d77a5e8d7107365e5ca6f8815ac5714) format)
+
 ```
 
 
@@ -816,7 +863,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a68d9baf6ba1f006441b3d71e5e058cdb"></a>
 
 ```cpp
- getNetworkTime( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = ,  timezone = , )
+bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
+
 ```
 
 
@@ -835,7 +883,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="ae8e03f2f8c124b8758383ac8c109bc9e"></a>
 
 ```cpp
- getNetworkUTCTime( year = ,  month = ,  day = ,  hour = ,  minute = ,  second = ,  timezone = , )
+bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
+
 ```
 
 
@@ -854,7 +903,8 @@ This is good for discarding an expected number of characters from the stream wit
 <a id="a96cf8b52cd88938c4211d17de826376e"></a>
 
 ```cpp
- getNetworkEpoch( epoch = <a href="_tiny_gsm_time_8tpp.html#a5addcc95a1822928505c18c8b9b9a277a15395d0642f86c5992abbca5e56e2b29" class="m-doc">TinyGSM_EpochStart::<wbr />UNIX</a>, )
+uint32_t getNetworkEpoch([TinyGSM_EpochStart](../files/_tiny_gsm_time_8tpp.md#a5addcc95a1822928505c18c8b9b9a277) epoch = <a href="_tiny_gsm_time_8tpp.html#a5addcc95a1822928505c18c8b9b9a277a15395d0642f86c5992abbca5e56e2b29" class="m-doc">TinyGSM_EpochStart::<wbr />UNIX</a>)
+
 ```
 
 

@@ -4,7 +4,7 @@ title: TinyGsmWifi
 
 # TinyGsmWifi (class)
 
-**Module:** **[TinyGsmWifi](class_tiny_gsm_wifi.html)** **/**
+**Module:** **[TinyGsmWifi](class_tiny_gsm_wifi.html)**
 
 The CRTP parent class for WiFi functions.
 
@@ -19,8 +19,8 @@ The CRTP parent class for WiFi functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[networkConnect](#afdbf9f1bbd066ebfe1733b65f1bd6571)**( ssid = ,  pwd = , ) <br>Connect to a WiFi network. |
-|  | **[networkDisconnect](#ad361ae16422d411d86dec9964678cb87)**() <br>Disconnect from the WiFi network. |
+| bool | **[networkConnect](#afdbf9f1bbd066ebfe1733b65f1bd6571)**(const char * ssid, const char * pwd) <br>Connect to a WiFi network. |
+| bool | **[networkDisconnect](#ad361ae16422d411d86dec9964678cb87)**() <br>Disconnect from the WiFi network. |
 
 ## Public Functions Documentation
 
@@ -32,7 +32,8 @@ The CRTP parent class for WiFi functions.
 <a id="afdbf9f1bbd066ebfe1733b65f1bd6571"></a>
 
 ```cpp
- networkConnect( ssid = ,  pwd = , )
+bool networkConnect(const char * ssid, const char * pwd)
+
 ```
 
 
@@ -46,7 +47,8 @@ The CRTP parent class for WiFi functions.
 <a id="ad361ae16422d411d86dec9964678cb87"></a>
 
 ```cpp
- networkDisconnect()
+bool networkDisconnect()
+
 ```
 
 

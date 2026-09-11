@@ -4,7 +4,7 @@ title: Quectel MC60 and MC60E
 
 # Quectel MC60 and MC60E (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Quectel](group__group__quectel.html)** **/** **[Quectel MC60 and MC60E](group__quectel__mc60.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Quectel](group__group__quectel.html)** **/** **[Quectel MC60 and MC60E](group__quectel__mc60.html)**
 
 Manufacturer: Quectel. Models: MC60, MC60E.
 
@@ -131,7 +131,7 @@ Manufacturer: Quectel. Models: MC60, MC60E.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [MC60RegStatus](#gac3df4b563edf42d182d7d82cd746ce86) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [MC60RegStatus](#gac3df4b563edf42d182d7d82cd746ce86) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### MC60RegStatus
 <a id="gac3df4b563edf42d182d7d82cd746ce86"></a>
 

@@ -4,13 +4,13 @@ title: TinyGsmCapabilities::has_gsm_location
 
 # TinyGsmCapabilities::has_gsm_location (struct)
 
-**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_gsm_location](struct_tiny_gsm_capabilities_1_1has__gsm__location.html)** **/**
+**Module:** **[TinyGsmCapabilities](namespace_tiny_gsm_capabilities.html)** **/** **[has_gsm_location](struct_tiny_gsm_capabilities_1_1has__gsm__location.html)**
 
 Detect if a modem type has GSM location support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmGSMLocation&lt;T&gt;, T&gt;, 
+Inherits from is_base_of&lt;TinyGsmGSMLocation&lt;T&gt;, T&gt;
 
 -------------------------------
 

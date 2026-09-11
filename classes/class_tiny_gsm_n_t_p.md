@@ -4,7 +4,7 @@ title: TinyGsmNTP
 
 # TinyGsmNTP (class)
 
-**Module:** **[TinyGsmNTP](class_tiny_gsm_n_t_p.html)** **/**
+**Module:** **[TinyGsmNTP](class_tiny_gsm_n_t_p.html)**
 
 The CRTP parent class for network time protocol (NTP) configuration and synchronization functions.
 
@@ -19,9 +19,9 @@ The CRTP parent class for network time protocol (NTP) configuration and synchron
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[NTPServerSync](#a72a863af36cd16f7f0211b1f1f5105e8)**( server = &quot;pool.ntp.org&quot;,  TimeZone = 0, ) <br>Synchronize the modem with an NTP server. |
-|  | **[NTPServerSync](#a8a9738236ba9b847613a48bac8c88bc4)**( server = ,  TimeZone = 0, ) <br>Synchronize the modem with an NTP server. |
-|  | **[waitForTimeSync](#a50d239cdcd408a6448ab1e5e1b24504a)**( timeout_s = 120, ) <br>Wait for the modem to synchronize with the NTP server. |
+| bool | **[NTPServerSync](#a72a863af36cd16f7f0211b1f1f5105e8)**(const char * server = &quot;pool.ntp.org&quot;, int TimeZone = 0) <br>Synchronize the modem with an NTP server. |
+| bool | **[NTPServerSync](#a8a9738236ba9b847613a48bac8c88bc4)**(const String & server, int TimeZone = 0) <br>Synchronize the modem with an NTP server. |
+| bool | **[waitForTimeSync](#a50d239cdcd408a6448ab1e5e1b24504a)**(uint16_t timeout_s = 120) <br>Wait for the modem to synchronize with the NTP server. |
 
 ## Public Functions Documentation
 
@@ -33,7 +33,8 @@ The CRTP parent class for network time protocol (NTP) configuration and synchron
 <a id="a72a863af36cd16f7f0211b1f1f5105e8"></a>
 
 ```cpp
- NTPServerSync( server = &quot;pool.ntp.org&quot;,  TimeZone = 0, )
+bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone = 0)
+
 ```
 
 
@@ -50,7 +51,8 @@ The CRTP parent class for network time protocol (NTP) configuration and synchron
 <a id="a8a9738236ba9b847613a48bac8c88bc4"></a>
 
 ```cpp
- NTPServerSync( server = ,  TimeZone = 0, )
+bool NTPServerSync(const String & server, int TimeZone = 0)
+
 ```
 
 
@@ -67,7 +69,8 @@ The CRTP parent class for network time protocol (NTP) configuration and synchron
 <a id="a50d239cdcd408a6448ab1e5e1b24504a"></a>
 
 ```cpp
- waitForTimeSync( timeout_s = 120, )
+bool waitForTimeSync(uint16_t timeout_s = 120)
+
 ```
 
 

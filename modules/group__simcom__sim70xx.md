@@ -4,7 +4,7 @@ title: SIMCom SIM70xx (SIM7000, SIM7070, SIM7080, SIM7090)
 
 # SIMCom SIM70xx (SIM7000, SIM7070, SIM7080, SIM7090) (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom SIM70xx (SIM7000, SIM7070, SIM7080, SIM7090)](group__simcom__sim70xx.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom SIM70xx (SIM7000, SIM7070, SIM7080, SIM7090)](group__simcom__sim70xx.html)**
 
 Manufacturer: SIMCom. Models: SIM7000, SIM7070, SIM7080, SIM7090.
 
@@ -18,7 +18,7 @@ Manufacturer: SIMCom. Models: SIM7000, SIM7070, SIM7080, SIM7090.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [Sim70xxRegStatus](#ga1a1a4b2205048e9327b5df1468487481) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [Sim70xxRegStatus](#ga1a1a4b2205048e9327b5df1468487481) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### Sim70xxRegStatus
 <a id="ga1a1a4b2205048e9327b5df1468487481"></a>
 

@@ -4,19 +4,19 @@ title: TinyGsmSim800ModemConfig
 
 # TinyGsmSim800ModemConfig (struct)
 
-**Module:** **[TinyGsmSim800ModemConfig](struct_tiny_gsm_sim800_modem_config.html)** **/**
+**Module:** **[TinyGsmSim800ModemConfig](struct_tiny_gsm_sim800_modem_config.html)**
 
 Basic modem configurations for SIMCom SIM800 variants.
 
 `#include <src/TinyGsmClientSIM800.h>`
 
-Inherits from TinyGsmModemConfigPreset&lt;Sim800RegStatus&gt;, 
+Inherits from TinyGsmModemConfigPreset&lt;Sim800RegStatus&gt;
 
 ## Public Types
 
 |                | Name           |
 | -------------- | -------------- |
-| typedef  | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
+| typedef [Sim800RegStatus](../modules/group__simcom__sim800.md#gad0290ebdedc8f50a17bb6b2fe74fadb0) | [RegStatus](struct_tiny_gsm_modem_config_preset.md#a99ea3729ae16c94355ba91d6f5c23b4c) <br>The type used for registration status values. |
 
 ## Public Types Documentation
 

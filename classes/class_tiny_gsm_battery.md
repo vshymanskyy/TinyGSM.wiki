@@ -4,7 +4,7 @@ title: TinyGsmBattery
 
 # TinyGsmBattery (class)
 
-**Module:** **[TinyGsmBattery](class_tiny_gsm_battery.html)** **/**
+**Module:** **[TinyGsmBattery](class_tiny_gsm_battery.html)**
 
 The CRTP parent class for battery functions.
 
@@ -19,10 +19,10 @@ The CRTP parent class for battery functions.
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[getBattVoltage](#af41311b4c55dea716a0ef6afd14846ac)**() <br>Get the current battery voltage. |
-|  | **[getBattPercent](#a349ded65e22bc04beb5dd320b58965d6)**() <br>Get the current battery percent. |
-|  | **[getBattChargeState](#ac2179871063de50df9e3134a049f68b0)**() <br>Get the battery charging state. |
-|  | **[getBattStats](#a0aeea9308d460dcd811089c5821eada3)**( chargeState = ,  percent = ,  milliVolts = , ) <br>Get the all battery state. |
+| int16_t | **[getBattVoltage](#af41311b4c55dea716a0ef6afd14846ac)**() <br>Get the current battery voltage. |
+| int8_t | **[getBattPercent](#a349ded65e22bc04beb5dd320b58965d6)**() <br>Get the current battery percent. |
+| int8_t | **[getBattChargeState](#ac2179871063de50df9e3134a049f68b0)**() <br>Get the battery charging state. |
+| bool | **[getBattStats](#a0aeea9308d460dcd811089c5821eada3)**(int8_t & chargeState, int8_t & percent, int16_t & milliVolts) <br>Get the all battery state. |
 
 ## Public Functions Documentation
 
@@ -34,7 +34,8 @@ The CRTP parent class for battery functions.
 <a id="af41311b4c55dea716a0ef6afd14846ac"></a>
 
 ```cpp
- getBattVoltage()
+int16_t getBattVoltage()
+
 ```
 
 
@@ -48,7 +49,8 @@ The CRTP parent class for battery functions.
 <a id="a349ded65e22bc04beb5dd320b58965d6"></a>
 
 ```cpp
- getBattPercent()
+int8_t getBattPercent()
+
 ```
 
 
@@ -62,7 +64,8 @@ The CRTP parent class for battery functions.
 <a id="ac2179871063de50df9e3134a049f68b0"></a>
 
 ```cpp
- getBattChargeState()
+int8_t getBattChargeState()
+
 ```
 
 
@@ -73,7 +76,8 @@ The CRTP parent class for battery functions.
 <a id="a0aeea9308d460dcd811089c5821eada3"></a>
 
 ```cpp
- getBattStats( chargeState = ,  percent = ,  milliVolts = , )
+bool getBattStats(int8_t & chargeState, int8_t & percent, int16_t & milliVolts)
+
 ```
 
 

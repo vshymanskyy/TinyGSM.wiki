@@ -4,7 +4,7 @@ title: TinyGsmMC60TcpConfig
 
 # TinyGsmMC60TcpConfig (struct)
 
-**Module:** **[TinyGsmMC60TcpConfig](struct_tiny_gsm_m_c60_tcp_config.html)** **/**
+**Module:** **[TinyGsmMC60TcpConfig](struct_tiny_gsm_m_c60_tcp_config.html)**
 
 TCP behavior and limits for the Quectel MC60 and MC60E.
 
@@ -13,7 +13,7 @@ The send data commands, QISEND and QSSLSEND, both accept up to 1460 bytes of inp
 
 `#include <src/TinyGsmClientMC60.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadNoCheck, TinyGsmTcpMuxMode::Static, 6, 1460, 75, 75&gt;, 
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadNoCheck, TinyGsmTcpMuxMode::Static, 6, 1460, 75, 75&gt;
 
 -------------------------------
 

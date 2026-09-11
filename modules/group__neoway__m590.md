@@ -4,7 +4,7 @@ title: Neoway M590
 
 # Neoway M590 (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Neoway](group__group__neoway.html)** **/** **[Neoway M590](group__neoway__m590.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Neoway](group__group__neoway.html)** **/** **[Neoway M590](group__neoway__m590.html)**
 
 Manufacturer: Neoway. Models: M590.
 
@@ -119,7 +119,7 @@ Manufacturer: Neoway. Models: M590.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [M590RegStatus](#ga0489bf124b54370a8518222912d9e6ea) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 3, REG_DENIED = 2, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Neoway M590 Registration status. |
+| enum class | [M590RegStatus](#ga0489bf124b54370a8518222912d9e6ea) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 3, REG_DENIED = 2, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Neoway M590 Registration status. |
 ### M590RegStatus
 <a id="ga0489bf124b54370a8518222912d9e6ea"></a>
 

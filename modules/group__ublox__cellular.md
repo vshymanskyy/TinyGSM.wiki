@@ -4,7 +4,7 @@ title: u-blox 2G and 3G Cellular Modules
 
 # u-blox 2G and 3G Cellular Modules (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[u-blox](group__group__ublox.html)** **/** **[u-blox 2G and 3G Cellular Modules](group__ublox__cellular.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[u-blox](group__group__ublox.html)** **/** **[u-blox 2G and 3G Cellular Modules](group__ublox__cellular.html)**
 
 Manufacturer: u-blox. Models: 2G and 3G cellular modules, including LARA, LEON, LISA, MPCI, SARA-G, SARA-U, and TOBY modules.
 
@@ -165,7 +165,7 @@ Manufacturer: u-blox. Models: 2G and 3G cellular modules, including LARA, LEON, 
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [UBLOXRegStatus](#gaede97bdd2b4c6dc67f535f77ac99fee7) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [UBLOXRegStatus](#gaede97bdd2b4c6dc67f535f77ac99fee7) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### UBLOXRegStatus
 <a id="gaede97bdd2b4c6dc67f535f77ac99fee7"></a>
 

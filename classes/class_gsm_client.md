@@ -4,7 +4,7 @@ title: GsmClient
 
 # GsmClient (class)
 
-**Module:** **[GsmClient](class_gsm_client.html)** **/**
+**Module:** **[GsmClient](class_gsm_client.html)**
 
 The TCP client class.
 
@@ -28,8 +28,8 @@ The TCP client class.
 |                | Name           |
 | -------------- | -------------- |
 |  | **[GsmClient](#aaac2caa051e733446db50d3edc9d351c)**() <br>Create a new TCP client. |
-|  | **[GsmClient](#ae9a7f8a471490153f35f2c71a8b32369)**( modem = ,  mux = 0, ) <br>Create a new TCP client and bind it to a modem and optionally a multiplexing channel. |
-| virtual  | **[init](#a3dc5e17ba6749c68983d3bf39fabb29e)**( modem = ,  mux = , ) = 0 <br>Initialize this client with modem context and multiplexing channel. |
+|  | **[GsmClient](#ae9a7f8a471490153f35f2c71a8b32369)**(modemType & modem, uint8_t mux = 0) <br>Create a new TCP client and bind it to a modem and optionally a multiplexing channel. |
+| *virtual*<br>bool | **[init](#a3dc5e17ba6749c68983d3bf39fabb29e)**(modemType * modem, uint8_t mux) = 0 <br>Initialize this client with modem context and multiplexing channel. |
 
 ## Arduino Client interface
 
@@ -39,22 +39,22 @@ The TCP client class.
 
 |                | Name           |
 | -------------- | -------------- |
-| virtual  | **[connect](#ac3343dcdf3ba62f63aeb3b0775e4a93a)**( host = ,  port = ,  timeout_s = , ) = 0 <br>Connect to a server using a host name and port number, with a specified timeout. |
-| virtual  | **[connect](#aec4d4702d5652a7ccce867f0dcb1fd29)**( ip = ,  port = ,  timeout_s = , ) <br>Connect to a server using an IPAddress and port number, with a specified timeout. |
-|  | **[connect](#a6e86eac67796044a92dba6695e2f6f9f)**( host = ,  port = , ) override <br>Connect to a server using a host name and port number. |
-|  | **[connect](#a19fa0b322c6fb17a1d0de28d747222ec)**( ip = ,  port = , ) override <br>Connect to a server using an IPAddress and port number. |
-| virtual  | **[stop](#a138ad35447383cc62d99c037743e4210)**( maxWaitMs = , ) <br>Close the client connection, with a specified maximum wait time for the operation. |
-|  | **[stop](#acac60bc3c9cb1e7d58e2b13833e4c720)**() override <br>Close the client connection, with a default maximum wait time. |
-|  | **[write](#a528d5a4c7d75a6951ec236b7b46fcedb)**( buf = ,  size = , ) override <br>Writes data out on the client using the modem send functionality. |
-|  | **[write](#a3afda0b395cdc163a542915c90c3647b)**( c = , ) override <br>Writes a single byte of data to the modem for sending. |
-|  | **[available](#a5327499ee49bd0f7ca6ea292de7fe492)**() override <br>Get the number of bytes available for in the client&#x27;s receive buffer. This returns the combined total of the number of bytes available in the TinyGSM fifo and the modem chip&#x27;s internal fifo (where supported). |
-|  | **[read](#a2cd9c417964981283684cdea7ac7d3c2)**( buf = ,  size = , ) override <br>Read data from the client&#x27;s receive buffer into a user provided buffer. |
-|  | **[read](#af3b9f9b2908979e751098c222fc655d4)**() override <br>Read a single byte from the client&#x27;s receive buffer. |
-|  | **[peek](#aa684170a2aa623822ccc3d428568913e)**() override <br>Peek at the next byte in the client&#x27;s receive buffer without removing it. |
-|  | **[flush](#ad7f9b8cf52f29a390fafc3003f1ecd99)**() override <br>Flush the client&#x27;s send buffer (ie, wait for all data to be sent). |
-|  | **[connected](#a5eb01b0909582692e00b07c41ec7bd22)**() override <br>Check if the client is connected. |
-|  | **[operator bool](#a4674f613e683a4b56ff42ac673573089)**() override <br>Check if the client is connected (overrides operator bool). |
-| virtual  | **[~GsmClient](#a7f3a7fe8dd9fd3d3abe41fa8e811bb50)**() <br>destructor - need to remove self from the socket pointer array |
+| *virtual*<br>int | **[connect](#ac3343dcdf3ba62f63aeb3b0775e4a93a)**(const char * host, uint16_t port, int timeout_s) = 0 <br>Connect to a server using a host name and port number, with a specified timeout. |
+| *virtual*<br>int | **[connect](#aec4d4702d5652a7ccce867f0dcb1fd29)**(IPAddress ip, uint16_t port, int timeout_s) <br>Connect to a server using an IPAddress and port number, with a specified timeout. |
+| *override*<br>int | **[connect](#a6e86eac67796044a92dba6695e2f6f9f)**(const char * host, uint16_t port) <br>Connect to a server using a host name and port number. |
+| *override*<br>int | **[connect](#a19fa0b322c6fb17a1d0de28d747222ec)**(IPAddress ip, uint16_t port) <br>Connect to a server using an IPAddress and port number. |
+| *virtual*<br>void | **[stop](#a138ad35447383cc62d99c037743e4210)**(uint32_t maxWaitMs) <br>Close the client connection, with a specified maximum wait time for the operation. |
+| *override*<br>void | **[stop](#acac60bc3c9cb1e7d58e2b13833e4c720)**() <br>Close the client connection, with a default maximum wait time. |
+| *override*<br>size_t | **[write](#a528d5a4c7d75a6951ec236b7b46fcedb)**(const uint8_t * buf, size_t size) <br>Writes data out on the client using the modem send functionality. |
+| *override*<br>size_t | **[write](#a3afda0b395cdc163a542915c90c3647b)**(uint8_t c) <br>Writes a single byte of data to the modem for sending. |
+| *override*<br>int | **[available](#a5327499ee49bd0f7ca6ea292de7fe492)**() <br>Get the number of bytes available for in the client&#x27;s receive buffer. This returns the combined total of the number of bytes available in the TinyGSM fifo and the modem chip&#x27;s internal fifo (where supported). |
+| *override*<br>int | **[read](#a2cd9c417964981283684cdea7ac7d3c2)**(uint8_t * buf, size_t size) <br>Read data from the client&#x27;s receive buffer into a user provided buffer. |
+| *override*<br>int | **[read](#af3b9f9b2908979e751098c222fc655d4)**() <br>Read a single byte from the client&#x27;s receive buffer. |
+| *override*<br>int | **[peek](#aa684170a2aa623822ccc3d428568913e)**() <br>Peek at the next byte in the client&#x27;s receive buffer without removing it. |
+| *override*<br>void | **[flush](#ad7f9b8cf52f29a390fafc3003f1ecd99)**() <br>Flush the client&#x27;s send buffer (ie, wait for all data to be sent). |
+| *override*<br>uint8_t | **[connected](#a5eb01b0909582692e00b07c41ec7bd22)**() <br>Check if the client is connected. |
+| *override*<br> | **[operator bool](#a4674f613e683a4b56ff42ac673573089)**() <br>Check if the client is connected (overrides operator bool). |
+| *virtual*<br> | **[~GsmClient](#a7f3a7fe8dd9fd3d3abe41fa8e811bb50)**() <br>destructor - need to remove self from the socket pointer array |
 
 ## Extended Client API
 
@@ -67,11 +67,11 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 |                | Name           |
 | -------------- | -------------- |
-|  | **[remoteIP](#aad926ad92b0e7754620e9ab249ad73e8)**() <br>Get the remote IP address of the connected client. |
-|  | **[getMux](#a9dc458d3a5eced0cfecdbdc72e06d6c0)**() <br>Get the <strong>zero-indexed</strong> position of the client in the corresponding modem&#x27;s socket array. |
-|  | **[getConnectionID](#a198f6e1698d43841c3a1ab287bca914d)**() <br>Get the number that the modem uses internally to identify the connection. In most cases, this is the same as the socket position. |
-|  | **[beginWrite](#a3faf91fd6a17294a5915ce57ac5bdc0d)**( size = , ) <br>Begin writing to the modem client. |
-|  | **[endWrite](#a36e18c3adb596ab7d299796e658f42a5)**( expected_size = 0, ) <br>Conclude a write to the module. |
+| String | **[remoteIP](#aad926ad92b0e7754620e9ab249ad73e8)**() <br>Get the remote IP address of the connected client. |
+| uint8_t | **[getMux](#a9dc458d3a5eced0cfecdbdc72e06d6c0)**() <br>Get the <strong>zero-indexed</strong> position of the client in the corresponding modem&#x27;s socket array. |
+| uint8_t | **[getConnectionID](#a198f6e1698d43841c3a1ab287bca914d)**() <br>Get the number that the modem uses internally to identify the connection. In most cases, this is the same as the socket position. |
+| bool | **[beginWrite](#a3faf91fd6a17294a5915ce57ac5bdc0d)**(uint16_t size) <br>Begin writing to the modem client. |
+| bool | **[endWrite](#a36e18c3adb596ab7d299796e658f42a5)**(uint16_t expected_size = 0) <br>Conclude a write to the module. |
 
 ## Public Functions Documentation
 
@@ -84,6 +84,7 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 ```cpp
  GsmClient()
+
 ```
 
 
@@ -95,7 +96,8 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 <a id="ae9a7f8a471490153f35f2c71a8b32369"></a>
 
 ```cpp
-explicit  GsmClient( modem = ,  mux = 0, )
+explicit  GsmClient(modemType & modem, uint8_t mux = 0)
+
 ```
 
 
@@ -108,7 +110,8 @@ explicit  GsmClient( modem = ,  mux = 0, )
 <a id="a3dc5e17ba6749c68983d3bf39fabb29e"></a>
 
 ```cpp
-virtual  init( modem = ,  mux = , ) = 0
+virtual bool init(modemType * modem, uint8_t mux) = 0
+
 ```
 
 
@@ -126,7 +129,8 @@ virtual  init( modem = ,  mux = , ) = 0
 <a id="ac3343dcdf3ba62f63aeb3b0775e4a93a"></a>
 
 ```cpp
-virtual  connect( host = ,  port = ,  timeout_s = , ) = 0
+virtual int connect(const char * host, uint16_t port, int timeout_s) = 0
+
 ```
 
 
@@ -146,7 +150,8 @@ virtual  connect( host = ,  port = ,  timeout_s = , ) = 0
 <a id="aec4d4702d5652a7ccce867f0dcb1fd29"></a>
 
 ```cpp
-virtual  connect( ip = ,  port = ,  timeout_s = , )
+virtual int connect(IPAddress ip, uint16_t port, int timeout_s)
+
 ```
 
 
@@ -163,7 +168,8 @@ timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a) function.
 <a id="a6e86eac67796044a92dba6695e2f6f9f"></a>
 
 ```cpp
- connect( host = ,  port = , ) override
+int connect(const char * host, uint16_t port) override
+
 ```
 
 
@@ -177,7 +183,8 @@ timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a) function.
 <a id="a19fa0b322c6fb17a1d0de28d747222ec"></a>
 
 ```cpp
- connect( ip = ,  port = , ) override
+int connect(IPAddress ip, uint16_t port) override
+
 ```
 
 
@@ -191,7 +198,8 @@ timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a) function.
 <a id="a138ad35447383cc62d99c037743e4210"></a>
 
 ```cpp
-virtual  stop( maxWaitMs = , )
+virtual void stop(uint32_t maxWaitMs)
+
 ```
 
 
@@ -209,7 +217,8 @@ If there is modem remaining in the modem buffer before the connection is closed,
 <a id="acac60bc3c9cb1e7d58e2b13833e4c720"></a>
 
 ```cpp
- stop() override
+void stop() override
+
 ```
 
 
@@ -218,7 +227,8 @@ If there is modem remaining in the modem buffer before the connection is closed,
 <a id="a528d5a4c7d75a6951ec236b7b46fcedb"></a>
 
 ```cpp
- write( buf = ,  size = , ) override
+size_t write(const uint8_t * buf, size_t size) override
+
 ```
 
 
@@ -232,7 +242,8 @@ If there is modem remaining in the modem buffer before the connection is closed,
 <a id="a3afda0b395cdc163a542915c90c3647b"></a>
 
 ```cpp
- write( c = , ) override
+size_t write(uint8_t c) override
+
 ```
 
 
@@ -251,7 +262,8 @@ If there is modem remaining in the modem buffer before the connection is closed,
 <a id="a5327499ee49bd0f7ca6ea292de7fe492"></a>
 
 ```cpp
- available() override
+int available() override
+
 ```
 
 
@@ -262,7 +274,8 @@ If there is modem remaining in the modem buffer before the connection is closed,
 <a id="a2cd9c417964981283684cdea7ac7d3c2"></a>
 
 ```cpp
- read( buf = ,  size = , ) override
+int read(uint8_t * buf, size_t size) override
+
 ```
 
 
@@ -276,7 +289,8 @@ If there is modem remaining in the modem buffer before the connection is closed,
 <a id="af3b9f9b2908979e751098c222fc655d4"></a>
 
 ```cpp
- read() override
+int read() override
+
 ```
 
 
@@ -287,7 +301,8 @@ If there is modem remaining in the modem buffer before the connection is closed,
 <a id="aa684170a2aa623822ccc3d428568913e"></a>
 
 ```cpp
- peek() override
+int peek() override
+
 ```
 
 
@@ -298,7 +313,8 @@ If there is modem remaining in the modem buffer before the connection is closed,
 <a id="ad7f9b8cf52f29a390fafc3003f1ecd99"></a>
 
 ```cpp
- flush() override
+void flush() override
+
 ```
 
 
@@ -307,7 +323,8 @@ If there is modem remaining in the modem buffer before the connection is closed,
 <a id="a5eb01b0909582692e00b07c41ec7bd22"></a>
 
 ```cpp
- connected() override
+uint8_t connected() override
+
 ```
 
 
@@ -319,6 +336,7 @@ If there is modem remaining in the modem buffer before the connection is closed,
 
 ```cpp
  operator bool() override
+
 ```
 
 
@@ -328,6 +346,7 @@ If there is modem remaining in the modem buffer before the connection is closed,
 
 ```cpp
 virtual  ~GsmClient()
+
 ```
 
 
@@ -343,7 +362,8 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 <a id="aad926ad92b0e7754620e9ab249ad73e8"></a>
 
 ```cpp
- remoteIP()
+String remoteIP()
+
 ```
 
 
@@ -354,7 +374,8 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 <a id="a9dc458d3a5eced0cfecdbdc72e06d6c0"></a>
 
 ```cpp
- getMux()
+uint8_t getMux()
+
 ```
 
 
@@ -365,7 +386,8 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 <a id="a198f6e1698d43841c3a1ab287bca914d"></a>
 
 ```cpp
- getConnectionID()
+uint8_t getConnectionID()
+
 ```
 
 
@@ -376,7 +398,8 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 <a id="a3faf91fd6a17294a5915ce57ac5bdc0d"></a>
 
 ```cpp
- beginWrite( size = , )
+bool beginWrite(uint16_t size)
+
 ```
 
 
@@ -390,7 +413,8 @@ Use this to have the modem initiate a send data prompt which you can then fill u
 <a id="a36e18c3adb596ab7d299796e658f42a5"></a>
 
 ```cpp
- endWrite( expected_size = 0, )
+bool endWrite(uint16_t expected_size = 0)
+
 ```
 
 

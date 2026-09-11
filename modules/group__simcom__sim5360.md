@@ -4,7 +4,7 @@ title: SIMCom SIM53xx and SIM71xx
 
 # SIMCom SIM53xx and SIM71xx (group)
 
-**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom SIM53xx and SIM71xx](group__simcom__sim5360.html)** **/**
+**Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[SIMCom](group__group__simcom.html)** **/** **[SIMCom SIM53xx and SIM71xx](group__simcom__sim5360.html)**
 
 Manufacturer: SIMCom. Models: SIM5320, SIM5360, SIM5300, SIM7100.
 
@@ -144,7 +144,7 @@ Manufacturer: SIMCom. Models: SIM5320, SIM5360, SIM5300, SIM7100.
 
 |                | Name           |
 | -------------- | -------------- |
-| enum class  | [Sim5360RegStatus](#ga896bd435e7916f82a80300d2e670d741) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4,  } <br>Registration status. |
+| enum class | [Sim5360RegStatus](#ga896bd435e7916f82a80300d2e670d741) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4 } <br>Registration status. |
 ### Sim5360RegStatus
 <a id="ga896bd435e7916f82a80300d2e670d741"></a>
 
