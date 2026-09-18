@@ -39,3 +39,5 @@ Module Datasheets/*
 Board-configuration.md
 FirmwareAndDrivers/*
 *.lnk
+git-filters/markdown-diff.py
+.wiki_generated_files.json
