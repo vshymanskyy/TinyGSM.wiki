@@ -1,14 +1,17 @@
 ---
-title: u-blox SARA-R5
+title: "u-blox SARA-R5"
+description: "Manufacturer: u-blox. Models: SARA-R5."
+id: "group__ublox__sara__r5"
+kind: "group"
+project: "TinyGSM"
+version: "0.12.0"
+generated_at: "2026-10-02"
 ---
 
 # u-blox SARA-R5 (group)
 
 **Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[u-blox](group__group__ublox.html)** **/** **[u-blox SARA-R5](group__ublox__sara__r5.html)**
-
 Manufacturer: u-blox. Models: SARA-R5.
-
-
 
 ## Connection Information
 
@@ -20,7 +23,8 @@ Manufacturer: u-blox. Models: SARA-R5.
   - The modem has an internal buffer for incoming data.
 - Socket Numbering:
   - The modem will automatically assign a channel number when the client connects to a server.
-**Todo**: [todo](todo.html#_todo000012)
+
+**Todo**: [todo](todo.html#_todo000013)
 
 ## Supported Public Functions
 
@@ -153,41 +157,39 @@ Manufacturer: u-blox. Models: SARA-R5.
 
 ## Classes
 
-|                | Name           |
-| -------------- | -------------- |
-| struct | **TinyGsmSaraR5ModemConfig** <br>Basic modem configurations for the SARA-R5. |
-| struct | **TinyGsmSaraR5TcpConfig** <br>TCP behavior and limits for the SARA-R5. |
-| class | **TinyGsmSaraR5** <br>Class for the u-blox SARA-R5. |
-| class | **TinyGsmSaraR5::GsmClientSaraR5** <br>Inner client. |
-| class | **TinyGsmSaraR5::GsmClientSecureSaraR5** <br>Inner secure client. |
+| | Name |
+| --- | --- |
+| struct | **TinyGsmSaraR5ModemConfig** |
+| struct | **TinyGsmSaraR5TcpConfig** |
+| class | **TinyGsmSaraR5** |
+| class | **TinyGsmSaraR5::GsmClientSaraR5** |
+| class | **TinyGsmSaraR5::GsmClientSecureSaraR5** |
 
 ## Types
 
-|                | Name           |
-| -------------- | -------------- |
-| enum class | [SaraR5RegStatus](#ga97de2b40b9a2e4ac1221ad8f9d512612) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4, REG_SMS_ONLY_HOME = 6, REG_SMS_ONLY_ROAMING = 7, REG_EMERGENCY_ONLY = 8, REG_NO_FALLBACK_LTE_HOME = 9, REG_NO_FALLBACK_LTE_ROAMING = 10 } <br>Registration status. |
+| | Name |
+| --- | --- |
+| enum class | [SaraR5RegStatus](#ga97de2b40b9a2e4ac1221ad8f9d512612) { REG_NO_RESULT = -1, REG_UNREGISTERED = 0, REG_SEARCHING = 2, REG_DENIED = 3, REG_OK_HOME = 1, REG_OK_ROAMING = 5, REG_UNKNOWN = 4, REG_SMS_ONLY_HOME = 6, REG_SMS_ONLY_ROAMING = 7, REG_EMERGENCY_ONLY = 8, REG_NO_FALLBACK_LTE_HOME = 9, REG_NO_FALLBACK_LTE_ROAMING = 10 }<br>Registration status. |
+
 ### SaraR5RegStatus
-<a id="ga97de2b40b9a2e4ac1221ad8f9d512612"></a>
+
+<a id="ga97de2b40b9a2e4ac1221ad8f9d512612"></a>&#8203;
 
 | Enumerator | Value | Description |
-| ---------- | ----- | ----------- |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612a86fb562e1effb927eaa8c4b589b35ea4"></a>REG_NO_RESULT | -1 | No registration result. |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612a32defd45dbfe90deba90d0f975bf987b"></a>REG_UNREGISTERED | 0 | Not registered on the network. |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aa594750c725ee43e3bf280da67f2d669"></a>REG_SEARCHING | 2 | Searching for network. |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612afeab7478b9fdfd18915c9c113d65e151"></a>REG_DENIED | 3 | Registration denied. |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612afdaf36ec336471812c96b8bb425ecb3d"></a>REG_OK_HOME | 1 | Registered on the home network. |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aad256d207984ef2b1be1cd0c4d612d85"></a>REG_OK_ROAMING | 5 | Registered on a roaming network. |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612acba457ae7d1a3cca36b7aaf20b3eea56"></a>REG_UNKNOWN | 4 | Unknown registration status. |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aa87ebcf92c723b2c1545eb6b931904d1"></a>REG_SMS_ONLY_HOME | 6 | Registered on the home network for SMS only. |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aac3cd631320d7261532bc18552bd073d"></a>REG_SMS_ONLY_ROAMING | 7 | Registered on a roaming network for SMS only. |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aa51b917b6a03639efc0b53213c3c96a5"></a>REG_EMERGENCY_ONLY | 8 | ublox AT command manual states: attached for emergency bearer services only (see 3GPP TS 24.008 [85] and 3GPP TS 24.301 [120] that specify the condition when the MS is considered as attached for emergency bearer services) |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612a86832436221843a9f55e4f1bf8e54010"></a>REG_NO_FALLBACK_LTE_HOME | 9 | not 100% certain, ublox AT command manual states: registered for &quot;CSFB not
-preferred&quot;, home network (applicable only when AcTStatus indicates E-UTRAN) |
-| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612a7c34cc855207ac1e5e0a677530054cf7"></a>REG_NO_FALLBACK_LTE_ROAMING | 10 | not 100% certain, ublox AT command manual states: registered for &quot;CSFB not
-preferred&quot;, roaming (applicable only when AcTStatus indicates E-UTRAN) |
+| --- | --- | --- |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612a86fb562e1effb927eaa8c4b589b35ea4"></a>&#8203;REG_NO_RESULT | -1 | No registration result. |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612a32defd45dbfe90deba90d0f975bf987b"></a>&#8203;REG_UNREGISTERED | 0 | Not registered on the network. |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aa594750c725ee43e3bf280da67f2d669"></a>&#8203;REG_SEARCHING | 2 | Searching for network. |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612afeab7478b9fdfd18915c9c113d65e151"></a>&#8203;REG_DENIED | 3 | Registration denied. |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612afdaf36ec336471812c96b8bb425ecb3d"></a>&#8203;REG_OK_HOME | 1 | Registered on the home network. |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aad256d207984ef2b1be1cd0c4d612d85"></a>&#8203;REG_OK_ROAMING | 5 | Registered on a roaming network. |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612acba457ae7d1a3cca36b7aaf20b3eea56"></a>&#8203;REG_UNKNOWN | 4 | Unknown registration status. |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aa87ebcf92c723b2c1545eb6b931904d1"></a>&#8203;REG_SMS_ONLY_HOME | 6 | Registered on the home network for SMS only. |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aac3cd631320d7261532bc18552bd073d"></a>&#8203;REG_SMS_ONLY_ROAMING | 7 | Registered on a roaming network for SMS only. |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612aa51b917b6a03639efc0b53213c3c96a5"></a>&#8203;REG_EMERGENCY_ONLY | 8 | ublox AT command manual states: attached for emergency bearer services only (see 3GPP TS 24.008 [85] and 3GPP TS 24.301 [120] that specify the condition when the MS is considered as attached for emergency bearer services) |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612a86832436221843a9f55e4f1bf8e54010"></a>&#8203;REG_NO_FALLBACK_LTE_HOME | 9 | not 100% certain, ublox AT command manual states: registered for "CSFB not<br>preferred", home network (applicable only when AcTStatus indicates E-UTRAN) |
+| <a id="gga97de2b40b9a2e4ac1221ad8f9d512612a7c34cc855207ac1e5e0a677530054cf7"></a>&#8203;REG_NO_FALLBACK_LTE_ROAMING | 10 | not 100% certain, ublox AT command manual states: registered for "CSFB not<br>preferred", roaming (applicable only when AcTStatus indicates E-UTRAN) |
 
-
--------------------------------
+---
 
 Generated by [Doxygen](https://www.doxygen.nl) and [m.css](https://mcss.mosra.cz/) with templates from [doxybook2](https://github.com/matusnovak/doxybook2)
-Updated on 2026-09-11

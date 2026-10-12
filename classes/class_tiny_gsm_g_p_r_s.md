@@ -1,109 +1,95 @@
 ---
-title: TinyGsmGPRS
+title: "TinyGsmGPRS"
+description: "The CRTP parent class for GPRS functions."
+id: "class_tiny_gsm_g_p_r_s"
+kind: "class"
+project: "TinyGSM"
+version: "0.12.0"
+source_file: "src/TinyGsmGPRS.tpp"
+source_line: 33
+generated_at: "2026-10-02"
 ---
 
 # TinyGsmGPRS (class)
 
 **Module:** **[TinyGsmGPRS](class_tiny_gsm_g_p_r_s.html)**
-
 The CRTP parent class for GPRS functions.
 
 `#include <src/TinyGsmGPRS.tpp>`
 
-
 ## SIM card functions
 
-
-
-### Public Functions
-
-|                | Name           |
-| -------------- | -------------- |
-| bool | **[simUnlock](#a466fae623fa90d89e3b899f8ad9b6770)**(const char * pin) <br>Unlock the SIM card with a PIN code. |
-| String | **[getSimCCID](#a8ba9e16bbba657b10ebb7da122c21d54)**() <br>Get the SIM card&#x27;s CCID via AT+CCID. |
-| String | **[getIMEI](#a27acb4e97886f54e2d741c5554a25aa4)**() <br>Get the modem&#x27;s TA Serial Number Identification (IMEI) via AT+GSN. |
-| String | **[getIMSI](#a33c0b782e1076262c262063857d648a2)**() <br>Get the modem&#x27;s International Mobile Subscriber Identity (IMSI) via AT+CIMI. |
-| [SimStatus](../files/_tiny_gsm_g_p_r_s_8tpp.md#a88faf9e645594ddb7300d159bc0fe5e0) | **[getSimStatus](#a04fe0ca24dc592e8e564c9669fd4a314)**(uint32_t timeout_ms = 10000L) <br>Get the SIM card status. |
+| | Name |
+| --- | --- |
+| bool | **[simUnlock](#a466fae623fa90d89e3b899f8ad9b6770)**(const char \* pin)<br>Unlock the SIM card with a PIN code. |
+| String | **[getSimCCID](#a8ba9e16bbba657b10ebb7da122c21d54)**()<br>Get the SIM card's CCID via AT+CCID. |
+| String | **[getIMEI](#a27acb4e97886f54e2d741c5554a25aa4)**()<br>Get the modem's TA Serial Number Identification (IMEI) via AT+GSN. |
+| String | **[getIMSI](#a33c0b782e1076262c262063857d648a2)**()<br>Get the modem's International Mobile Subscriber Identity (IMSI) via AT+CIMI. |
+| [SimStatus](../files/_tiny_gsm_g_p_r_s_8tpp.md#a88faf9e645594ddb7300d159bc0fe5e0) | **[getSimStatus](#a04fe0ca24dc592e8e564c9669fd4a314)**(uint32_t timeout_ms = 10000L)<br>Get the SIM card status. |
 
 ## GPRS functions
 
-
-
-### Public Functions
-
-|                | Name           |
-| -------------- | -------------- |
-| bool | **[gprsConnect](#a23ddc191f39cb31d183d91bc89b4bd44)**(const char * apn, const char * user = nullptr, const char * pwd = nullptr) <br>Connect to a GPRS network. |
-| bool | **[gprsDisconnect](#aa6decbde976ddbdee7e0d5a0047f46da)**() <br>Disconnect from the GPRS network. |
-| bool | **[isGprsConnected](#a047ca5d9e0d99bcc87e5dbce11403aec)**() <br>Check if currently attached to GPRS/EPS service. |
-| String | **[getOperator](#aa80d4559b92f4ab0d4a1142013364821)**() <br>Get the current network operator. |
-| String | **[getProvider](#ab7e7f9a40980a4430c9320f307c0713d)**() <br>Get the current network provider. |
+| | Name |
+| --- | --- |
+| bool | **[gprsConnect](#a23ddc191f39cb31d183d91bc89b4bd44)**(const char \* apn, const char \* user = nullptr, const char \* pwd = nullptr)<br>Connect to a GPRS network. |
+| bool | **[gprsDisconnect](#aa6decbde976ddbdee7e0d5a0047f46da)**()<br>Disconnect from the GPRS network. |
+| bool | **[isGprsConnected](#a047ca5d9e0d99bcc87e5dbce11403aec)**()<br>Check if currently attached to GPRS/EPS service. |
+| String | **[getOperator](#aa80d4559b92f4ab0d4a1142013364821)**()<br>Get the current network operator. |
+| String | **[getProvider](#ab7e7f9a40980a4430c9320f307c0713d)**()<br>Get the current network provider. |
 
 ## Public Functions Documentation
 
 ### SIM card functions
 
+#### function simUnlock(const char \*)
 
-
-#### functionsimUnlock
-<a id="a466fae623fa90d89e3b899f8ad9b6770"></a>
+<a id="a466fae623fa90d89e3b899f8ad9b6770"></a>&#8203;
 
 ```cpp
 bool simUnlock(const char * pin)
-
 ```
-
-
 
 - **Parameters**:
   - **pin** The PIN code to unlock the SIM card.
 - **Return**: True if the SIM card was successfully unlocked, false otherwise
 
-#### functiongetSimCCID
-<a id="a8ba9e16bbba657b10ebb7da122c21d54"></a>
+#### function getSimCCID()
+
+<a id="a8ba9e16bbba657b10ebb7da122c21d54"></a>&#8203;
 
 ```cpp
 String getSimCCID()
-
 ```
-
-
 
 - **Return**: The SIM card&#x27;s CCID as a String.
 
-#### functiongetIMEI
-<a id="a27acb4e97886f54e2d741c5554a25aa4"></a>
+#### function getIMEI()
+
+<a id="a27acb4e97886f54e2d741c5554a25aa4"></a>&#8203;
 
 ```cpp
 String getIMEI()
-
 ```
-
-
 
 - **Return**: The modem&#x27;s IMEI as a String.
 
-#### functiongetIMSI
-<a id="a33c0b782e1076262c262063857d648a2"></a>
+#### function getIMSI()
+
+<a id="a33c0b782e1076262c262063857d648a2"></a>&#8203;
 
 ```cpp
 String getIMSI()
-
 ```
-
-
 
 - **Return**: The modem&#x27;s IMSI as a String.
 
-#### functiongetSimStatus
-<a id="a04fe0ca24dc592e8e564c9669fd4a314"></a>
+#### function getSimStatus(uint32_t)
+
+<a id="a04fe0ca24dc592e8e564c9669fd4a314"></a>&#8203;
 
 ```cpp
-[SimStatus](../files/_tiny_gsm_g_p_r_s_8tpp.md#a88faf9e645594ddb7300d159bc0fe5e0) getSimStatus(uint32_t timeout_ms = 10000L)
-
+SimStatus getSimStatus(uint32_t timeout_ms = 10000L)
 ```
-
-
 
 - **Parameters**:
   - **timeout_ms** The timeout in milliseconds to wait for a response.
@@ -111,17 +97,13 @@ String getIMSI()
 
 ### GPRS functions
 
+#### function gprsConnect(const char \*, const char \*, const char \*)
 
-
-#### functiongprsConnect
-<a id="a23ddc191f39cb31d183d91bc89b4bd44"></a>
+<a id="a23ddc191f39cb31d183d91bc89b4bd44"></a>&#8203;
 
 ```cpp
 bool gprsConnect(const char * apn, const char * user = nullptr, const char * pwd = nullptr)
-
 ```
-
-
 
 - **Parameters**:
   - **apn** The Access Point Name (APN) of the network.
@@ -129,55 +111,46 @@ bool gprsConnect(const char * apn, const char * user = nullptr, const char * pwd
   - **pwd** The password for the APN (optional).
 - **Return**: True if the connection was successful, false otherwise.
 
-#### functiongprsDisconnect
-<a id="aa6decbde976ddbdee7e0d5a0047f46da"></a>
+#### function gprsDisconnect()
+
+<a id="aa6decbde976ddbdee7e0d5a0047f46da"></a>&#8203;
 
 ```cpp
 bool gprsDisconnect()
-
 ```
-
-
 
 - **Return**: True if the disconnection was successful, false otherwise.
 
-#### functionisGprsConnected
-<a id="a047ca5d9e0d99bcc87e5dbce11403aec"></a>
+#### function isGprsConnected()
+
+<a id="a047ca5d9e0d99bcc87e5dbce11403aec"></a>&#8203;
 
 ```cpp
 bool isGprsConnected()
-
 ```
-
-
 
 - **Return**: True if connected, false otherwise.
 
-#### functiongetOperator
-<a id="aa80d4559b92f4ab0d4a1142013364821"></a>
+#### function getOperator()
+
+<a id="aa80d4559b92f4ab0d4a1142013364821"></a>&#8203;
 
 ```cpp
 String getOperator()
-
 ```
-
-
 
 - **Return**: The current network operator as a String.
 
-#### functiongetProvider
-<a id="ab7e7f9a40980a4430c9320f307c0713d"></a>
+#### function getProvider()
+
+<a id="ab7e7f9a40980a4430c9320f307c0713d"></a>&#8203;
 
 ```cpp
 String getProvider()
-
 ```
-
-
 
 - **Return**: The current network provider as a String.
 
--------------------------------
+---
 
 Generated by [Doxygen](https://www.doxygen.nl) and [m.css](https://mcss.mosra.cz/) with templates from [doxybook2](https://github.com/matusnovak/doxybook2)
-Updated on 2026-09-11

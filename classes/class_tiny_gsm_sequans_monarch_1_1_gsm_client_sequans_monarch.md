@@ -1,11 +1,18 @@
 ---
-title: TinyGsmSequansMonarch::GsmClientSequansMonarch
+title: "TinyGsmSequansMonarch::GsmClientSequansMonarch"
+description: "Inner client."
+id: "class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch"
+kind: "class"
+project: "TinyGSM"
+version: "0.12.0"
+source_file: "src/TinyGsmClientSequansMonarch.h"
+source_line: 142
+generated_at: "2026-10-02"
 ---
 
 # TinyGsmSequansMonarch::GsmClientSequansMonarch (class)
 
 **Module:** **[TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.html)** **/** **[GsmClientSequansMonarch](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.html)**
-
 Inner client.
 
 `#include <src/TinyGsmClientSequansMonarch.h>`
@@ -15,79 +22,66 @@ Inherited by TinyGsmSequansMonarch::GsmClientSecureSequansMonarch
 
 ## Arduino Client interface
 
-
-
-### Public Functions
-
-|                | Name           |
-| -------------- | -------------- |
-| *virtual*<br>void | **[stop](class_gsm_client.md#a138ad35447383cc62d99c037743e4210)**(uint32_t maxWaitMs) <br>Close the client connection, with a specified maximum wait time for the operation. |
-| *override*<br>size_t | **[write](class_gsm_client.md#a528d5a4c7d75a6951ec236b7b46fcedb)**(const uint8_t * buf, size_t size) <br>Writes data out on the client using the modem send functionality. |
-| *override*<br>int | **[available](class_gsm_client.md#a5327499ee49bd0f7ca6ea292de7fe492)**() <br>Get the number of bytes available for in the client&#x27;s receive buffer. This returns the combined total of the number of bytes available in the TinyGSM fifo and the modem chip&#x27;s internal fifo (where supported). |
-| *override*<br>int | **[read](class_gsm_client.md#a2cd9c417964981283684cdea7ac7d3c2)**(uint8_t * buf, size_t size) <br>Read data from the client&#x27;s receive buffer into a user provided buffer. |
-| *override*<br>int | **[peek](class_gsm_client.md#aa684170a2aa623822ccc3d428568913e)**() <br>Peek at the next byte in the client&#x27;s receive buffer without removing it. |
-| *override*<br>void | **[flush](class_gsm_client.md#ad7f9b8cf52f29a390fafc3003f1ecd99)**() <br>Flush the client&#x27;s send buffer (ie, wait for all data to be sent). |
-| *override*<br>uint8_t | **[connected](class_gsm_client.md#a5eb01b0909582692e00b07c41ec7bd22)**() <br>Check if the client is connected. |
-| *override*<br> | **[operator bool](class_gsm_client.md#a4674f613e683a4b56ff42ac673573089)**() <br>Check if the client is connected (overrides operator bool). |
+| | Name |
+| --- | --- |
+| *virtual*<br>void | **[stop](class_gsm_client.md#a138ad35447383cc62d99c037743e4210)**(uint32_t maxWaitMs)<br>Close the client connection, with a specified maximum wait time for the operation. |
+| *override*<br>size_t | **[write](class_gsm_client.md#a528d5a4c7d75a6951ec236b7b46fcedb)**(const uint8_t \* buf, size_t size)<br>Writes data out on the client using the modem send functionality. |
+| *override*<br>int | **[available](class_gsm_client.md#a5327499ee49bd0f7ca6ea292de7fe492)**()<br>Get the number of bytes available for in the client's receive buffer. This returns the combined total of the number of bytes available in the TinyGSM fifo and the modem chip's internal fifo (where supported). |
+| *override*<br>int | **[read](class_gsm_client.md#a2cd9c417964981283684cdea7ac7d3c2)**(uint8_t \* buf, size_t size)<br>Read data from the client's receive buffer into a user provided buffer. |
+| *override*<br>int | **[peek](class_gsm_client.md#aa684170a2aa623822ccc3d428568913e)**()<br>Peek at the next byte in the client's receive buffer without removing it. |
+| *override*<br>void | **[flush](class_gsm_client.md#ad7f9b8cf52f29a390fafc3003f1ecd99)**()<br>Flush the client's send buffer (ie, wait for all data to be sent). |
+| *override*<br>uint8_t | **[connected](class_gsm_client.md#a5eb01b0909582692e00b07c41ec7bd22)**()<br>Check if the client is connected. |
+| *override*<br> | **[operator bool](class_gsm_client.md#a4674f613e683a4b56ff42ac673573089)**()<br>Check if the client is connected (overrides operator bool). |
 
 ## Extended Client API
 
-
-
-
 These functions are **NOT** virtual to avoid linker errors if one or more of them are not implemented in a derived class. Derived classes that implement these functions can hide the base class versions to implement them.
 
-### Public Functions
-
-|                | Name           |
-| -------------- | -------------- |
-| String | **[remoteIP](class_gsm_client.md#aad926ad92b0e7754620e9ab249ad73e8)**() <br>Get the remote IP address of the connected client. |
-| uint8_t | **[getMux](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0)**() <br>Get the <strong>zero-indexed</strong> position of the client in the corresponding modem&#x27;s socket array. |
-| uint8_t | **[getConnectionID](class_gsm_client.md#a198f6e1698d43841c3a1ab287bca914d)**() <br>Get the number that the modem uses internally to identify the connection. In most cases, this is the same as the socket position. |
+| | Name |
+| --- | --- |
+| String | **[remoteIP](class_gsm_client.md#aad926ad92b0e7754620e9ab249ad73e8)**()<br>Get the remote IP address of the connected client. |
+| uint8_t | **[getMux](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0)**()<br>Get the **zero-indexed** position of the client in the corresponding modem&#x27;s socket array. |
+| uint8_t | **[getConnectionID](class_gsm_client.md#a198f6e1698d43841c3a1ab287bca914d)**()<br>Get the number that the modem uses internally to identify the connection. In most cases, this is the same as the socket position. |
 
 ## Public Functions
 
-|                | Name           |
-| -------------- | -------------- |
-| *virtual*<br>*override*<br>bool | **[init](#abdce5494dec3d7fb899186676100de03)**([TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.md) * modem, uint8_t mux = 0) <br>Initialize the TCP client with a modem and optionally a multiplexing channel. |
-| *virtual*<br>*override*<br>int | **[connect](#a5d84ba6974495bdec507f7fdeff23c54)**(const char * host, uint16_t port, int timeout_s) <br>Connect to a server using a host name and port number, with a specified timeout. |
+| | Name |
+| --- | --- |
+| *virtual*<br>*override*<br>bool | **[init](#abdce5494dec3d7fb899186676100de03)**([TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.md) \* modem, uint8_t mux = 0)<br>Initialize the TCP client with a modem and optionally a multiplexing channel. |
+| *virtual*<br>*override*<br>int | **[connect](#a5d84ba6974495bdec507f7fdeff23c54)**(const char \* host, uint16_t port, int timeout_s)<br>Connect to a server using a host name and port number, with a specified timeout. |
 
 ## Public Functions Documentation
 
-### functioninit
-<a id="abdce5494dec3d7fb899186676100de03"></a>
+### function init(TinyGsmSequansMonarch \*, uint8_t)
+
+<a id="abdce5494dec3d7fb899186676100de03"></a>&#8203;
 
 ```cpp
-virtual bool init([TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.md) * modem, uint8_t mux = 0) override
-
+virtual bool init(TinyGsmSequansMonarch * modem, uint8_t mux = 0) override
 ```
-
-
-
-
 
 > [!NOTE]
 > The Monarch allows you choose the multiplexing channel number, but if the input mux channel number is already in use and other mux channels are available, this library will select the next available one. Use the [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) function to get the assigned multiplexing channel number after a successful connection.
 
+<!-- end alert -->
+
 - **Parameters**:
   - **modem** Modem instance used by this client.
-  - **mux** The <strong>zero-indexed</strong> position of this client in the corresponding modem&#x27;s socket array. This is <strong>NOT</strong> the identifier the Monarch uses internally to identify the socket. The Monarch uses 1-indexed multiplexing channel numbers, so this library will convert the 0-indexed mux number to a 1-indexed multiplexing channel number for the Monarch.
+  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. This is **NOT** the identifier the Monarch uses internally to identify the socket. The Monarch uses 1-indexed multiplexing channel numbers, so this library will convert the 0-indexed mux number to a 1-indexed multiplexing channel number for the Monarch.
 - **Return**: true if initialization was successful, false otherwise.
 
-### functionconnect
-<a id="a5d84ba6974495bdec507f7fdeff23c54"></a>
+### function connect(const char \*, uint16_t, int)
+
+<a id="a5d84ba6974495bdec507f7fdeff23c54"></a>&#8203;
 
 ```cpp
 virtual int connect(const char * host, uint16_t port, int timeout_s) override
-
 ```
-
-
-
-
 
 > [!TIP]
 > Every time you call the [connect()](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.md#a5d84ba6974495bdec507f7fdeff23c54) function, it will stop the socket if there was one and it was connected. It will also clear the receive buffer before connecting.
+
+<!-- end alert -->
 
 - **Parameters**:
   - **host** The host name of the server to connect to.
@@ -99,157 +93,130 @@ virtual int connect(const char * host, uint16_t port, int timeout_s) override
 
 ### Arduino Client interface
 
+#### function stop(uint32_t)
 
-
-#### functionstop
-<a id="a138ad35447383cc62d99c037743e4210"></a>
+<a id="a138ad35447383cc62d99c037743e4210"></a>&#8203;
 
 ```cpp
 virtual void stop(uint32_t maxWaitMs)
-
 ```
 
-
 If there is modem remaining in the modem buffer before the connection is closed, it will be dumped and lost.
-
-
 
 > [!NOTE]
 > The max wait time is the time to give the modem to close the connection cleanly. If there is modem remaining in the modem buffer before the connection is closed, the total time before this function returns may be longer than the max wait time, as dumping the modem buffer may take additional time.
 
+<!-- end alert -->
+
 - **Parameters**:
   - **maxWaitMs** The maximum time to wait for the connection to close, in milliseconds.
 
-#### functionwrite
-<a id="a528d5a4c7d75a6951ec236b7b46fcedb"></a>
+#### function write(const uint8_t \*, size_t)
+
+<a id="a528d5a4c7d75a6951ec236b7b46fcedb"></a>&#8203;
 
 ```cpp
 size_t write(const uint8_t * buf, size_t size) override
-
 ```
-
-
 
 - **Parameters**:
   - **buf** The buffer of data to send
   - **size** The size of the buffer
 - **Return**: The number of bytes written
 
-#### functionavailable
-<a id="a5327499ee49bd0f7ca6ea292de7fe492"></a>
+#### function available()
+
+<a id="a5327499ee49bd0f7ca6ea292de7fe492"></a>&#8203;
 
 ```cpp
 int available() override
-
 ```
-
-
 
 - **Return**: The number of bytes available in the client&#x27;s receive buffer.
 
-#### functionread
-<a id="a2cd9c417964981283684cdea7ac7d3c2"></a>
+#### function read(uint8_t \*, size_t)
+
+<a id="a2cd9c417964981283684cdea7ac7d3c2"></a>&#8203;
 
 ```cpp
 int read(uint8_t * buf, size_t size) override
-
 ```
-
-
 
 - **Parameters**:
   - **buf** The buffer to read data into.
   - **size** The maximum number of bytes to read.
 - **Return**: The number of bytes actually read.
 
-#### functionpeek
-<a id="aa684170a2aa623822ccc3d428568913e"></a>
+#### function peek()
+
+<a id="aa684170a2aa623822ccc3d428568913e"></a>&#8203;
 
 ```cpp
 int peek() override
-
 ```
-
-
 
 - **Return**: The next byte, or -1 if no data is available.
 
-#### functionflush
-<a id="ad7f9b8cf52f29a390fafc3003f1ecd99"></a>
+#### function flush()
+
+<a id="ad7f9b8cf52f29a390fafc3003f1ecd99"></a>&#8203;
 
 ```cpp
 void flush() override
-
 ```
 
+#### function connected()
 
-
-#### functionconnected
-<a id="a5eb01b0909582692e00b07c41ec7bd22"></a>
+<a id="a5eb01b0909582692e00b07c41ec7bd22"></a>&#8203;
 
 ```cpp
 uint8_t connected() override
-
 ```
-
-
 
 - **Return**: True if the client is connected, false otherwise.
 
-#### functionoperator bool
-<a id="a4674f613e683a4b56ff42ac673573089"></a>
+#### function operator bool()
+
+<a id="a4674f613e683a4b56ff42ac673573089"></a>&#8203;
 
 ```cpp
  operator bool() override
-
 ```
-
-
 
 ### Extended Client API
 
-
-
-
 These functions are **NOT** virtual to avoid linker errors if one or more of them are not implemented in a derived class. Derived classes that implement these functions can hide the base class versions to implement them.
 
-#### functionremoteIP
-<a id="aad926ad92b0e7754620e9ab249ad73e8"></a>
+#### function remoteIP()
+
+<a id="aad926ad92b0e7754620e9ab249ad73e8"></a>&#8203;
 
 ```cpp
 String remoteIP()
-
 ```
-
-
 
 - **Return**: The remote IP address as a String
 
-#### functiongetMux
-<a id="a9dc458d3a5eced0cfecdbdc72e06d6c0"></a>
+#### function getMux()
+
+<a id="a9dc458d3a5eced0cfecdbdc72e06d6c0"></a>&#8203;
 
 ```cpp
 uint8_t getMux()
-
 ```
-
-
 
 - **Return**: The socket position as a uint8_t
 
-#### functiongetConnectionID
-<a id="a198f6e1698d43841c3a1ab287bca914d"></a>
+#### function getConnectionID()
+
+<a id="a198f6e1698d43841c3a1ab287bca914d"></a>&#8203;
 
 ```cpp
 uint8_t getConnectionID()
-
 ```
-
-
 
 - **Return**: The internal connection number as a uint8_t
 
--------------------------------
+---
 
 Generated by [Doxygen](https://www.doxygen.nl) and [m.css](https://mcss.mosra.cz/) with templates from [doxybook2](https://github.com/matusnovak/doxybook2)
-Updated on 2026-09-11

@@ -1,27 +1,32 @@
 ---
-title: Digi XBee and XBee3 cellular and WiFi modules
+title: "Digi XBee and XBee3 cellular and WiFi modules"
+description: "Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules."
+id: "group__digi__xbee"
+kind: "group"
+project: "TinyGSM"
+version: "0.12.0"
+generated_at: "2026-10-02"
 ---
 
 # Digi XBee and XBee3 cellular and WiFi modules (group)
 
 **Module:** **[Supported Modules](group__group__supported__modules.html)** **/** **[Digi](group__group__digi.html)** **/** **[Digi XBee and XBee3 cellular and WiFi modules](group__digi__xbee.html)**
-
 Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
-
-
 
 ## Connection Information
 
 - Combined TCP/SSL sockets:
   - 1
   - The much more complicated (and unsupported) API mode is needed for multiplexing.
+  - 3 TLS profiles can be used (0, 1, 2)
 - Socket Buffering:
   - The modem does **not** have an internal buffer for incoming data.
   - You must set the buffer size in this library to be larger than your largest expected incoming packet, or you will lose incoming data.
 - Socket Numbering:
   - Only one socket is available in transparent/command mode, and it is always channel 0.
   - The mux argument on the client constructor and init() is ignored.
-**Todo**: [todo](todo.html#_todo000021)
+
+**Todo**: [todo](todo.html#_todo000022)
 
 ## Supported Public Functions
 
@@ -100,12 +105,11 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
     - [writeChanges(void)](../classes/class_tiny_gsm_x_bee.md#a6ccd761ccaebb0cf914de9ca663a8d26)
     - [exitCommand(void)](../classes/class_tiny_gsm_x_bee.md#a66ff7236862d153d277452fc37a43a27)
     - [exitAndFail(void)](../classes/class_tiny_gsm_x_bee.md#acd411093a44157682339ba225fb19e28)
-    - [readResponseString(uint32_t timeout_ms = 1000)](../classes/class_tiny_gsm_x_bee.md#ac8e6a48b1769315e815b2fc6b123c890)
-    - [readResponseInt(uint32_t timeout = 1000L)](../classes/class_tiny_gsm_x_bee.md#a27e23fb45f33680b66b188dc47a9a355)
+    - [readResponseString(uint32_t timeout_ms = 1000L)](../classes/class_tiny_gsm_x_bee.md#a1a72d1d73504a3896664c294cc2d09f5)
+    - [readResponseInt(uint32_t timeout_ms = 1000L)](../classes/class_tiny_gsm_x_bee.md#a58fd2a0081f95ca8a81abf6ad4950dd4)
     - [sendATGetString(GsmConstStr cmd)](../classes/class_tiny_gsm_x_bee.md#adc63f167bef2ee9a27173899b322978a)
-    - [changeSettingIfNeeded(GsmConstStr cmd, int16_t newValue, uint32_t timeout_ms = 1000L)](../classes/class_tiny_gsm_x_bee.md#a623d62e3cd13c71fbf87476836aa0166)
-    - [changeSettingIfNeeded(GsmConstStr cmd, String newValue, uint32_t timeout_ms = 1000L)](../classes/class_tiny_gsm_x_bee.md#a236f56458072ad8fb93101778011482e)
-    - [gotIPforSavedHost()](../classes/class_tiny_gsm_x_bee.md#a4c28681485897ab2e1c352d2b299e1e4)
+    - [changeSettingIfNeeded(commandType cmd, int16_t newValue, uint32_t timeout_ms = 1000L)](../classes/class_tiny_gsm_x_bee.md#ae3909d28c0986b374846756be9320d6a)
+    - [changeSettingIfNeeded(commandType cmd, String newValue, uint32_t timeout_ms = 1000L)](../classes/class_tiny_gsm_x_bee.md#a4d12d453b79f0c2865463939dc0570d3)
 - [GsmClientXBee](../classes/class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md)
   - Arduino Client interface ([TinyGsmTCP.tpp](../files/_tiny_gsm_t_c_p_8tpp.md))
     - [stop()](../classes/class_gsm_client.md#acac60bc3c9cb1e7d58e2b13833e4c720)
@@ -152,47 +156,47 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
 
 ## Classes
 
-|                | Name           |
-| -------------- | -------------- |
-| struct | **TinyGsmXBeeModemConfig** <br>Basic modem configurations for the Digi XBee and XBee3. |
-| struct | **TinyGsmXBeeTcpConfig** <br>TCP behavior and limits for the Digi XBee and XBee3. |
-| class | **TinyGsmXBee** <br>Class for the Digi XBee family of modems. |
-| class | **TinyGsmXBee::GsmClientXBee** <br>Inner client. |
-| class | **TinyGsmXBee::GsmClientSecureXBee** <br>Inner secure client. |
+| | Name |
+| --- | --- |
+| struct | **TinyGsmXBeeModemConfig** |
+| struct | **TinyGsmXBeeTcpConfig** |
+| class | **TinyGsmXBee** |
+| class | **TinyGsmXBee::GsmClientXBee** |
+| class | **TinyGsmXBee::GsmClientSecureXBee** |
 
 ## Types
 
-|                | Name           |
-| -------------- | -------------- |
-| enum class | [XBeeRegStatus](#gabb2f083476b151f9f987f4f13b490c61) { REG_OK = 0, REG_UNREGISTERED = 1, REG_SEARCHING = 2, REG_DENIED = 3, REG_UNKNOWN = 4 } <br>Registration status. |
-| enum class | [XBeeType](#ga500f7d35073f8590502262b80638047a) { XBEE_UNKNOWN = 0, XBEE_S6B_WIFI = 0x601, XBEE_LTE1_VZN = 0xB01, XBEE_3G = 0xB02, XBEE3_LTE1_ATT = 0xB06, XBEE3_LTEM_ATT = 0xB08, XBEE3_LTEM3 = 0xB0E } <br>The known types of XBees The values are responses to the HS command to get &quot;hardware series&quot;. |
+| | Name |
+| --- | --- |
+| enum class | [XBeeRegStatus](#gabb2f083476b151f9f987f4f13b490c61) { REG_OK = 0, REG_UNREGISTERED = 1, REG_SEARCHING = 2, REG_DENIED = 3, REG_UNKNOWN = 4 }<br>Registration status. |
+| enum class | [XBeeType](#ga500f7d35073f8590502262b80638047a) { XBEE_UNKNOWN = 0, XBEE_S6B_WIFI = 0x601, XBEE_LTE1_VZN = 0xB01, XBEE_3G = 0xB02, XBEE3_LTE1_ATT = 0xB06, XBEE3_LTEM_ATT = 0xB08, XBEE3_LTEM3 = 0xB0E }<br>The known types of XBees The values are responses to the HS command to get "hardware series". |
+
 ### XBeeRegStatus
-<a id="gabb2f083476b151f9f987f4f13b490c61"></a>
+
+<a id="gabb2f083476b151f9f987f4f13b490c61"></a>&#8203;
 
 | Enumerator | Value | Description |
-| ---------- | ----- | ----------- |
-| <a id="ggabb2f083476b151f9f987f4f13b490c61aa07e5d3f0f844e1d9cf98a0663b3d806"></a>REG_OK | 0 | Registered on the network. |
-| <a id="ggabb2f083476b151f9f987f4f13b490c61a32defd45dbfe90deba90d0f975bf987b"></a>REG_UNREGISTERED | 1 | Not registered on the network. |
-| <a id="ggabb2f083476b151f9f987f4f13b490c61aa594750c725ee43e3bf280da67f2d669"></a>REG_SEARCHING | 2 | Searching for network. |
-| <a id="ggabb2f083476b151f9f987f4f13b490c61afeab7478b9fdfd18915c9c113d65e151"></a>REG_DENIED | 3 | Registration denied. |
-| <a id="ggabb2f083476b151f9f987f4f13b490c61acba457ae7d1a3cca36b7aaf20b3eea56"></a>REG_UNKNOWN | 4 | Unknown registration status. |
-
+| --- | --- | --- |
+| <a id="ggabb2f083476b151f9f987f4f13b490c61aa07e5d3f0f844e1d9cf98a0663b3d806"></a>&#8203;REG_OK | 0 | Registered on the network. |
+| <a id="ggabb2f083476b151f9f987f4f13b490c61a32defd45dbfe90deba90d0f975bf987b"></a>&#8203;REG_UNREGISTERED | 1 | Not registered on the network. |
+| <a id="ggabb2f083476b151f9f987f4f13b490c61aa594750c725ee43e3bf280da67f2d669"></a>&#8203;REG_SEARCHING | 2 | Searching for network. |
+| <a id="ggabb2f083476b151f9f987f4f13b490c61afeab7478b9fdfd18915c9c113d65e151"></a>&#8203;REG_DENIED | 3 | Registration denied. |
+| <a id="ggabb2f083476b151f9f987f4f13b490c61acba457ae7d1a3cca36b7aaf20b3eea56"></a>&#8203;REG_UNKNOWN | 4 | Unknown registration status. |
 
 ### XBeeType
-<a id="ga500f7d35073f8590502262b80638047a"></a>
+
+<a id="ga500f7d35073f8590502262b80638047a"></a>&#8203;
 
 | Enumerator | Value | Description |
-| ---------- | ----- | ----------- |
-| <a id="gga500f7d35073f8590502262b80638047aae08b7680f4a1348e0fc1f565a188a37a"></a>XBEE_UNKNOWN | 0 | Unknown XBee type. |
-| <a id="gga500f7d35073f8590502262b80638047aa7789cd26ee28c1c7196b279c66291815"></a>XBEE_S6B_WIFI | 0x601 | Digi XBee Wi-Fi. |
-| <a id="gga500f7d35073f8590502262b80638047aa4d9cd2f80cc8b27bc44cd816ecacdbb2"></a>XBEE_LTE1_VZN | 0xB01 | Digi XBee Cellular LTE Cat 1. |
-| <a id="gga500f7d35073f8590502262b80638047aaa3c23767c68f32700c7401c5e7741625"></a>XBEE_3G | 0xB02 | Digi XBee Cellular 3G. |
-| <a id="gga500f7d35073f8590502262b80638047aa6dd9dbb111b848e667c5777013196f22"></a>XBEE3_LTE1_ATT | 0xB06 | Digi XBee3 Cellular LTE CAT 1. |
-| <a id="gga500f7d35073f8590502262b80638047aa5e2b82fefd12699ba0182476bf379a68"></a>XBEE3_LTEM_ATT | 0xB08 | Digi XBee3 Cellular LTE-M. |
-| <a id="gga500f7d35073f8590502262b80638047aa02c9bcc2d7509de0e22ea2ac29c80e6a"></a>XBEE3_LTEM3 | 0xB0E | Digi XBee3 Cellular LTE-M3. |
+| --- | --- | --- |
+| <a id="gga500f7d35073f8590502262b80638047aae08b7680f4a1348e0fc1f565a188a37a"></a>&#8203;XBEE_UNKNOWN | 0 | Unknown XBee type. |
+| <a id="gga500f7d35073f8590502262b80638047aa7789cd26ee28c1c7196b279c66291815"></a>&#8203;XBEE_S6B_WIFI | 0x601 | Digi XBee Wi-Fi. |
+| <a id="gga500f7d35073f8590502262b80638047aa4d9cd2f80cc8b27bc44cd816ecacdbb2"></a>&#8203;XBEE_LTE1_VZN | 0xB01 | Digi XBee Cellular LTE Cat 1. |
+| <a id="gga500f7d35073f8590502262b80638047aaa3c23767c68f32700c7401c5e7741625"></a>&#8203;XBEE_3G | 0xB02 | Digi XBee Cellular 3G. |
+| <a id="gga500f7d35073f8590502262b80638047aa6dd9dbb111b848e667c5777013196f22"></a>&#8203;XBEE3_LTE1_ATT | 0xB06 | Digi XBee3 Cellular LTE CAT 1. |
+| <a id="gga500f7d35073f8590502262b80638047aa5e2b82fefd12699ba0182476bf379a68"></a>&#8203;XBEE3_LTEM_ATT | 0xB08 | Digi XBee3 Cellular LTE-M. |
+| <a id="gga500f7d35073f8590502262b80638047aa02c9bcc2d7509de0e22ea2ac29c80e6a"></a>&#8203;XBEE3_LTEM3 | 0xB0E | Digi XBee3 Cellular LTE-M3. |
 
-
--------------------------------
+---
 
 Generated by [Doxygen](https://www.doxygen.nl) and [m.css](https://mcss.mosra.cz/) with templates from [doxybook2](https://github.com/matusnovak/doxybook2)
-Updated on 2026-09-11

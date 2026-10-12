@@ -1,66 +1,57 @@
 ---
-title: TinyGSM
+title: "TinyGSM"
+id: "indexpage"
+kind: "page"
+project: "TinyGSM"
+version: "0.12.0"
+source_file: "README.md"
+generated_at: "2026-10-02"
 ---
 
 # TinyGSM
-
-
-
 
 [](https://vshymanskyy.github.io/StandWithUkraine)
 
 A small Arduino library for AT-command-based internet modules, that just works.
 
-
 ## Overview
-
 
 ### Arduino Client interface support
 
 This library is easy to integrate with lots of sketches which use Ethernet or WiFi. **PubSubClient ([MQTT](http://mqtt.org/))**, **[Blynk](http://blynk.cc)**, **HTTP Client** and **File Download** examples are provided.
 
-### TinyGSM is tiny
-
-NOTE: These numbers are out of date. I'll update them someday.
-
-The complete WebClient example for Arduino Uno (via Software Serial) takes little resources:
-
-```
-Sketch uses 15022 bytes (46%) of program storage space. Maximum is 32256 bytes.
-Global variables use 574 bytes (28%) of dynamic memory, leaving 1474 bytes for local variables. Maximum is 2048 bytes.
-```
-Arduino GSM library uses 15868 bytes (49%) of Flash and 1113 bytes (54%) of RAM in a similar scenario. TinyGSM also pulls data gently from the modem (whenever possible), so it can operate on very little RAM. **Now, you have more space for your experiments.**
+**Todo**: [todo](todo.html#_todo000001)
 
 ## Supported modems
 
 - SIMCom SIM800 series (SIM800A, SIM800C, SIM800L, SIM800H, SIM808, SIM868)
-  - Previously tested by original author and current maintainer; updates not all tested because 2G is no longer available in the USA.
+  - Previously tested by original author and current maintainer; updates not all tested
 - SIMCom SIM900 series (SIM900A, SIM900D, SIM908, SIM968)
-  - Previously tested by current maintainer; updates not all tested because 2G is no longer available in the USA.
+  - Previously tested by current maintainer; updates not all tested
 - SIMCom WCDMA/HSPA/HSPA+ Modules (SIM5360, SIM5320, SIM5300E, SIM5300E/A)
   - Accepted as pull request and verified against manuals. Not personally tested by the maintainer.
 - SIMCom LTE Modules (SIM7100E, SIM7500E, SIM7500A, SIM7600C, SIM7600E)
   - Accepted as pull request and verified against manuals. Not personally tested by the maintainer.
 - SIMCom SIM7000E/A/G CAT-M1/NB-IoT Module
-  - Previously tested by current maintainer; updates not all tested because I fried mine.
+  - Previously tested by current maintainer; updates not all tested
 - SIMCom SIM7070/SIM7080/SIM7090 CAT-M1/NB-IoT Module
   - Tested by the current maintainer; currently her primary cellular module
 - SIMCom A7672x CAT-M1 Module
-  - Accepted as pull request, though I have concerns about the implementation. Not personally tested by the maintainer.
+  - Accepted as pull request. Not personally tested by the maintainer.
 - AI-Thinker A6, A6C, A7, A20
   - Previously tested by original author
 - ESP8266/ESP32 (AT commands interface, similar to GSM modems)
-  - Tested by the current maintainer; ESP32 is currently her primary wifi module
+  - Tested by the current maintainer; ESP32 is currently her primary WiFi module
 - Digi XBee WiFi and Cellular (using XBee command mode)
-  - Tested by the current maintainer
+  - Tested by the current maintainer, but *not recommended*
 - Neoway M590
   - Previously tested by original author
 - u-blox 2G, 3G, 4G, and LTE Cat1 Cellular Modems (many modules including LEON-G100, LISA-U2xx, SARA-G3xx, SARA-U2xx, TOBY-L2xx, LARA-R2xx, MPCI-L2xx)
-  - Tested by the current maintainer (SARA-U201 only)
+  - Previously tested by the current maintainer (SARA-U201 only); updates not all tested
 - u-blox LTE-M/NB-IoT Modems (SARA-R4xx, SARA-N4xx, SARA-R5xx, *but NOT SARA-N2xx*)
   - Tested by the current maintainer (SARA-R410M only)
 - Sequans Monarch LTE Cat M1/NB1 (VZM20Q)
-  - Previously tested by current maintainer; updates not all tested because I fried mine.
+  - Previously tested by current maintainer; updates not all tested
 - Quectel BG96
   - Tested by the current maintainer
 - Quectel BG95
@@ -70,28 +61,14 @@ Arduino GSM library uses 15868 bytes (49%) of Flash and 1113 bytes (54%) of RAM 
 - Quectel MC60 ***(alpha)***
   - Accepted as pull request, though I have concerns about the implementation. Not personally tested by the maintainer.
 
-### Supported boards/modules
-
-- EnviroDIY LTE Bee (SIM7080G)
-- EnviroDIY WiFi Bee (ESP32)
-- Arduino MKR GSM 1400
-- Sodaq GPRSbee (SIM800, SIM900)
-- Sodaq uBee (SARA U201, SARA R410M)
-- Microduino GSM
-- Adafruit FONA Mini Cellular GSM Breakout, 800/808 Shield, FONA 3G (SIM800)
-- Industruino GSM (SIM800)
-- Dragino NB-IoT Bee (BG96)
-- Digi XBee S6B, XBee LTE Cat 1, XBee3 LTE Cat 1, XBee3 CatM
-- Nimbelink Skywire/Airgain NL-SW-LTE-QBG96, NL-SW-LTE-QBG95 (BG95, BG96)
-- RAK WisLTE ***(alpha)***
-- ... other modules, based on supported modems. Some boards require [**special configuration**](https://github.com/vshymanskyy/TinyGSM/wiki/Board-configuration).
 Watch this repo for new updates! And of course, contributions are welcome ;)
 
 ## Features
 
-
 > [!TIP]
 > There is a full table with all functions available by module.
+
+<!-- end alert -->
 
 ## Credits
 
@@ -116,18 +93,18 @@ Watch this repo for new updates! And of course, contributions are welcome ;)
 
 ## Getting Started
 
-
 ### First Steps
 
 1. Using your phone:
-  - Disable PIN code on the SIM card
-  - Check your balance
-  - Check that APN, User, Pass are correct and you have internet
-2. Ensure the SIM card is correctly inserted into the module
-3. Ensure that GSM antenna is firmly attached
-4. Ensure that you have a stable power supply to the module of at least **2A**.
-5. Check if serial connection is working (Hardware Serial is recommended) Send an `AT` command using [this sketch](../pages/tool_at_debug.md#md_extras_2tools_2_a_t___debug_2_read_me)
-6. Try out the [WebClient](https://github.com/vshymanskyy/TinyGSM/blob/master/examples/WebClient/WebClient.ino) example
+
+- Disable PIN code on the SIM card
+- Check your balance
+- Check that APN, User, Pass are correct and you have internet
+1. Ensure the SIM card is correctly inserted into the module
+2. Ensure that GSM antenna is firmly attached
+3. Ensure that you have a stable power supply to the module of at least **2A**.
+4. Check if serial connection is working (Hardware Serial is recommended) Send an `AT` command using [this sketch](../pages/tool_at_debug.md#md_extras_2tools_2_a_t___debug_2_read_me)
+5. Try out the [WebClient](https://github.com/vshymanskyy/TinyGSM/blob/master/examples/WebClient/WebClient.ino) example
 
 ### Writing your own code
 
@@ -191,7 +168,6 @@ For GPRS data streams, this library provides the standard [Arduino Client](https
 
 ## Troubleshooting
 
-
 ### Ensure stable data &amp; power connection
 
 Most modules require ***as much as 2A*** to properly connect to the network. This is 4x what a &quot;standard&quot; USB will supply! Improving the power supply actually solves stability problems in **many** cases!
@@ -220,6 +196,7 @@ Sometimes (especially if you played with AT commands), your module configuration
 - Can't connect to the server
 - Sent/received data contains invalid bytes
 - etc.
+
 To return module to **Factory Defaults**, use this sketch: File -&gt; Examples -&gt; TinyGSM -&gt; tools -&gt; [FactoryReset](https://github.com/vshymanskyy/TinyGSM/blob/master/extras/tools/FactoryReset/FactoryReset.ino)
 
 In some cases, you may need to set an initial APN to connect to the cellular network. Try using the `gprsConnect(APN)` function to set an initial APN if you are unable to register on the network. You may need set the APN again after registering. (In most cases, you should set the APN after registration.)
@@ -239,6 +216,7 @@ If the diagnostics fail, uncomment this line to output some debugging comments f
 ```cpp
 #define TINY_GSM_DEBUG SerialMon
 ```
+
 In any custom code, `TINY_GSM_DEBUG` must be defined before including the TinyGSM library.
 
 If you are unable to see any obvious errors in the library debugging, use [StreamDebugger](https://github.com/vshymanskyy/StreamDebugger) to copy the entire AT command sequence to the main serial port. In the diagnostics example, simply uncomment the line:
@@ -246,6 +224,7 @@ If you are unable to see any obvious errors in the library debugging, use [Strea
 ```cpp
 #define DUMP_AT_COMMANDS
 ```
+
 In custom code, you can add this snippet:
 
 ```cpp
@@ -267,6 +246,7 @@ This library opens a TCP (or SSL) connection to a server. In the [OSI model](htt
   - If you are testing with PostMan, make sure you un-hide and look at the "auto-generated" headers; you'll probably be surprised by how many of them there are.
 - Use `client.print(&quot;...&quot;)`, or `client.write(buf, #)`, or even `client.write(String(&quot;...&quot;))`, not `client.write(&quot;...&quot;)` to help prevent text being sent out one character at a time (typewriter style)
 - Enclose the entirety of each header or line within a single string or print statement
+
 Use this:
 
 ```cpp
@@ -274,11 +254,13 @@ char buffer[128] = "";
 int len = snprintf(buffer, sizeof(buffer), "GET %s HTTP/1.1\r\n", resource);
 client.write((uint8_t*)buffer, len);
 ```
+
 or this:
 
 ```cpp
 client.print(String("GET ") + resource + " HTTP/1.1\r\n");
 ```
+
 instead of this:
 
 ```cpp
@@ -286,6 +268,7 @@ client.print("GET ");
 client.print(resource);
 client.println(" HTTP/1.1");
 ```
+
 - Make sure there is one entirely blank line between the last header and the content of any POST request.
   - Add two lines to the last header `client.print(&quot;....\r\n\r\n&quot;)` or put in an extra `client.println()`
   - This is an HTTP requirement and is really easy to miss.
@@ -295,7 +278,6 @@ client.println(" HTTP/1.1");
 When using `SoftwareSerial` (on Uno, Nano, etc), the speed **115200** may not work. Try selecting **57600**, **38400**, or even lower - the one that works best for you. In some cases **9600** is unstable, but using **38400** helps, etc. Be sure to set correct TX/RX pins in the sketch. Please note that not every Arduino pin can serve as TX or RX pin. **Read more about AVR Serial options and configuration [on Paul Stroffregen's site](https://www.pjrc.com/teensy/td_libs_AltSoftSerial.html) and [the Arduino reference site](https://www.arduino.cc/en/Reference/SoftwareSerial).**
 
 ### ESP32 Notes
-
 
 #### HardwareSerial
 
@@ -321,14 +303,12 @@ Some, but not all, versions of the SIM800 support SSL. Having SSL support depend
 
 There are two versions of the SIM7000 code, one using `TINY_GSM_MODEM_SIM7000` and another with `TINY_GSM_MODEM_SIM7000SSL`. The `TINY_GSM_MODEM_SIM7000` version *does not support SSL* but supports up to 8 simultaneous connections. The `TINY_GSM_MODEM_SIM7000SSL` version supports both SSL *and unsecured connections* with up to 2 simultaneous connections. So why are there two versions? The &quot;SSL&quot; version uses the SIM7000&#x27;s &quot;application&quot; commands while the other uses the &quot;TCP-IP toolkit&quot;. Depending on your region/firmware, one or the other may not work for you. Try both and use whichever is more stable. If you do not need SSL, I recommend starting with `TINY_GSM_MODEM_SIM7000`.
 
-
 ---
 
 ## License
 
 This project is released under The GNU Lesser General Public License (LGPL-3.0)
 
--------------------------------
+---
 
 Generated by [Doxygen](https://www.doxygen.nl) and [m.css](https://mcss.mosra.cz/) with templates from [doxybook2](https://github.com/matusnovak/doxybook2)
-Updated on 2026-09-11

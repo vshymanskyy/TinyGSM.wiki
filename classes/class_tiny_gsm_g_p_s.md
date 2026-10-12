@@ -1,83 +1,75 @@
 ---
-title: TinyGsmGPS
+title: "TinyGsmGPS"
+description: "The CRTP parent class for GPS functions."
+id: "class_tiny_gsm_g_p_s"
+kind: "class"
+project: "TinyGSM"
+version: "0.12.0"
+source_file: "src/TinyGsmGPS.tpp"
+source_line: 21
+generated_at: "2026-10-02"
 ---
 
 # TinyGsmGPS (class)
 
 **Module:** **[TinyGsmGPS](class_tiny_gsm_g_p_s.html)**
-
 The CRTP parent class for GPS functions.
 
 `#include <src/TinyGsmGPS.tpp>`
 
-
 ## GPS (GNSS, GLONASS) functions
 
-
-
-### Public Functions
-
-|                | Name           |
-| -------------- | -------------- |
-| bool | **[enableGPS](#a2e2ba379f9703e75cd9fcccbaa612b14)**() <br>Enable the GPS module. |
-| bool | **[disableGPS](#a0a241f7bc6888f1f3029bf05a3eb7447)**() <br>Disable the GPS module. |
-| String | **[getGPSraw](#a72ee31b48c9c88b9e58e0990a49fc070)**() <br>Get the raw GPS data string. |
-| bool | **[getGPS](#a74e228fb9ee58595c6d009a1cc1ed299)**(float * lat, float * lon, float * speed = 0, float * alt = 0, int * vsat = 0, int * usat = 0, float * accuracy = 0, int * year = 0, int * month = 0, int * day = 0, int * hour = 0, int * minute = 0, int * second = 0) <br>Get the GPS location data. |
-| bool | **[getGPSTime](#a80b8c15b45600f4ea898ed3a6050c0d4)**(int * year, int * month, int * day, int * hour, int * minute, int * second) <br>Get the time associated with the GPS data. |
-| String | **[setGNSSMode](#a06c014af9726e678f7ca075a7861b840)**(uint8_t mode, bool dpo) <br>Set the GNSS mode. |
-| uint8_t | **[getGNSSMode](#a4890bbf0e624e696509d5fb196d50b3a)**() <br>Get the current GNSS mode. |
+| | Name |
+| --- | --- |
+| bool | **[enableGPS](#a2e2ba379f9703e75cd9fcccbaa612b14)**()<br>Enable the GPS module. |
+| bool | **[disableGPS](#a0a241f7bc6888f1f3029bf05a3eb7447)**()<br>Disable the GPS module. |
+| String | **[getGPSraw](#a72ee31b48c9c88b9e58e0990a49fc070)**()<br>Get the raw GPS data string. |
+| bool | **[getGPS](#a74e228fb9ee58595c6d009a1cc1ed299)**(float \* lat, float \* lon, float \* speed = 0, float \* alt = 0, int \* vsat = 0, int \* usat = 0, float \* accuracy = 0, int \* year = 0, int \* month = 0, int \* day = 0, int \* hour = 0, int \* minute = 0, int \* second = 0)<br>Get the GPS location data. |
+| bool | **[getGPSTime](#a80b8c15b45600f4ea898ed3a6050c0d4)**(int \* year, int \* month, int \* day, int \* hour, int \* minute, int \* second)<br>Get the time associated with the GPS data. |
+| String | **[setGNSSMode](#a06c014af9726e678f7ca075a7861b840)**(uint8_t mode, bool dpo)<br>Set the GNSS mode. |
+| uint8_t | **[getGNSSMode](#a4890bbf0e624e696509d5fb196d50b3a)**()<br>Get the current GNSS mode. |
 
 ## Public Functions Documentation
 
 ### GPS (GNSS, GLONASS) functions
 
+#### function enableGPS()
 
-
-#### functionenableGPS
-<a id="a2e2ba379f9703e75cd9fcccbaa612b14"></a>
+<a id="a2e2ba379f9703e75cd9fcccbaa612b14"></a>&#8203;
 
 ```cpp
 bool enableGPS()
-
 ```
-
-
 
 - **Return**: True if the GPS module was successfully enabled, false otherwise.
 
-#### functiondisableGPS
-<a id="a0a241f7bc6888f1f3029bf05a3eb7447"></a>
+#### function disableGPS()
+
+<a id="a0a241f7bc6888f1f3029bf05a3eb7447"></a>&#8203;
 
 ```cpp
 bool disableGPS()
-
 ```
-
-
 
 - **Return**: True if the GPS module was successfully disabled, false otherwise.
 
-#### functiongetGPSraw
-<a id="a72ee31b48c9c88b9e58e0990a49fc070"></a>
+#### function getGPSraw()
+
+<a id="a72ee31b48c9c88b9e58e0990a49fc070"></a>&#8203;
 
 ```cpp
 String getGPSraw()
-
 ```
-
-
 
 - **Return**: The raw GPS data string.
 
-#### functiongetGPS
-<a id="a74e228fb9ee58595c6d009a1cc1ed299"></a>
+#### function getGPS(float \*, float \*, float \*, float \*, int \*, int \*, float \*, int \*, int \*, int \*, int \*, int \*, int \*)
+
+<a id="a74e228fb9ee58595c6d009a1cc1ed299"></a>&#8203;
 
 ```cpp
 bool getGPS(float * lat, float * lon, float * speed = 0, float * alt = 0, int * vsat = 0, int * usat = 0, float * accuracy = 0, int * year = 0, int * month = 0, int * day = 0, int * hour = 0, int * minute = 0, int * second = 0)
-
 ```
-
-
 
 - **Parameters**:
   - **lat** Pointer to store the latitude.
@@ -95,15 +87,13 @@ bool getGPS(float * lat, float * lon, float * speed = 0, float * alt = 0, int * 
   - **second** Pointer to store the second (optional).
 - **Return**: True if the GPS data was successfully retrieved, false otherwise.
 
-#### functiongetGPSTime
-<a id="a80b8c15b45600f4ea898ed3a6050c0d4"></a>
+#### function getGPSTime(int \*, int \*, int \*, int \*, int \*, int \*)
+
+<a id="a80b8c15b45600f4ea898ed3a6050c0d4"></a>&#8203;
 
 ```cpp
 bool getGPSTime(int * year, int * month, int * day, int * hour, int * minute, int * second)
-
 ```
-
-
 
 - **Parameters**:
   - **year** Pointer to store the year.
@@ -114,34 +104,29 @@ bool getGPSTime(int * year, int * month, int * day, int * hour, int * minute, in
   - **second** Pointer to store the second.
 - **Return**: True if the GPS time data was successfully retrieved, false otherwise.
 
-#### functionsetGNSSMode
-<a id="a06c014af9726e678f7ca075a7861b840"></a>
+#### function setGNSSMode(uint8_t, bool)
+
+<a id="a06c014af9726e678f7ca075a7861b840"></a>&#8203;
 
 ```cpp
 String setGNSSMode(uint8_t mode, bool dpo)
-
 ```
-
-
 
 - **Parameters**:
   - **mode** The GNSS mode to set.
   - **dpo** Whether to enable or disable DPO.
 - **Return**: The result of the operation.
 
-#### functiongetGNSSMode
-<a id="a4890bbf0e624e696509d5fb196d50b3a"></a>
+#### function getGNSSMode()
+
+<a id="a4890bbf0e624e696509d5fb196d50b3a"></a>&#8203;
 
 ```cpp
 uint8_t getGNSSMode()
-
 ```
-
-
 
 - **Return**: The current GNSS mode.
 
--------------------------------
+---
 
 Generated by [Doxygen](https://www.doxygen.nl) and [m.css](https://mcss.mosra.cz/) with templates from [doxybook2](https://github.com/matusnovak/doxybook2)
-Updated on 2026-09-11
