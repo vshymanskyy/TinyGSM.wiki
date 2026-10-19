@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientA7672x.h"
-source_line: 156
-generated_at: "2026-10-02"
+source_line: 163
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmA7672X::GsmClientA7672X (class)
@@ -18,7 +18,6 @@ Inner client.
 `#include <src/TinyGsmClientA7672x.h>`
 
 Inherits from GsmClient&lt;TinyGsmA7672X, TinyGsmA7672XTcpConfig&gt;
-Inherited by TinyGsmA7672X::GsmClientSecureA7672X
 
 ## Arduino Client interface
 

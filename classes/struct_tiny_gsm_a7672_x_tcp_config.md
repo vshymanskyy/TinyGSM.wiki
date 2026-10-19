@@ -6,8 +6,8 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientA7672x.h"
-source_line: 110
-generated_at: "2026-10-02"
+source_line: 106
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmA7672XTcpConfig (struct)
@@ -20,8 +20,6 @@ The module supports 10 TCP sockets or 2 SSL sockets.
 **Todo**: [todo](todo.html#_todo000004)
 
 **Todo**: [todo](todo.html#_todo000005)
-
-The module also supports 10 SSL contexts. The SSL context is a collection of SSL settings, not the connection identifier. This library always uses SSL context 0.
 
 The secure send data command, CCHSEND, can handle up to 2048 bytes of input, but the unsecured CIPSEND command will only accept 1500, so we'll take the smaller number as the maximum send size.
 

@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientESP32.h"
-source_line: 146
-generated_at: "2026-10-02"
+source_line: 159
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmESP32::GsmClientESP32 (class)
@@ -18,7 +18,6 @@ Inner client.
 `#include <src/TinyGsmClientESP32.h>`
 
 Inherits from GsmClient&lt;TinyGsmESP32, TinyGsmESP32TcpConfig&gt;
-Inherited by TinyGsmESP32::GsmClientSecureESP32
 
 ## Arduino Client interface
 

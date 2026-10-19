@@ -6,8 +6,8 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientBG96.h"
-source_line: 90
-generated_at: "2026-10-02"
+source_line: 86
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmBG96TcpConfig (struct)
@@ -15,9 +15,7 @@ generated_at: "2026-10-02"
 **Module:** **[TinyGsmBG96TcpConfig](struct_tiny_gsm_b_g96_tcp_config.html)**
 TCP behavior and limits for Quectel BG96 and BG95.
 
-The BG95/BG96 supports 12 sockets (0-11); any of them can be SSL
-
-The BG95/BG96 also supports 6 SSL contexts (0-5) The SSL context is a collection of SSL settings, not the connection identifier. This library always uses SSL context 0.
+The BG95/BG96 supports 12 sockets (0-11); any of them can be SSL.
 
 When sending data QISEND and QSSLSEND both accept up to 1460 bytes of input.
 

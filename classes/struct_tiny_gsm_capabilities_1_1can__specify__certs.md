@@ -6,8 +6,8 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmCapabilities.h"
-source_line: 130
-generated_at: "2026-10-02"
+source_line: 143
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmCapabilities::can_specify_certs (struct)
@@ -22,7 +22,7 @@ Detect if a modem type can specify certificates.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmSSL&lt;T&gt;, T&gt;
+Inherits from integral_constant&lt;bool, false&gt;
 
 ---
 

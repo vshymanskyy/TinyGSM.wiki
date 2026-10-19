@@ -6,8 +6,8 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmCapabilities.h"
-source_line: 123
-generated_at: "2026-10-02"
+source_line: 131
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmCapabilities::has_ssl (struct)
@@ -22,7 +22,7 @@ Detect if a modem type has SSL/TLS support.
 
 `#include <src/TinyGsmCapabilities.h>`
 
-Inherits from is_base_of&lt;TinyGsmSSL&lt;T&gt;, T&gt;
+Inherits from integral_constant&lt;bool, false&gt;
 
 ---
 

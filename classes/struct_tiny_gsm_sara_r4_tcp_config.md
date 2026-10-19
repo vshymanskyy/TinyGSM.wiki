@@ -6,8 +6,8 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientSaraR4.h"
-source_line: 97
-generated_at: "2026-10-02"
+source_line: 94
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmSaraR4TcpConfig (struct)
@@ -16,8 +16,6 @@ generated_at: "2026-10-02"
 TCP behavior and limits for the u-blox SARA-R4.
 
 Per the manual, 7 standard sockets or 4 SSL sockets can be managed.
-
-Also supports 5 SSL contexts (0-4), but this library hard-codes to 0. The SSL context is collection of SSL settings, not the connection identifier.
 
 **Todo**: [todo](todo.html#_todo000012)
 

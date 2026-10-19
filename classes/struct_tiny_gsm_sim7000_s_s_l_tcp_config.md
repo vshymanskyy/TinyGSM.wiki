@@ -6,16 +6,14 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientSIM7000SSL.h"
-source_line: 71
-generated_at: "2026-10-02"
+source_line: 68
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmSim7000SSLTcpConfig (struct)
 
 **Module:** **[TinyGsmSim7000SSLTcpConfig](struct_tiny_gsm_sim7000_s_s_l_tcp_config.html)**
 TCP behavior and limits for the SIMCom SIM7000 (SSL toolkit).
-
-Also supports 6 SSL contexts (0-5) The SSL context is collection of SSL settings, not the connection identifier.
 
 **Todo**: [todo](todo.html#_todo000015)
 

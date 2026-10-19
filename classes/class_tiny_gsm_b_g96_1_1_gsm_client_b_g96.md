@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientBG96.h"
-source_line: 134
-generated_at: "2026-10-02"
+source_line: 141
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmBG96::GsmClientBG96 (class)
@@ -18,7 +18,6 @@ Inner client.
 `#include <src/TinyGsmClientBG96.h>`
 
 Inherits from GsmClient&lt;TinyGsmBG96, TinyGsmBG96TcpConfig&gt;
-Inherited by TinyGsmBG96::GsmClientSecureBG96
 
 ## Arduino Client interface
 

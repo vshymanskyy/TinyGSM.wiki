@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientESP32.h"
-source_line: 121
-generated_at: "2026-10-02"
+source_line: 131
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmESP32 (class)
@@ -22,15 +22,17 @@ Class for the Espressif ESP32 modem, which is a Wi-Fi module with SSL support.
 
 `#include <src/TinyGsmClientESP32.h>`
 
-Inherits from TinyGsmEspressif&lt;TinyGsmESP32, TinyGsmESP32ModemConfig&gt;, TinyGsmTCP&lt;TinyGsmESP32, TinyGsmESP32TcpConfig&gt;, TinyGsmSSL&lt;TinyGsmESP32&gt;, TinyGsmTime&lt;TinyGsmESP32&gt;, TinyGsmNTP&lt;TinyGsmESP32&gt;
+Inherits from TinyGsmEspressif&lt;TinyGsmESP32, TinyGsmESP32ModemConfig&gt;, TinyGsmTCP&lt;TinyGsmESP32, TinyGsmESP32TcpConfig&gt;, TinyGsmSSL&lt;TinyGsmESP32, TinyGsmESP32SslConfig&gt;, TinyGsmTime&lt;TinyGsmESP32&gt;, TinyGsmNTP&lt;TinyGsmESP32&gt;
 
 ## Public Types
 
 | | Name |
 | --- | --- |
 | class | GsmClientESP32 |
-| class | TinyGsmESP32::GsmClientSecureESP32 |
+| class | GsmClientSecureESP32 |
+| class | GsmSecureContextESP32 |
 | typedef typename [ModemConfig::RegStatus](../modules/group__espressif__esp32.md#gad66900239d14bfe89e92613a9c678db9) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
+| typedef ::GsmSecureContext< [TinyGsmESP32](class_tiny_gsm_e_s_p32.md), [TinyGsmESP32SslConfig](struct_tiny_gsm_e_s_p32_ssl_config.md) > | [gsmSecureContext](class_tiny_gsm_s_s_l.md#a5a7349e8ade6096a0d0ff0597ffd94e0)<br>The SSL context type used by this modem. |
 
 ## Basic functions
 
@@ -100,14 +102,14 @@ Inherits from TinyGsmEspressif&lt;TinyGsmESP32, TinyGsmESP32ModemConfig&gt;, Tin
 
 | | Name |
 | --- | --- |
-| bool | **[loadCertificate](class_tiny_gsm_s_s_l.md#a37576ebb1da4957d50bfdb00d7bfb5d4)**(const char \* certificateName, const char \* cert, const uint16_t len)<br>Load a new certificate onto the module. |
-| bool | **[deleteCertificate](class_tiny_gsm_s_s_l.md#ae5c88e14a3e8705f6f3539b134158bb5)**(const char \* filename)<br>Delete a certificate by name from the module's filesystem. |
-| bool | **[printCertificate](class_tiny_gsm_s_s_l.md#a3d084d7193a77544042f263ea44d0153)**(const char \* filename, Stream & print_stream)<br>Print the contents of a certificate file to a stream. |
-| bool | **[convertCertificate](class_tiny_gsm_s_s_l.md#ac424ebd0ca5eec2fe28b0cc20063f059)**([CertificateType](../files/_tiny_gsm_s_s_l_8tpp.md#a6e82b467d34d0e9d9706525ace1db58a) cert_type, const char \* filename)<br>Converts a certificate file into a format usable by the modem for SSL connections. |
-| bool | **[convertCACertificate](class_tiny_gsm_s_s_l.md#a29a6ab204f3b19dab26a859590808e8f)**(const char \* ca_cert_name)<br>Convert a certificate authority (CA) certificate. |
-| bool | **[convertClientCertificates](class_tiny_gsm_s_s_l.md#ac88c474323560ed3772a6486dad3b2fa)**(const char \* client_cert_name, const char \* client_cert_key)<br>Convert a client certificate and its corresponding key. |
-| bool | **[convertPSKandID](class_tiny_gsm_s_s_l.md#a5feec123351eb37fcad6c69c872f4d8c)**(const char \* psk, const char \* pskIdent)<br>Convert a pre-shared key (PSK) and its corresponding identity. |
-| bool | **[convertPSKTable](class_tiny_gsm_s_s_l.md#afd308f593e5bea36e102f005e87971e5)**(const char \* psk_table_name)<br>Convert a pre-shared key (PSK) table file. |
+| bool | **[loadCertificate](class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)**(const char \* certificateName, const char \* cert, const uint16_t len)<br>Load a new certificate onto the module. |
+| bool | **[deleteCertificate](class_tiny_gsm_s_s_l.md#adff60b033191fedc513c3f6c7445cca8)**(const char \* filename)<br>Delete a certificate by name from the module's filesystem. |
+| bool | **[printCertificate](class_tiny_gsm_s_s_l.md#aef557d4519efee86cc40853b0b81d2cf)**(const char \* filename, Stream & print_stream)<br>Print the contents of a certificate file to a stream. |
+| bool | **[convertCertificate](class_tiny_gsm_s_s_l.md#a22183a2218bb051e3ffe77956cbbdecd)**([CertificateType](../files/_tiny_gsm_s_s_l_8tpp.md#a6e82b467d34d0e9d9706525ace1db58a) cert_type, const char \* filename)<br>Converts a certificate file into a format usable by the modem for SSL connections. |
+| bool | **[convertCACertificate](class_tiny_gsm_s_s_l.md#a6aac45005be7a1ea6ea9c0bf724dce3d)**(const char \* ca_cert_name)<br>Convert a certificate authority (CA) certificate. |
+| bool | **[convertClientCertificates](class_tiny_gsm_s_s_l.md#a5e2b4dbc27be176787ec442cb83601a3)**(const char \* client_cert_name, const char \* client_cert_key)<br>Convert a client certificate and its corresponding key. |
+| bool | **[convertPSKandID](class_tiny_gsm_s_s_l.md#a6593bdcff80e1032d216dadedc91adc8)**(const char \* psk, const char \* pskIdent)<br>Convert a pre-shared key (PSK) and its corresponding identity. |
+| bool | **[convertPSKTable](class_tiny_gsm_s_s_l.md#aad1719af492eabcff57899371c56440b)**(const char \* psk_table_name)<br>Convert a pre-shared key (PSK) table file. |
 
 ## Time functions
 
@@ -148,11 +150,21 @@ Inherits from TinyGsmEspressif&lt;TinyGsmESP32, TinyGsmESP32ModemConfig&gt;, Tin
 
 ### class GsmClientESP32
 
-### class TinyGsmESP32::GsmClientSecureESP32
+### class GsmClientSecureESP32
+
+### class GsmSecureContextESP32
 
 ### typedef regStatusType
 
 <a id="aaea225677f054ad2f5ea23918b11e7f0"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef gsmSecureContext
+
+<a id="a5a7349e8ade6096a0d0ff0597ffd94e0"></a>&#8203;
 
 ```cpp
 ;
@@ -718,7 +730,7 @@ void maintain()
 
 #### function loadCertificate(const char \*, const char \*, const uint16_t)
 
-<a id="a37576ebb1da4957d50bfdb00d7bfb5d4"></a>&#8203;
+<a id="afa8ff0e3881bb5b025cb6daf2b4efa02"></a>&#8203;
 
 ```cpp
 bool loadCertificate(const char * certificateName, const char * cert, const uint16_t len)
@@ -734,7 +746,7 @@ Load a new certificate onto the module, including the whole text of the certific
 
 #### function deleteCertificate(const char \*)
 
-<a id="ae5c88e14a3e8705f6f3539b134158bb5"></a>&#8203;
+<a id="adff60b033191fedc513c3f6c7445cca8"></a>&#8203;
 
 ```cpp
 bool deleteCertificate(const char * filename)
@@ -748,7 +760,7 @@ NOTE: The functions for deleting a certificate rarely depend on the certificate 
 
 #### function printCertificate(const char \*, Stream &)
 
-<a id="a3d084d7193a77544042f263ea44d0153"></a>&#8203;
+<a id="aef557d4519efee86cc40853b0b81d2cf"></a>&#8203;
 
 ```cpp
 bool printCertificate(const char * filename, Stream & print_stream)
@@ -766,7 +778,7 @@ bool printCertificate(const char * filename, Stream & print_stream)
 
 #### function convertCertificate(CertificateType, const char \*)
 
-<a id="ac424ebd0ca5eec2fe28b0cc20063f059"></a>&#8203;
+<a id="a22183a2218bb051e3ffe77956cbbdecd"></a>&#8203;
 
 ```cpp
 bool convertCertificate(CertificateType cert_type, const char * filename)
@@ -781,7 +793,7 @@ For many (but not all!) modules, the certificate must be "converted" from a file
 
 #### function convertCACertificate(const char \*)
 
-<a id="a29a6ab204f3b19dab26a859590808e8f"></a>&#8203;
+<a id="a6aac45005be7a1ea6ea9c0bf724dce3d"></a>&#8203;
 
 ```cpp
 bool convertCACertificate(const char * ca_cert_name)
@@ -793,7 +805,7 @@ bool convertCACertificate(const char * ca_cert_name)
 
 #### function convertClientCertificates(const char \*, const char \*)
 
-<a id="ac88c474323560ed3772a6486dad3b2fa"></a>&#8203;
+<a id="a5e2b4dbc27be176787ec442cb83601a3"></a>&#8203;
 
 ```cpp
 bool convertClientCertificates(const char * client_cert_name, const char * client_cert_key)
@@ -808,7 +820,7 @@ In some cases, the two parts of the client certificate (the certificate itself a
 
 #### function convertPSKandID(const char \*, const char \*)
 
-<a id="a5feec123351eb37fcad6c69c872f4d8c"></a>&#8203;
+<a id="a6593bdcff80e1032d216dadedc91adc8"></a>&#8203;
 
 ```cpp
 bool convertPSKandID(const char * psk, const char * pskIdent)
@@ -823,7 +835,7 @@ In some cases, the two parts of the pre-shared key (the PSK itself and the ident
 
 #### function convertPSKTable(const char \*)
 
-<a id="afd308f593e5bea36e102f005e87971e5"></a>&#8203;
+<a id="aad1719af492eabcff57899371c56440b"></a>&#8203;
 
 ```cpp
 bool convertPSKTable(const char * psk_table_name)

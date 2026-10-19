@@ -5,7 +5,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "todo"
-generated_at: "2026-10-02"
+generated_at: "2026-10-19"
 ---
 
 # Todo List
@@ -108,10 +108,9 @@ Handle the different number of sockets for TCP and SSL in the code.
 Handle the different number of sockets for TCP and SSL in the code.
 **Struct [TinyGsmSim800TcpConfig](../modules/group__simcom__sim800.md)**
 : Handle the different number of sockets for TCP and SSL in the code.
-**Class [TinyGsmSSL< modemType >](../classes/class_tiny_gsm_s_s_l.md)**
-: create an SSLConfig trait type to control SSL behavior and limits, similar to TcpConfig. This would handle:
+**Struct [TinyGsmSslConfigPreset< contextCount >](../classes/struct_tiny_gsm_ssl_config_preset.md)**
+: handle:
 
-- the number of SSL contexts supported by the modem
 - the number of SSL sockets supported by the modem
 - whether the socket numbering is shared between SSL and TCP sockets or separate
 - the SSL capabilities of the modem (e.g., whether it supports PSK, client certs, etc.)

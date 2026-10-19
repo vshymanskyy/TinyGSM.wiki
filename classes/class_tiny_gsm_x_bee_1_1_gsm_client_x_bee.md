@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientXBee.h"
-source_line: 212
-generated_at: "2026-10-02"
+source_line: 227
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmXBee::GsmClientXBee (class)
@@ -18,7 +18,6 @@ Inner client.
 `#include <src/TinyGsmClientXBee.h>`
 
 Inherits from GsmClient&lt;TinyGsmXBee, TinyGsmXBeeTcpConfig&gt;
-Inherited by TinyGsmXBee::GsmClientSecureXBee
 
 ## Extended Client API
 

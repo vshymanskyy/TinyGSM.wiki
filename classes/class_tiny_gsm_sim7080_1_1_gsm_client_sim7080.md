@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientSIM7080.h"
-source_line: 128
-generated_at: "2026-10-02"
+source_line: 136
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmSim7080::GsmClientSim7080 (class)
@@ -18,7 +18,6 @@ Inner client.
 `#include <src/TinyGsmClientSIM7080.h>`
 
 Inherits from GsmClient&lt;TinyGsmSim7080, TinyGsmSim7080TcpConfig&gt;
-Inherited by TinyGsmSim7080::GsmClientSecureSim7080
 
 ## Arduino Client interface
 

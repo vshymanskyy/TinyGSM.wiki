@@ -6,8 +6,8 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientXBee.h"
-source_line: 162
-generated_at: "2026-10-02"
+source_line: 163
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmXBeeTcpConfig (struct)
@@ -15,7 +15,7 @@ generated_at: "2026-10-02"
 **Module:** **[TinyGsmXBeeTcpConfig](struct_tiny_gsm_x_bee_tcp_config.html)**
 TCP behavior and limits for the Digi XBee and XBee3.
 
-Bee's do not support multiplexing in transparent/command mode. The much more complicated API mode is needed for multiplexing.
+Bee's do not support multiple sockets in transparent/command mode. The much more complicated API mode is needed. When using API mode 4-10 sockets can be supported, depending on the specific module.
 
 `#include <src/TinyGsmClientXBee.h>`
 

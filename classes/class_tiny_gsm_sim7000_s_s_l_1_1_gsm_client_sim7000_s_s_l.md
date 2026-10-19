@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientSIM7000SSL.h"
-source_line: 112
-generated_at: "2026-10-02"
+source_line: 121
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmSim7000SSL::GsmClientSim7000SSL (class)
@@ -18,7 +18,6 @@ Inner client.
 `#include <src/TinyGsmClientSIM7000SSL.h>`
 
 Inherits from GsmClient&lt;TinyGsmSim7000SSL, TinyGsmSim7000SSLTcpConfig&gt;
-Inherited by TinyGsmSim7000SSL::GsmClientSecureSim7000SSL
 
 ## Arduino Client interface
 

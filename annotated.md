@@ -6,38 +6,46 @@ version: "0.12.0"
 ---
 
 - [GsmClient](classes/class_gsm_client.md) — The TCP client class.
-- [GsmSecureClient](classes/class_gsm_secure_client.md)
+- [GsmSecureContext](classes/class_gsm_secure_context.md) — Modem-owned SSL context configuration with application-owned storage.
 - [TinyGsmA6](classes/class_tiny_gsm_a6.md) — [TinyGsmA6](class_tiny_gsm_a6.md) is a class for controlling the Ai-Thinker A6 and A7 GSM/GPRS module.
   - [GsmClientA6](classes/class_tiny_gsm_a6_1_1_gsm_client_a6.md) — Inner client.
 - [TinyGsmA6ModemConfig](classes/struct_tiny_gsm_a6_modem_config.md) — Basic modem configurations for the A6 and A7 modems.
 - [TinyGsmA6TcpConfig](classes/struct_tiny_gsm_a6_tcp_config.md) — TCP behavior and limits for the A6 and A7 modems.
 - [TinyGsmA7672X](classes/class_tiny_gsm_a7672_x.md) — Class for the SIMCom A7672X modem, which is a 4G LTE Cat-M1/NB-IoT modem with GPS and SSL support.
   - [GsmClientA7672X](classes/class_tiny_gsm_a7672_x_1_1_gsm_client_a7672_x.md) — Inner client.
-    - [TinyGsmA7672X::GsmClientSecureA7672X](classes/class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md) — Inner secure client.
+  - [GsmClientSecureA7672X](classes/class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md) — Inner secure client.
+  - [GsmSecureContextA7672X](classes/class_tiny_gsm_a7672_x_1_1_gsm_secure_context_a7672_x.md) — Inner secure context.
 - [TinyGsmA7672XModemConfig](classes/struct_tiny_gsm_a7672_x_modem_config.md) — Basic modem configurations for SIMCom A7672 modules.
+- [TinyGsmA7672XSslConfig](classes/struct_tiny_gsm_a7672_x_ssl_config.md) — SSL behavior and limits for SIMCom A7672 modules. The module supports 10 SSL contexts.
 - [TinyGsmA7672XTcpConfig](classes/struct_tiny_gsm_a7672_x_tcp_config.md) — TCP behavior and limits for SIMCom A7672 modules.
 - [TinyGsmBattery](classes/class_tiny_gsm_battery.md) — The CRTP parent class for battery functions.
 - [TinyGsmBG96](classes/class_tiny_gsm_b_g96.md) — Class for the Quectel BG96 and BG95.
   - [GsmClientBG96](classes/class_tiny_gsm_b_g96_1_1_gsm_client_b_g96.md) — Inner client.
-    - [TinyGsmBG96::GsmClientSecureBG96](classes/class_tiny_gsm_b_g96_1_1_gsm_client_secure_b_g96.md) — Inner secure client.
+  - [GsmClientSecureBG96](classes/class_tiny_gsm_b_g96_1_1_gsm_client_secure_b_g96.md) — Inner secure client.
+  - [GsmSecureContextBG96](classes/class_tiny_gsm_b_g96_1_1_gsm_secure_context_b_g96.md) — Inner secure context.
 - [TinyGsmBG96ModemConfig](classes/struct_tiny_gsm_b_g96_modem_config.md) — Basic modem configurations for Quectel BG96 and BG95.
+- [TinyGsmBG96SslConfig](classes/struct_tiny_gsm_b_g96_ssl_config.md) — SSL behavior and limits for Quectel BG96 and BG95. * The module supports 6 SSL contexts (0-5).
 - [TinyGsmBG96TcpConfig](classes/struct_tiny_gsm_b_g96_tcp_config.md) — TCP behavior and limits for Quectel BG96 and BG95.
 - [TinyGsmBluetooth](classes/class_tiny_gsm_bluetooth.md) — The CRTP parent class for Bluetooth functions.
 - [TinyGsmCalling](classes/class_tiny_gsm_calling.md) — The CRTP parent class for voice and DTMF calling functions.
 - [TinyGsmESP32](classes/class_tiny_gsm_e_s_p32.md) — Class for the Espressif ESP32 modem, which is a Wi-Fi module with SSL support.
   - [GsmClientESP32](classes/class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md) — Inner client.
-    - [TinyGsmESP32::GsmClientSecureESP32](classes/class_tiny_gsm_e_s_p32_1_1_gsm_client_secure_e_s_p32.md) — Inner secure client.
+  - [GsmClientSecureESP32](classes/class_tiny_gsm_e_s_p32_1_1_gsm_client_secure_e_s_p32.md) — Inner secure client.
+  - [GsmSecureContextESP32](classes/class_tiny_gsm_e_s_p32_1_1_gsm_secure_context_e_s_p32.md) — Inner secure context.
 - [TinyGsmESP32ModemConfig](classes/struct_tiny_gsm_e_s_p32_modem_config.md) — Basic modem configurations for the ESP32.
+- [TinyGsmESP32SslConfig](classes/struct_tiny_gsm_e_s_p32_ssl_config.md) — SSL behavior and limits for the ESP32.
 - [TinyGsmESP32TcpConfig](classes/struct_tiny_gsm_e_s_p32_tcp_config.md) — TCP behavior and limits for the ESP32.
 - [TinyGsmESP8266](classes/class_tiny_gsm_e_s_p8266.md) — Class for the Espressif ESP8266 modem, which is a Wi-Fi module with SSL support.
   - [GsmClientESP8266](classes/class_tiny_gsm_e_s_p8266_1_1_gsm_client_e_s_p8266.md) — Inner client.
-    - [TinyGsmESP8266::GsmClientSecureESP8266](classes/class_tiny_gsm_e_s_p8266_1_1_gsm_client_secure_e_s_p8266.md) — Inner secure client.
+  - [GsmClientSecureESP8266](classes/class_tiny_gsm_e_s_p8266_1_1_gsm_client_secure_e_s_p8266.md) — Inner secure client.
+  - [GsmSecureContextESP8266](classes/class_tiny_gsm_e_s_p8266_1_1_gsm_secure_context_e_s_p8266.md) — Inner secure context.
 - [TinyGsmESP8266ModemConfig](classes/struct_tiny_gsm_e_s_p8266_modem_config.md) — Basic modem configurations for the ESP8266.
 - [TinyGsmESP8266NonOS](classes/class_tiny_gsm_e_s_p8266_non_o_s.md) — Class for the Espressif ESP8266 modem, which is a Wi-Fi module with SSL support.
   - [GsmClientESP8266NonOS](classes/class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.md) — Inner client.
     - [TinyGsmESP8266NonOS::GsmClientSecureESP8266NonOS](classes/class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.md) — Inner secure client.
 - [TinyGsmESP8266NonOSModemConfig](classes/struct_tiny_gsm_e_s_p8266_non_o_s_modem_config.md) — Basic modem configurations for the ESP8266 (NonOS).
 - [TinyGsmESP8266NonOSTcpConfig](classes/struct_tiny_gsm_e_s_p8266_non_o_s_tcp_config.md) — TCP behavior and limits for the ESP8266 (NonOS) AT version.
+- [TinyGsmESP8266SslConfig](classes/struct_tiny_gsm_e_s_p8266_ssl_config.md) — SSL behavior and limits for the ESP8266.
 - [TinyGsmESP8266TcpConfig](classes/struct_tiny_gsm_e_s_p8266_tcp_config.md) — TCP behavior and limits for the ESP8266.
 - [TinyGsmEspressif](classes/class_tiny_gsm_espressif.md) — Parent class for the Espressif ESP8266 and ESP32 modules.
 - [TinyGsmGPRS](classes/class_tiny_gsm_g_p_r_s.md) — The CRTP parent class for GPRS functions.
@@ -81,21 +89,27 @@ version: "0.12.0"
   - [GsmClientSim7000](classes/class_tiny_gsm_sim7000_1_1_gsm_client_sim7000.md) — Inner client.
 - [TinyGsmSim7000ModemConfig](classes/struct_tiny_gsm_sim7000_modem_config.md) — Basic modem configurations for the SIMCom SIM7000.
 - [TinyGsmSim7000SSL](classes/class_tiny_gsm_sim7000_s_s_l.md) — Class for the SIMCOM SIM7000 with SSL support using the SSL application.
+  - [GsmClientSecureSim7000SSL](classes/class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_secure_sim7000_s_s_l.md) — Inner secure client.
   - [GsmClientSim7000SSL](classes/class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_sim7000_s_s_l.md) — Inner client.
-    - [TinyGsmSim7000SSL::GsmClientSecureSim7000SSL](classes/class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_secure_sim7000_s_s_l.md) — Inner secure client.
+  - [GsmSecureContextSim7000SSL](classes/class_tiny_gsm_sim7000_s_s_l_1_1_gsm_secure_context_sim7000_s_s_l.md) — Inner secure context.
 - [TinyGsmSim7000SSLModemConfig](classes/struct_tiny_gsm_sim7000_s_s_l_modem_config.md) — Basic modem configurations for the SIMCom SIM7000 (SSL toolkit).
+- [TinyGsmSim7000SSLSslConfig](classes/struct_tiny_gsm_sim7000_s_s_l_ssl_config.md) — SSL behavior and limits for SIMCom SIM7000 (SSL toolkit). The module supports 6 SSL contexts (0-5).
 - [TinyGsmSim7000SSLTcpConfig](classes/struct_tiny_gsm_sim7000_s_s_l_tcp_config.md) — TCP behavior and limits for the SIMCom SIM7000 (SSL toolkit).
 - [TinyGsmSim7000TcpConfig](classes/struct_tiny_gsm_sim7000_tcp_config.md) — TCP behavior and limits for the SIMCom SIM7000.
 - [TinyGsmSim7080](classes/class_tiny_gsm_sim7080.md) — Class for the SIMCOM SIM7070, SIM7080, and SIM7090.
+  - [GsmClientSecureSim7080](classes/class_tiny_gsm_sim7080_1_1_gsm_client_secure_sim7080.md) — Inner secure client.
   - [GsmClientSim7080](classes/class_tiny_gsm_sim7080_1_1_gsm_client_sim7080.md) — Inner client.
-    - [TinyGsmSim7080::GsmClientSecureSim7080](classes/class_tiny_gsm_sim7080_1_1_gsm_client_secure_sim7080.md) — Inner secure client.
+  - [GsmSecureContextSim7080](classes/class_tiny_gsm_sim7080_1_1_gsm_secure_context_sim7080.md) — Inner secure context.
 - [TinyGsmSim7080ModemConfig](classes/struct_tiny_gsm_sim7080_modem_config.md) — Basic modem configurations for the SIMCom SIM7080 modem family.
+- [TinyGsmSim7080SslConfig](classes/struct_tiny_gsm_sim7080_ssl_config.md) — SSL behavior and limits for the SIMCom SIM7080 modem family. The module supports 6 SSL contexts (0-5).
 - [TinyGsmSim7080TcpConfig](classes/struct_tiny_gsm_sim7080_tcp_config.md) — TCP behavior and limits for the SIMCom SIM7080 modem family.
 - [TinyGsmSim70xx](classes/class_tiny_gsm_sim70xx.md) — Parent class for the SIMCom SIM70xx family of modems.
 - [TinyGsmSim7600](classes/class_tiny_gsm_sim7600.md) — Class for the SIMCOM SIM7600, SIM7500, and SIM7800.
+  - [GsmClientSecureSim7600](classes/class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md) — Inner secure client.
   - [GsmClientSim7600](classes/class_tiny_gsm_sim7600_1_1_gsm_client_sim7600.md) — Inner client.
-    - [TinyGsmSim7600::GsmClientSecureSim7600](classes/class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md) — Inner secure client.
+  - [GsmSecureContextSim7600](classes/class_tiny_gsm_sim7600_1_1_gsm_secure_context_sim7600.md) — Inner secure context.
 - [TinyGsmSim7600ModemConfig](classes/struct_tiny_gsm_sim7600_modem_config.md) — Basic modem configurations for the SIMCom SIM7600 modem family.
+- [TinyGsmSim7600SslConfig](classes/struct_tiny_gsm_sim7600_ssl_config.md) — SSL behavior and limits for SIMCom SIM7600 modules. The module supports 10 SSL contexts.
 - [TinyGsmSim7600TcpConfig](classes/struct_tiny_gsm_sim7600_tcp_config.md) — TCP behavior and limits for the SIMCom SIM7600 modem family.
 - [TinyGsmSim800](classes/class_tiny_gsm_sim800.md) — Class for the SIMCOM SIM800 and SIM900 (with some limitations).
   - [GsmClientSim800](classes/class_tiny_gsm_sim800_1_1_gsm_client_sim800.md) — Inner client.
@@ -105,6 +119,7 @@ version: "0.12.0"
 - [TinyGsmSim800TcpConfig](classes/struct_tiny_gsm_sim800_tcp_config.md) — TCP behavior and limits for SIMCom SIM800 variants.
 - [TinyGsmSMS](classes/class_tiny_gsm_s_m_s.md) — The CRTP parent class for Short Message Service (SMS) functions.
 - [TinyGsmSSL](classes/class_tiny_gsm_s_s_l.md) — The CRTP parent class for Secure Socket Layer (SSL) functions.
+- [TinyGsmSslConfigPreset](classes/struct_tiny_gsm_ssl_config_preset.md) — Template class for modem SSL context config traits.
 - [TinyGsmTCP](classes/class_tiny_gsm_t_c_p.md) — The CRTP parent class for TCP functions of the modem.
 - [TinyGsmTcpConfigPreset](classes/struct_tiny_gsm_tcp_config_preset.md) — Template class for modem TCP config traits.
 - [TinyGsmTemperature](classes/class_tiny_gsm_temperature.md) — Provides temperature-related functions for the modem.
@@ -116,9 +131,11 @@ version: "0.12.0"
 - [TinyGsmUBLOXTcpConfig](classes/struct_tiny_gsm_u_b_l_o_x_tcp_config.md) — TCP behavior and limits for the u-blox family.
 - [TinyGsmWifi](classes/class_tiny_gsm_wifi.md) — The CRTP parent class for WiFi functions.
 - [TinyGsmXBee](classes/class_tiny_gsm_x_bee.md) — Class for the Digi XBee family of modems.
+  - [GsmClientSecureXBee](classes/class_tiny_gsm_x_bee_1_1_gsm_client_secure_x_bee.md) — Inner secure client.
   - [GsmClientXBee](classes/class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md) — Inner client.
-    - [TinyGsmXBee::GsmClientSecureXBee](classes/class_tiny_gsm_x_bee_1_1_gsm_client_secure_x_bee.md) — Inner secure client.
+  - [GsmSecureContextXBee](classes/class_tiny_gsm_x_bee_1_1_gsm_secure_context_x_bee.md) — Inner secure context.
 - [TinyGsmXBeeModemConfig](classes/struct_tiny_gsm_x_bee_modem_config.md) — Basic modem configurations for the Digi XBee and XBee3.
+- [TinyGsmXBeeSslConfig](classes/struct_tiny_gsm_x_bee_ssl_config.md) — SSL behavior and limits for Digi XBee and XBee3. All supported XBee modules support 3 SSL contexts in API mode, but only 1 ($0) in transparent mode.
 - [TinyGsmXBeeTcpConfig](classes/struct_tiny_gsm_x_bee_tcp_config.md) — TCP behavior and limits for the Digi XBee and XBee3.
 
 ---

@@ -6,8 +6,8 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientSaraR5.h"
-source_line: 116
-generated_at: "2026-10-02"
+source_line: 114
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmSaraR5TcpConfig (struct)
@@ -15,7 +15,7 @@ generated_at: "2026-10-02"
 **Module:** **[TinyGsmSaraR5TcpConfig](struct_tiny_gsm_sara_r5_tcp_config.html)**
 TCP behavior and limits for the SARA-R5.
 
-Per the manual, 7 standard sockets can be managed. I **think** all sockets can be SSL, but the manual is not clear (to me). Also supports 5 SSL contexts (0-4), but this library hard-codes to 0. The SSL context is collection of SSL settings, not the connection identifier.
+Per the manual, 7 standard sockets can be managed. I **think** all sockets can be SSL, but the manual is not clear (to me).
 
 > [!WARNING]
 > You cannot control the socket mux number on this module! The module opens the connection and returns the connection number it opened.

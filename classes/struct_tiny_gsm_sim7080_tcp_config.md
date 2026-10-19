@@ -6,16 +6,14 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientSIM7080.h"
-source_line: 84
-generated_at: "2026-10-02"
+source_line: 81
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmSim7080TcpConfig (struct)
 
 **Module:** **[TinyGsmSim7080TcpConfig](struct_tiny_gsm_sim7080_tcp_config.html)**
 TCP behavior and limits for the SIMCom SIM7080 modem family.
-
-Also supports 6 SSL contexts (0-5) The SSL context is collection of SSL settings, not the connection identifier.
 
 Up to 1460 bytes can be sent at a time with CASEND. NOTE: The manual says 1460, but the actual value seems to be variable. I have modules P/N S2-108HB-Z3037 that never report more than 1360 available and P/N S2-108HB-Z30GJ that top out at 1318. I'm setting the default to 1360, but you can change it in the [TinyGsmSim7080TcpConfig](struct_tiny_gsm_sim7080_tcp_config.md) struct if you need to.
 

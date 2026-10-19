@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientA7672x.h"
-source_line: 121
-generated_at: "2026-10-02"
+source_line: 125
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmA7672X (class)
@@ -17,15 +17,17 @@ Class for the SIMCom A7672X modem, which is a 4G LTE Cat-M1/NB-IoT modem with GP
 
 `#include <src/TinyGsmClientA7672x.h>`
 
-Inherits from TinyGsmModem&lt;TinyGsmA7672X, TinyGsmA7672XModemConfig&gt;, TinyGsmGPRS&lt;TinyGsmA7672X&gt;, TinyGsmTCP&lt;TinyGsmA7672X, TinyGsmA7672XTcpConfig&gt;, TinyGsmSSL&lt;TinyGsmA7672X&gt;, TinyGsmCalling&lt;TinyGsmA7672X&gt;, TinyGsmSMS&lt;TinyGsmA7672X&gt;, TinyGsmGSMLocation&lt;TinyGsmA7672X&gt;, TinyGsmTime&lt;TinyGsmA7672X&gt;, TinyGsmNTP&lt;TinyGsmA7672X&gt;, TinyGsmBattery&lt;TinyGsmA7672X&gt;, TinyGsmTemperature&lt;TinyGsmA7672X&gt;
+Inherits from TinyGsmModem&lt;TinyGsmA7672X, TinyGsmA7672XModemConfig&gt;, TinyGsmGPRS&lt;TinyGsmA7672X&gt;, TinyGsmTCP&lt;TinyGsmA7672X, TinyGsmA7672XTcpConfig&gt;, TinyGsmSSL&lt;TinyGsmA7672X, TinyGsmA7672XSslConfig&gt;, TinyGsmCalling&lt;TinyGsmA7672X&gt;, TinyGsmSMS&lt;TinyGsmA7672X&gt;, TinyGsmGSMLocation&lt;TinyGsmA7672X&gt;, TinyGsmTime&lt;TinyGsmA7672X&gt;, TinyGsmNTP&lt;TinyGsmA7672X&gt;, TinyGsmBattery&lt;TinyGsmA7672X&gt;, TinyGsmTemperature&lt;TinyGsmA7672X&gt;
 
 ## Public Types
 
 | | Name |
 | --- | --- |
 | class | GsmClientA7672X |
-| class | TinyGsmA7672X::GsmClientSecureA7672X |
+| class | GsmClientSecureA7672X |
+| class | GsmSecureContextA7672X |
 | typedef typename [ModemConfig::RegStatus](../modules/group__simcom__a7672x.md#ga7297fafb2538f697749f583e85e5c018) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
+| typedef ::GsmSecureContext< [TinyGsmA7672X](class_tiny_gsm_a7672_x.md), [TinyGsmA7672XSslConfig](struct_tiny_gsm_a7672_x_ssl_config.md) > | [gsmSecureContext](class_tiny_gsm_s_s_l.md#a5a7349e8ade6096a0d0ff0597ffd94e0)<br>The SSL context type used by this modem. |
 
 ## Basic functions
 
@@ -108,14 +110,14 @@ Inherits from TinyGsmModem&lt;TinyGsmA7672X, TinyGsmA7672XModemConfig&gt;, TinyG
 
 | | Name |
 | --- | --- |
-| bool | **[loadCertificate](class_tiny_gsm_s_s_l.md#a37576ebb1da4957d50bfdb00d7bfb5d4)**(const char \* certificateName, const char \* cert, const uint16_t len)<br>Load a new certificate onto the module. |
-| bool | **[deleteCertificate](class_tiny_gsm_s_s_l.md#ae5c88e14a3e8705f6f3539b134158bb5)**(const char \* filename)<br>Delete a certificate by name from the module's filesystem. |
-| bool | **[printCertificate](class_tiny_gsm_s_s_l.md#a3d084d7193a77544042f263ea44d0153)**(const char \* filename, Stream & print_stream)<br>Print the contents of a certificate file to a stream. |
-| bool | **[convertCertificate](class_tiny_gsm_s_s_l.md#ac424ebd0ca5eec2fe28b0cc20063f059)**([CertificateType](../files/_tiny_gsm_s_s_l_8tpp.md#a6e82b467d34d0e9d9706525ace1db58a) cert_type, const char \* filename)<br>Converts a certificate file into a format usable by the modem for SSL connections. |
-| bool | **[convertCACertificate](class_tiny_gsm_s_s_l.md#a29a6ab204f3b19dab26a859590808e8f)**(const char \* ca_cert_name)<br>Convert a certificate authority (CA) certificate. |
-| bool | **[convertClientCertificates](class_tiny_gsm_s_s_l.md#ac88c474323560ed3772a6486dad3b2fa)**(const char \* client_cert_name, const char \* client_cert_key)<br>Convert a client certificate and its corresponding key. |
-| bool | **[convertPSKandID](class_tiny_gsm_s_s_l.md#a5feec123351eb37fcad6c69c872f4d8c)**(const char \* psk, const char \* pskIdent)<br>Convert a pre-shared key (PSK) and its corresponding identity. |
-| bool | **[convertPSKTable](class_tiny_gsm_s_s_l.md#afd308f593e5bea36e102f005e87971e5)**(const char \* psk_table_name)<br>Convert a pre-shared key (PSK) table file. |
+| bool | **[loadCertificate](class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)**(const char \* certificateName, const char \* cert, const uint16_t len)<br>Load a new certificate onto the module. |
+| bool | **[deleteCertificate](class_tiny_gsm_s_s_l.md#adff60b033191fedc513c3f6c7445cca8)**(const char \* filename)<br>Delete a certificate by name from the module's filesystem. |
+| bool | **[printCertificate](class_tiny_gsm_s_s_l.md#aef557d4519efee86cc40853b0b81d2cf)**(const char \* filename, Stream & print_stream)<br>Print the contents of a certificate file to a stream. |
+| bool | **[convertCertificate](class_tiny_gsm_s_s_l.md#a22183a2218bb051e3ffe77956cbbdecd)**([CertificateType](../files/_tiny_gsm_s_s_l_8tpp.md#a6e82b467d34d0e9d9706525ace1db58a) cert_type, const char \* filename)<br>Converts a certificate file into a format usable by the modem for SSL connections. |
+| bool | **[convertCACertificate](class_tiny_gsm_s_s_l.md#a6aac45005be7a1ea6ea9c0bf724dce3d)**(const char \* ca_cert_name)<br>Convert a certificate authority (CA) certificate. |
+| bool | **[convertClientCertificates](class_tiny_gsm_s_s_l.md#a5e2b4dbc27be176787ec442cb83601a3)**(const char \* client_cert_name, const char \* client_cert_key)<br>Convert a client certificate and its corresponding key. |
+| bool | **[convertPSKandID](class_tiny_gsm_s_s_l.md#a6593bdcff80e1032d216dadedc91adc8)**(const char \* psk, const char \* pskIdent)<br>Convert a pre-shared key (PSK) and its corresponding identity. |
+| bool | **[convertPSKTable](class_tiny_gsm_s_s_l.md#aad1719af492eabcff57899371c56440b)**(const char \* psk_table_name)<br>Convert a pre-shared key (PSK) table file. |
 
 ## Phone call functions
 
@@ -180,6 +182,7 @@ Inherits from TinyGsmModem&lt;TinyGsmA7672X, TinyGsmA7672XModemConfig&gt;, TinyG
 | String | **[getLocalIPSecure](#a6ff2e4cbcdedec7a80d236bc02f106c7)**()<br>Get the local IP address of the modem when using a secure connection. |
 | bool | **[setGsmBusy](#accb282e38d3d5bac34d629f709cbafb4)**(bool busy = true)<br>Set the busy status of the modem for calling. |
 | bool | **[configureSSLContext](#a700eefc9abb633dc041ea448f101a82b)**(uint8_t context_id, [SSLAuthMode](../files/_tiny_gsm_s_s_l_8tpp.md#ae4aaaef78c1c56ea03b96c5d9fbc7de6) sslAuthMode, [SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion, const char \* CAcertName, const char \* clientCertName, const char \* clientKeyName)<br>Configure the SSL context for the modem. |
+| bool | **[configureSSLContext](#a2ff93e66ea0986cb9785834f28bfa148)**(uint8_t context_id)<br>Configure the SSL context for the modem. |
 | bool | **[linkSSLContext](#a0f4aeac38deec8333727c5b466eeeecc)**(uint8_t mux, uint8_t context_id)<br>Link the SSL context to a specific connection (mux). |
 
 ## Public Attributes
@@ -192,11 +195,21 @@ Inherits from TinyGsmModem&lt;TinyGsmA7672X, TinyGsmA7672XModemConfig&gt;, TinyG
 
 ### class GsmClientA7672X
 
-### class TinyGsmA7672X::GsmClientSecureA7672X
+### class GsmClientSecureA7672X
+
+### class GsmSecureContextA7672X
 
 ### typedef regStatusType
 
 <a id="aaea225677f054ad2f5ea23918b11e7f0"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef gsmSecureContext
+
+<a id="a5a7349e8ade6096a0d0ff0597ffd94e0"></a>&#8203;
 
 ```cpp
 ;
@@ -241,6 +254,18 @@ bool configureSSLContext(uint8_t context_id, SSLAuthMode sslAuthMode, SSLVersion
   - **CAcertName** The CA certificate name.
   - **clientCertName** The client certificate name.
   - **clientKeyName** The client key name.
+- **Return**: True if the operation was successful, false otherwise.
+
+### function configureSSLContext(uint8_t)
+
+<a id="a2ff93e66ea0986cb9785834f28bfa148"></a>&#8203;
+
+```cpp
+bool configureSSLContext(uint8_t context_id)
+```
+
+- **Parameters**:
+  - **context_id** The SSL context ID.
 - **Return**: True if the operation was successful, false otherwise.
 
 ### function linkSSLContext(uint8_t, uint8_t)
@@ -794,7 +819,7 @@ void maintain()
 
 #### function loadCertificate(const char \*, const char \*, const uint16_t)
 
-<a id="a37576ebb1da4957d50bfdb00d7bfb5d4"></a>&#8203;
+<a id="afa8ff0e3881bb5b025cb6daf2b4efa02"></a>&#8203;
 
 ```cpp
 bool loadCertificate(const char * certificateName, const char * cert, const uint16_t len)
@@ -810,7 +835,7 @@ Load a new certificate onto the module, including the whole text of the certific
 
 #### function deleteCertificate(const char \*)
 
-<a id="ae5c88e14a3e8705f6f3539b134158bb5"></a>&#8203;
+<a id="adff60b033191fedc513c3f6c7445cca8"></a>&#8203;
 
 ```cpp
 bool deleteCertificate(const char * filename)
@@ -824,7 +849,7 @@ NOTE: The functions for deleting a certificate rarely depend on the certificate 
 
 #### function printCertificate(const char \*, Stream &)
 
-<a id="a3d084d7193a77544042f263ea44d0153"></a>&#8203;
+<a id="aef557d4519efee86cc40853b0b81d2cf"></a>&#8203;
 
 ```cpp
 bool printCertificate(const char * filename, Stream & print_stream)
@@ -842,7 +867,7 @@ bool printCertificate(const char * filename, Stream & print_stream)
 
 #### function convertCertificate(CertificateType, const char \*)
 
-<a id="ac424ebd0ca5eec2fe28b0cc20063f059"></a>&#8203;
+<a id="a22183a2218bb051e3ffe77956cbbdecd"></a>&#8203;
 
 ```cpp
 bool convertCertificate(CertificateType cert_type, const char * filename)
@@ -857,7 +882,7 @@ For many (but not all!) modules, the certificate must be "converted" from a file
 
 #### function convertCACertificate(const char \*)
 
-<a id="a29a6ab204f3b19dab26a859590808e8f"></a>&#8203;
+<a id="a6aac45005be7a1ea6ea9c0bf724dce3d"></a>&#8203;
 
 ```cpp
 bool convertCACertificate(const char * ca_cert_name)
@@ -869,7 +894,7 @@ bool convertCACertificate(const char * ca_cert_name)
 
 #### function convertClientCertificates(const char \*, const char \*)
 
-<a id="ac88c474323560ed3772a6486dad3b2fa"></a>&#8203;
+<a id="a5e2b4dbc27be176787ec442cb83601a3"></a>&#8203;
 
 ```cpp
 bool convertClientCertificates(const char * client_cert_name, const char * client_cert_key)
@@ -884,7 +909,7 @@ In some cases, the two parts of the client certificate (the certificate itself a
 
 #### function convertPSKandID(const char \*, const char \*)
 
-<a id="a5feec123351eb37fcad6c69c872f4d8c"></a>&#8203;
+<a id="a6593bdcff80e1032d216dadedc91adc8"></a>&#8203;
 
 ```cpp
 bool convertPSKandID(const char * psk, const char * pskIdent)
@@ -899,7 +924,7 @@ In some cases, the two parts of the pre-shared key (the PSK itself and the ident
 
 #### function convertPSKTable(const char \*)
 
-<a id="afd308f593e5bea36e102f005e87971e5"></a>&#8203;
+<a id="aad1719af492eabcff57899371c56440b"></a>&#8203;
 
 ```cpp
 bool convertPSKTable(const char * psk_table_name)

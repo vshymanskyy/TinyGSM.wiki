@@ -1,6 +1,6 @@
 ---
 title: "TinyGSM Wiki Home"
-date: 2026-10-02
+date: 2026-10-19
 tags: [TinyGSM, wiki]
 ---
 

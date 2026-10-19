@@ -6,8 +6,8 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientUBLOX.h"
-source_line: 94
-generated_at: "2026-10-02"
+source_line: 93
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmUBLOXTcpConfig (struct)
@@ -16,8 +16,6 @@ generated_at: "2026-10-02"
 TCP behavior and limits for the u-blox family.
 
 Most modules using this protocol support 7 sockets, the LEON-G1 supports 16. I **think** all sockets can be SSL, but the manual is not clear (to me).
-
-Also supports 5 SSL contexts (0-4). The SSL context is collection of SSL settings, not the connection identifier.
 
 > [!WARNING]
 > You cannot control the socket mux number on this module! The module opens the connection and returns the connection number it opened.

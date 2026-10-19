@@ -6,8 +6,8 @@ kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientSequansMonarch.h"
-source_line: 92
-generated_at: "2026-10-02"
+source_line: 88
+generated_at: "2026-10-19"
 ---
 
 # TinyGsmSequansMonarchTcpConfig (struct)
@@ -19,8 +19,6 @@ TCP behavior and limits for the Sequans Monarch.
 > Unlike most modules, the sockets are numbered starting at 1, not 0.
 
 <!-- end alert -->
-
-Also supports 6 "security profiles" (1-6) The security profiles is collection of SSL settings, not the connection identifier.
 
 The send data command, SQNSSENDEXT, accepts up to 1500 bytes of input, but this is configured to send HEX, so only 1/2 of that is available.
 
