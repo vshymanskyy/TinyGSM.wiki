@@ -1,19 +1,21 @@
 ---
 title: "TinyGsmBG96SslConfig"
-description: "SSL behavior and limits for Quectel BG96 and BG95. * The module supports 6 SSL contexts (0-5)."
+description: "SSL behavior and limits for Quectel BG96 and BG95."
 id: "struct_tiny_gsm_b_g96_ssl_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientBG96.h"
-source_line: 99
-generated_at: "2026-10-19"
+source_line: 100
+generated_at: "2026-10-20"
 ---
 
 # TinyGsmBG96SslConfig (struct)
 
 **Module:** **[TinyGsmBG96SslConfig](struct_tiny_gsm_b_g96_ssl_config.html)**
-SSL behavior and limits for Quectel BG96 and BG95. * The module supports 6 SSL contexts (0-5).
+SSL behavior and limits for Quectel BG96 and BG95.
+
+The module supports 6 SSL contexts (0-5).
 
 `#include <src/TinyGsmClientBG96.h>`
 

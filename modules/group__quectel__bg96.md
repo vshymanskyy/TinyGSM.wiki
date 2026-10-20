@@ -5,7 +5,7 @@ id: "group__quectel__bg96"
 kind: "group"
 project: "TinyGSM"
 version: "0.12.0"
-generated_at: "2026-10-19"
+generated_at: "2026-10-20"
 ---
 
 # Quectel BG96 and BG95 (group)
@@ -183,12 +183,14 @@ Manufacturer: Quectel. Models: BG95, BG96.
   - Secure context constructors and initialization ([TinyGsmSSL.tpp](../files/_tiny_gsm_s_s_l_8tpp.md))
     - [GsmSecureContextBG96()](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextBG96(TinyGsmBG96& modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](../classes/class_gsm_secure_context.md)
+    - [GsmSecureContextBG96(TinyGsmBG96& modem, int contextIndex)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextBG96(TinyGsmBG96& modem, SSLAuthMode sslAuthMode, SSLVersion sslVersion=SSLVersion::TLS1_2, const char* CAcertName=nullptr, const char* clientCertName=nullptr, const char* clientKeyName=nullptr)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextBG96(TinyGsmBG96& modem, uint8_t contextIndex, SSLAuthMode sslAuthMode, SSLVersion sslVersion=SSLVersion::TLS1_2, const char* CAcertName=nullptr, const char* clientCertName=nullptr, const char* clientKeyName=nullptr)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextBG96(TinyGsmBG96& modem, const char* pskIdent, const char* psKey, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextBG96(TinyGsmBG96& modem, uint8_t contextIndex, const char* pskIdent, const char* psKey, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextBG96(TinyGsmBG96& modem, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextBG96(TinyGsmBG96& modem, uint8_t contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
+    - [GsmSecureContextBG96(TinyGsmBG96& modem, int contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
     - [init(TinyGsmBG96* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](../classes/class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7)
     - [isAttached()](../classes/class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75)
     - [getSSLContextIndex()](../classes/class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371)

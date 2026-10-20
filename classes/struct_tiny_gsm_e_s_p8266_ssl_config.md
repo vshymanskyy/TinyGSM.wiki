@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientESP8266.h"
 source_line: 120
-generated_at: "2026-10-19"
+generated_at: "2026-10-20"
 ---
 
 # TinyGsmESP8266SslConfig (struct)
@@ -15,7 +15,7 @@ generated_at: "2026-10-19"
 **Module:** **[TinyGsmESP8266SslConfig](struct_tiny_gsm_e_s_p8266_ssl_config.html)**
 SSL behavior and limits for the ESP8266.
 
-These modules don't have "SSL Contexts" per-say. They support 2 each of CA certificates and and client certificate/key pairs. The certificates are loaded and referenced by number. The number of the CA certificate and the client certificate/key pair does not have to match for a connection.
+These modules don't have "SSL Contexts" per se. They support 2 each of CA certificates and client certificate/key pairs. The certificates are loaded and referenced by number. The number of the CA certificate and the client certificate/key pair does not have to match for a connection.
 
 `#include <src/TinyGsmClientESP8266.h>`
 

@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientESP8266.h"
 source_line: 275
-generated_at: "2026-10-19"
+generated_at: "2026-10-20"
 ---
 
 # TinyGsmESP8266::GsmSecureContextESP8266 (class)
@@ -43,8 +43,8 @@ Inherits from GsmSecureContext&lt;TinyGsmESP8266, TinyGsmESP8266SslConfig&gt;
 
 | | Name |
 | --- | --- |
-| void | **[setCACertName](#a54a3032f7fb2ecfc05d7b7508ae73ad7)**(const char \* CAcertName)<br>Set or clear the CA certificate file name. |
-| void | **[setCACertName](#a27b70855a8337ee34e5e33da3b116472)**(const String & CAcertName)<br>Set or clear the CA certificate file name. |
+| void | **[setCACertName](#a54a3032f7fb2ecfc05d7b7508ae73ad7)**(const char \* CAcertName)<br>Set or clear the CA certificate name. |
+| void | **[setCACertName](#a27b70855a8337ee34e5e33da3b116472)**(const String & CAcertName)<br>Set or clear the CA certificate name. |
 | void | **[setClientCredentials](#a958674cce695632baf62d5cc57b2398a)**(const char \* clientCertName, const char \* clientKeyName)<br>Set or clear the client certificate and private key names. |
 | void | **[setClientCredentials](#ae421141ba0d25a65bf64a7939d68028f)**(const String & clientCertName, const String & clientKeyName)<br>Set or clear the client certificate and private key names. |
 | void | **[setCACertificateNumber](#ab7bb7287db602f1853511b1be62d602e)**(uint8_t certNumber)<br>Set the CA certificate number to use for this connection. |
@@ -68,7 +68,7 @@ void setCACertName(const char * CAcertName)
 <!-- end alert -->
 
 - **Parameters**:
-  - **CAcertName** The CA certificate file name, or `nullptr` to clear it.
+  - **CAcertName** The CA certificate file name.
 
 ### function setCACertName(const String &)
 
@@ -78,13 +78,8 @@ void setCACertName(const char * CAcertName)
 void setCACertName(const String & CAcertName)
 ```
 
-> [!WARNING]
-> The CA certificate name must be either "client_ca.0" or "client_ca.1".
-
-<!-- end alert -->
-
 - **Parameters**:
-  - **CAcertName** The CA certificate file name, or `nullptr` to clear it.
+  - **CAcertName** The CA certificate file name.
 
 ### function setClientCredentials(const char \*, const char \*)
 

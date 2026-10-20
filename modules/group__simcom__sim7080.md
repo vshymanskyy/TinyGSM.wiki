@@ -5,7 +5,7 @@ id: "group__simcom__sim7080"
 kind: "group"
 project: "TinyGSM"
 version: "0.12.0"
-generated_at: "2026-10-19"
+generated_at: "2026-10-20"
 ---
 
 # SIMCom SIM7070, SIM7080, SIM7090 (group)
@@ -202,12 +202,14 @@ Manufacturer: SIMCom. Models: SIM7070, SIM7080, SIM7090.
   - Secure context constructors and initialization ([TinyGsmSSL.tpp](../files/_tiny_gsm_s_s_l_8tpp.md))
     - [GsmSecureContextSim7080()](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextSim7080(TinyGsmSim7080& modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](../classes/class_gsm_secure_context.md)
+    - [GsmSecureContextSim7080(TinyGsmSim7080& modem, int contextIndex)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextSim7080(TinyGsmSim7080& modem, SSLAuthMode sslAuthMode, SSLVersion sslVersion=SSLVersion::TLS1_2, const char* CAcertName=nullptr, const char* clientCertName=nullptr, const char* clientKeyName=nullptr)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextSim7080(TinyGsmSim7080& modem, uint8_t contextIndex, SSLAuthMode sslAuthMode, SSLVersion sslVersion=SSLVersion::TLS1_2, const char* CAcertName=nullptr, const char* clientCertName=nullptr, const char* clientKeyName=nullptr)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextSim7080(TinyGsmSim7080& modem, const char* pskIdent, const char* psKey, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextSim7080(TinyGsmSim7080& modem, uint8_t contextIndex, const char* pskIdent, const char* psKey, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextSim7080(TinyGsmSim7080& modem, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
     - [GsmSecureContextSim7080(TinyGsmSim7080& modem, uint8_t contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
+    - [GsmSecureContextSim7080(TinyGsmSim7080& modem, int contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](../classes/class_gsm_secure_context.md)
     - [init(TinyGsmSim7080* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](../classes/class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7)
     - [isAttached()](../classes/class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75)
     - [getSSLContextIndex()](../classes/class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371)

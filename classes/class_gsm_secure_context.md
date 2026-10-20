@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmSSL.tpp"
 source_line: 561
-generated_at: "2026-10-19"
+generated_at: "2026-10-20"
 ---
 
 # GsmSecureContext (class)
@@ -25,12 +25,14 @@ A context registers itself with one hardware SSL context slot in a modem. The ap
 | --- | --- |
 | | **[GsmSecureContext](#a310fc40e4eb58595914b9d4456310842)**()<br>Create an unattached SSL context with default settings. |
 | | **[GsmSecureContext](#ac8aa16c9578d7a595d5fb6c2ea1a5036)**(modemType & modem, uint8_t contextIndex = 0)<br>Create and attach an SSL context to a modem context slot. |
+| | **[GsmSecureContext](#a865dcc6510232a942797cf717a188e26)**(modemType & modem, int contextIndex)<br>Create and attach an SSL context using an integer context index. |
 | | **[GsmSecureContext](#a3f3453a570d9221718bade43e884bff3)**(modemType & modem, [SSLAuthMode](../files/_tiny_gsm_s_s_l_8tpp.md#ae4aaaef78c1c56ea03b96c5d9fbc7de6) sslAuthMode, [SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>, const char \* CAcertName = nullptr, const char \* clientCertName = nullptr, const char \* clientKeyName = nullptr)<br>Create an SSL context with certificate authentication settings. |
 | | **[GsmSecureContext](#a61e9ca6580cd47a9378291462dd11176)**(modemType & modem, uint8_t contextIndex, [SSLAuthMode](../files/_tiny_gsm_s_s_l_8tpp.md#ae4aaaef78c1c56ea03b96c5d9fbc7de6) sslAuthMode, [SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>, const char \* CAcertName = nullptr, const char \* clientCertName = nullptr, const char \* clientKeyName = nullptr)<br>Create an SSL context with certificate authentication and explicit context index. |
 | | **[GsmSecureContext](#a92fca4c3d1fb6ba00f53bdaf97321523)**(modemType & modem, const char \* pskIdent, const char \* psKey, [SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>)<br>Create an SSL context with pre-shared key (PSK) settings. |
 | | **[GsmSecureContext](#a43b119d69088d2fde0173f4b5442c830)**(modemType & modem, uint8_t contextIndex, const char \* pskIdent, const char \* psKey, [SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>)<br>Create an SSL context with PSK and explicit context index. |
 | | **[GsmSecureContext](#a24c0d01497053591f30cf1b5a53215b1)**(modemType & modem, const char \* pskTableName, [SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>)<br>Create an SSL context with PSK table name. |
 | | **[GsmSecureContext](#a606c397b41eab46c506c12a6109d86fd)**(modemType & modem, uint8_t contextIndex, const char \* pskTableName, [SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>)<br>Create an SSL context with PSK table and explicit context index. |
+| | **[GsmSecureContext](#a6289b24cc1e2e97a56c2ac3aac6c9821)**(modemType & modem, int contextIndex, const char \* pskTableName, [SSLVersion](../files/_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>)<br>Create an SSL context with a PSK table and integer context index. |
 | | **[~GsmSecureContext](#a7a97b3edd8de61ef01b67dc230f082ef)**()<br>Unregister this context from its modem. |
 | bool | **[init](#a8fed605792bff749384631b9eee780f7)**(modemType \* modem, uint8_t contextIndex = 0)<br>Attach or reattach this object to a modem SSL context slot. |
 
@@ -109,6 +111,18 @@ uint8_t getSSLContextIndex()
 ```
 
 Use [isAttached()](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75) to determine whether registration succeeded.
+
+- **Parameters**:
+  - **modem** The modem that owns the hardware SSL context.
+  - **contextIndex** The zero-based hardware SSL context index.
+
+#### function GsmSecureContext(modemType &, int)
+
+<a id="a865dcc6510232a942797cf717a188e26"></a>&#8203;
+
+```cpp
+ GsmSecureContext(modemType & modem, int contextIndex)
+```
 
 - **Parameters**:
   - **modem** The modem that owns the hardware SSL context.
@@ -195,6 +209,20 @@ explicit  GsmSecureContext(modemType & modem, const char * pskTableName, SSLVers
 
 ```cpp
 explicit  GsmSecureContext(modemType & modem, uint8_t contextIndex, const char * pskTableName, SSLVersion sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>)
+```
+
+- **Parameters**:
+  - **modem** The modem that owns the SSL contexts
+  - **contextIndex** The SSL context index
+  - **pskTableName** The name of the PSK table file
+  - **sslVersion** The SSL/TLS version (default: TLS1_2)
+
+#### function GsmSecureContext(modemType &, int, const char \*, SSLVersion)
+
+<a id="a6289b24cc1e2e97a56c2ac3aac6c9821"></a>&#8203;
+
+```cpp
+explicit  GsmSecureContext(modemType & modem, int contextIndex, const char * pskTableName, SSLVersion sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>)
 ```
 
 - **Parameters**:

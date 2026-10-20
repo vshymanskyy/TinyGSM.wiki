@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientESP32.h"
 source_line: 304
-generated_at: "2026-10-19"
+generated_at: "2026-10-20"
 ---
 
 # TinyGsmESP32::GsmSecureContextESP32 (class)
@@ -43,8 +43,8 @@ Inherits from GsmSecureContext&lt;TinyGsmESP32, TinyGsmESP32SslConfig&gt;
 
 | | Name |
 | --- | --- |
-| void | **[setCACertName](#a35b9a4a758fccc63998fbf8fbfd5e400)**(const char \* CAcertName)<br>Set or clear the CA certificate file name. |
-| void | **[setCACertName](#a66d32ea011cbc299238c587b0d37b7e8)**(const String & CAcertName)<br>Set or clear the CA certificate file name. |
+| void | **[setCACertName](#a35b9a4a758fccc63998fbf8fbfd5e400)**(const char \* CAcertName)<br>Set or clear the CA certificate name. |
+| void | **[setCACertName](#a66d32ea011cbc299238c587b0d37b7e8)**(const String & CAcertName)<br>Set or clear the CA certificate name. |
 | void | **[setClientCredentials](#a5927c01480ae2032700b57fa9903eeeb)**(const char \* clientCertName, const char \* clientKeyName)<br>Set or clear the client certificate and private key names. |
 | void | **[setClientCredentials](#a513b380739a3140e36ef449c5039e47f)**(const String & clientCertName, const String & clientKeyName)<br>Set or clear the client certificate and private key names. |
 | void | **[setCACertificateNumber](#afaa2424f0ddf603907db2ee91411e6ce)**(uint8_t certNumber)<br>Set the CA certificate number to use for this connection. |
@@ -68,7 +68,7 @@ void setCACertName(const char * CAcertName)
 <!-- end alert -->
 
 - **Parameters**:
-  - **CAcertName** The CA certificate file name, or `nullptr` to clear it.
+  - **CAcertName** The CA certificate file name.
 
 ### function setCACertName(const String &)
 
@@ -79,7 +79,7 @@ void setCACertName(const String & CAcertName)
 ```
 
 - **Parameters**:
-  - **CAcertName** The CA certificate file name, or `nullptr` to clear it.
+  - **CAcertName** The CA certificate file name.
 
 ### function setClientCredentials(const char \*, const char \*)
 

@@ -24,7 +24,7 @@ version: "0.12.0"
   - [GsmClientSecureBG96](classes/class_tiny_gsm_b_g96_1_1_gsm_client_secure_b_g96.md) — Inner secure client.
   - [GsmSecureContextBG96](classes/class_tiny_gsm_b_g96_1_1_gsm_secure_context_b_g96.md) — Inner secure context.
 - [TinyGsmBG96ModemConfig](classes/struct_tiny_gsm_b_g96_modem_config.md) — Basic modem configurations for Quectel BG96 and BG95.
-- [TinyGsmBG96SslConfig](classes/struct_tiny_gsm_b_g96_ssl_config.md) — SSL behavior and limits for Quectel BG96 and BG95. * The module supports 6 SSL contexts (0-5).
+- [TinyGsmBG96SslConfig](classes/struct_tiny_gsm_b_g96_ssl_config.md) — SSL behavior and limits for Quectel BG96 and BG95.
 - [TinyGsmBG96TcpConfig](classes/struct_tiny_gsm_b_g96_tcp_config.md) — TCP behavior and limits for Quectel BG96 and BG95.
 - [TinyGsmBluetooth](classes/class_tiny_gsm_bluetooth.md) — The CRTP parent class for Bluetooth functions.
 - [TinyGsmCalling](classes/class_tiny_gsm_calling.md) — The CRTP parent class for voice and DTMF calling functions.
