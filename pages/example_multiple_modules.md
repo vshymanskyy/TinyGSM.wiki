@@ -5,7 +5,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "examples/more/Multiple_Modules/ReadMe.md"
-generated_at: "2026-10-02"
+generated_at: "2026-10-26"
 ---
 
 # Multiple Modules
@@ -90,17 +90,13 @@ SoftwareSerial SerialAT2(2, 3);  // RX, TX
 #define GSM_AUTOBAUD_MIN 9600
 #define GSM_AUTOBAUD_MAX 921600
 
-// Add a reception delay, if needed.
-// This may be needed for a fast processor at a slow baud rate.
-// #define TINY_GSM_YIELD_MS 2
-
 // set GSM PIN, if any
-#define GSM_PIN ""
+#define SIM_PIN ""
 
-// Your GPRS credentials, if any
-const char apn[]      = "hologram";
-const char gprsUser[] = "";
-const char gprsPass[] = "";
+// Your SIM card credentials, if any
+const char apn[]     = "hologram";
+const char simUser[] = "";
+const char simPass[] = "";
 
 // Your WiFi connection credentials, if applicable
 const char wifiSSID[] = "Stroud-Mobile";
@@ -237,16 +233,19 @@ void loop() {
     SerialMon.println(GF("Cellular network connected"));
   }
 
-  // GPRS connection parameters are usually set after network registration
+  // Cellular data connection parameters are usually set after network
+  // registration
   SerialMon.print(GF("Connecting to "));
   SerialMon.print(apn);
-  if (!modem1.gprsConnect(apn, gprsUser, gprsPass)) {
+  if (!modem1.dataConnect(apn, simUser, simPass)) {
     SerialMon.println(GF(" fail"));
     delay(10000);
     return;
   }
   SerialMon.println(GF(" success"));
-  if (modem1.isGprsConnected()) { SerialMon.println(GF("GPRS connected")); }
+  if (modem1.isDataConnected()) {
+    SerialMon.println(GF("Cellular data connected"));
+  }
 
   SerialMon.println(GF("\n==============================="));
   SerialMon.println(GF("===============================\n"));
@@ -317,8 +316,8 @@ void loop() {
   SerialMon.println(GF("\n==============================="));
   SerialMon.println(GF("===============================\n"));
 
-  modem1.gprsDisconnect();
-  SerialMon.println(GF("GPRS disconnected"));
+  modem1.dataDisconnect();
+  SerialMon.println(GF("Cellular data disconnected"));
   modem2.networkDisconnect();
   SerialMon.println(GF("WiFi disconnected"));
 

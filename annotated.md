@@ -28,6 +28,7 @@ version: "0.12.0"
 - [TinyGsmBG96TcpConfig](classes/struct_tiny_gsm_b_g96_tcp_config.md) — TCP behavior and limits for Quectel BG96 and BG95.
 - [TinyGsmBluetooth](classes/class_tiny_gsm_bluetooth.md) — The CRTP parent class for Bluetooth functions.
 - [TinyGsmCalling](classes/class_tiny_gsm_calling.md) — The CRTP parent class for voice and DTMF calling functions.
+- [TinyGsmCellularData](classes/class_tiny_gsm_cellular_data.md) — The CRTP parent class for SIM card, cellular network and cellular data functions.
 - [TinyGsmESP32](classes/class_tiny_gsm_e_s_p32.md) — Class for the Espressif ESP32 modem, which is a Wi-Fi module with SSL support.
   - [GsmClientESP32](classes/class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md) — Inner client.
   - [GsmClientSecureESP32](classes/class_tiny_gsm_e_s_p32_1_1_gsm_client_secure_e_s_p32.md) — Inner secure client.
@@ -48,7 +49,6 @@ version: "0.12.0"
 - [TinyGsmESP8266SslConfig](classes/struct_tiny_gsm_e_s_p8266_ssl_config.md) — SSL behavior and limits for the ESP8266.
 - [TinyGsmESP8266TcpConfig](classes/struct_tiny_gsm_e_s_p8266_tcp_config.md) — TCP behavior and limits for the ESP8266.
 - [TinyGsmEspressif](classes/class_tiny_gsm_espressif.md) — Parent class for the Espressif ESP8266 and ESP32 modules.
-- [TinyGsmGPRS](classes/class_tiny_gsm_g_p_r_s.md) — The CRTP parent class for GPRS functions.
 - [TinyGsmGPS](classes/class_tiny_gsm_g_p_s.md) — The CRTP parent class for GPS functions.
 - [TinyGsmGSMLocation](classes/class_tiny_gsm_g_s_m_location.md) — The CRTP parent class for GSM location functions.
 - [TinyGsmM590](classes/class_tiny_gsm_m590.md) — Class for the Neoway M590.

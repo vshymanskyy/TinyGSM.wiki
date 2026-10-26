@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientESP32.h"
 source_line: 159
-generated_at: "2026-10-19"
+generated_at: "2026-10-23"
 ---
 
 # TinyGsmESP32::GsmClientESP32 (class)
@@ -62,7 +62,7 @@ virtual bool init(TinyGsmESP32 * modem, uint8_t mux = 0) override
 ```
 
 > [!NOTE]
-> The ESP32 assigns the multiplexing channel number itself. The mux argument is only a preliminary placeholder used until the connection completes. Use the [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) function to get the assigned multiplexing channel number after a successful connection.
+> The requested mux is used when available. If it is already in use, another available mux may be selected. Use [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) to get the mux assigned to the connection.
 
 <!-- end alert -->
 

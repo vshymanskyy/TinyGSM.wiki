@@ -5,7 +5,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "examples/ReadMe.md"
-generated_at: "2026-10-02"
+generated_at: "2026-10-20"
 ---
 
 # TinyGSM Examples
@@ -20,25 +20,25 @@ These example programs demonstrate how to use the TinyGSM library.
 
 This example uses ArduinoHttpClient with TinyGSM to perform HTTP requests for REST-style API interactions.
 
-- [The HTTP client example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/HttpClient)
+- The HTTP client example on GitHub
 
 ### HTTPS Client
 
 This example uses ArduinoHttpClient with TinyGSM to perform HTTPS requests over TLS on supported modems.
 
-- [The HTTPS client example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/HttpsClient)
+- The HTTPS client example on GitHub
 
 ### MQTT Client
 
 This example connects to an MQTT broker and demonstrates publish/subscribe messaging using TinyGSM and PubSubClient.
 
-- [The MQTT client example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/MqttClient)
+- The MQTT client example on GitHub
 
 ### Web Client
 
 This example builds and sends a raw HTTP request over a TinyGSM client socket to illustrate manual web request handling.
 
-- [The web client example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/WebClient)
+- The web client example on GitHub
 
 ## More Complex Connections
 
@@ -46,25 +46,25 @@ This example builds and sends a raw HTTP request over a TinyGSM client socket to
 
 This example shows how to provision certificates on supported modems and connect to AWS IoT Core over MQTT with TLS.
 
-- [The AWS IoT Core example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/AWS_IoTCore)
+- The AWS IoT Core example on GitHub
 
 ### File Download
 
 This example downloads a remote file in chunks and validates data integrity using CRC32 checksums.
 
-- [The file download example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/FileDownload)
+- The file download example on GitHub
 
 ### Multiple Connections
 
 This example opens and manages multiple simultaneous client connections to different servers in one sketch.
 
-- [The multiple connections example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/more/Multiple_Connections)
+- The multiple connections example on GitHub
 
 ### Multiple Modules
 
 This example shows how to use two different modems together in the same code. The key thing to notice is that instead of defining the modem type and including the [TinyGsmClient.h](../files/_tiny_gsm_client_8h.md) file, it includes the specific modem headers.
 
-- [The multiple modules example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/more/Multiple_Modules)
+- The multiple modules example on GitHub
 
 ## Special Libraries
 
@@ -72,7 +72,7 @@ This example shows how to use two different modems together in the same code. Th
 
 This example connects a TinyGSM modem to Blynk so a device can exchange data and be controlled from the Blynk app.
 
-- [The Blynk client example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/BlynkClient)
+- The Blynk client example on GitHub
 
 ## Library Features
 
@@ -80,13 +80,13 @@ This example connects a TinyGSM modem to Blynk so a device can exchange data and
 
 This example demonstrates and exercises a broad set of TinyGSM modem, network, client, SMS, call, and utility functions in a single sketch for capability testing.
 
-- [The All Functions example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/AllFunctions)
+- The All Functions example on GitHub
 
 ### Capability Query
 
 This example demonstrates compile-time modem capability detection using TinyGSM traits for multi-modem codebases.
 
-- [The capability query example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/CapabilityQuery)
+- The capability query example on GitHub
 
 ## Other Use Cases
 
@@ -94,13 +94,13 @@ This example demonstrates compile-time modem capability detection using TinyGSM 
 
 This example targets Hologram Dash workflows by entering passthrough mode and sending network requests through TinyGSM.
 
-- [The Hologram Dash example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/more/Hologram_Dash)
+- The Hologram Dash example on GitHub
 
 ### SIM800 SSL Set Cert
 
 This example uploads SSL certificate material to SIM8xx modems so secure TLS connections can be established.
 
-- [The SIM800 SSL set cert example on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/examples/more/SIM800_SslSetCert)
+- The SIM800 SSL set cert example on GitHub
 
 ## Other Tools
 

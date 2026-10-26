@@ -5,7 +5,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "examples/more/Hologram_Dash/ReadMe.md"
-generated_at: "2026-10-02"
+generated_at: "2026-10-20"
 ---
 
 # Hologram Dash
@@ -59,6 +59,10 @@ StreamDebugger debugger(SerialAT, SerialMon);
 TinyGsm        mdm(debugger);
 #else
 TinyGsm mdm(SerialAT);
+#endif
+
+#if defined(USE_SSL) && !defined(TINY_GSM_MODEM_HAS_SSL)
+#undef USE_SSL
 #endif
 
 #ifdef USE_SSL

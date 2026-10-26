@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientESP8266NonOS.h"
-source_line: 234
-generated_at: "2026-10-02"
+source_line: 243
+generated_at: "2026-10-23"
 ---
 
 # TinyGsmESP8266NonOS::GsmClientSecureESP8266NonOS (class)
@@ -81,7 +81,7 @@ virtual bool init(TinyGsmESP8266NonOS * modem, uint8_t mux = 0) override
 ```
 
 > [!NOTE]
-> The ESP8266 allows you choose the multiplexing channel number, but if the input mux channel number is already in use and other mux channels are available, this library will select the next available one. Use the [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) function to get the assigned multiplexing channel number after a successful connection.
+> The ESP8266 allows you to choose the multiplexing channel number, but if the input mux channel number is already in use and other mux channels are available, this library will select the next available one. Use the [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) function to get the assigned multiplexing channel number after a successful connection.
 
 <!-- end alert -->
 

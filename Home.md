@@ -1,6 +1,6 @@
 ---
 title: "TinyGSM Wiki Home"
-date: 2026-10-20
+date: 2026-10-26
 tags: [TinyGSM, wiki]
 ---
 
@@ -8,7 +8,7 @@ tags: [TinyGSM, wiki]
 
 # TinyGSM
 
-A small Arduino library for GSM modules, that just works.
+A small Arduino library for AT-command-based internet modules, that just works.
 
 ## Documentation Pages
 

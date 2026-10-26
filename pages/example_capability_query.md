@@ -5,7 +5,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "examples/CapabilityQuery/ReadMe.md"
-generated_at: "2026-10-02"
+generated_at: "2026-10-26"
 ---
 
 # Capability Query
@@ -25,7 +25,7 @@ This example shows how to query modem capabilities at compile time using capabil
 - `<a href="struct_tiny_gsm_capabilities_1_1can__specify__certs.html" class="m-doc">TinyGsmCapabilities::<wbr />can_specify_certs</a>` - Certificate specification for SSL
 - `<a href="struct_tiny_gsm_capabilities_1_1can__load__certs.html" class="m-doc">TinyGsmCapabilities::<wbr />can_load_certs</a>` - Certificate loading for SSL
 - `<a href="struct_tiny_gsm_capabilities_1_1has__gps.html" class="m-doc">TinyGsmCapabilities::<wbr />has_gps</a>` - GPS/GNSS positioning
-- `<a href="struct_tiny_gsm_capabilities_1_1has__gprs.html" class="m-doc">TinyGsmCapabilities::<wbr />has_gprs</a>` - GPRS/cellular data
+- `<a href="struct_tiny_gsm_capabilities_1_1has__cellular__data.html" class="m-doc">TinyGsmCapabilities::<wbr />has_cellular_data</a>` - Cellular data
 - `<a href="struct_tiny_gsm_capabilities_1_1has__wifi.html" class="m-doc">TinyGsmCapabilities::<wbr />has_wifi</a>` - WiFi connectivity
 - `<a href="struct_tiny_gsm_capabilities_1_1has__sms.html" class="m-doc">TinyGsmCapabilities::<wbr />has_sms</a>` - SMS messaging
 - `<a href="struct_tiny_gsm_capabilities_1_1has__calling.html" class="m-doc">TinyGsmCapabilities::<wbr />has_calling</a>` - Voice calls
@@ -110,6 +110,7 @@ TinyGsm modem(SerialAT);
 
 void setup() {
   SerialMon.begin(115200);
+  while (!SerialMon && millis() < 10000L) {}  // wait for the port
   delay(10);
 
   SerialMon.println(F("\n\n==========================================="));
@@ -147,10 +148,10 @@ void setup() {
   }
 
   // Cellular data capability
-  if (TinyGsmCapabilities::has_gprs<TinyGsm>::value) {
-    SerialMon.println(F("✓ GPRS/Cellular data: YES"));
+  if (TinyGsmCapabilities::has_cellular_data<TinyGsm>::value) {
+    SerialMon.println(F("✓ Cellular data: YES"));
   } else {
-    SerialMon.println(F("✗ GPRS/Cellular data: NO"));
+    SerialMon.println(F("✗ Cellular data: NO"));
   }
 
   // WiFi capability

@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientXBee.h"
 source_line: 196
-generated_at: "2026-10-19"
+generated_at: "2026-10-26"
 ---
 
 # TinyGsmXBee (class)
@@ -17,7 +17,7 @@ Class for the Digi XBee family of modems.
 
 `#include <src/TinyGsmClientXBee.h>`
 
-Inherits from TinyGsmModem&lt;TinyGsmXBee, TinyGsmXBeeModemConfig&gt;, TinyGsmGPRS&lt;TinyGsmXBee&gt;, TinyGsmWifi&lt;TinyGsmXBee&gt;, TinyGsmTCP&lt;TinyGsmXBee, TinyGsmXBeeTcpConfig&gt;, TinyGsmSSL&lt;TinyGsmXBee, TinyGsmXBeeSslConfig&gt;, TinyGsmSMS&lt;TinyGsmXBee&gt;, TinyGsmBattery&lt;TinyGsmXBee&gt;, TinyGsmTemperature&lt;TinyGsmXBee&gt;
+Inherits from TinyGsmModem&lt;TinyGsmXBee, TinyGsmXBeeModemConfig&gt;, TinyGsmCellularData&lt;TinyGsmXBee&gt;, TinyGsmWifi&lt;TinyGsmXBee&gt;, TinyGsmTCP&lt;TinyGsmXBee, TinyGsmXBeeTcpConfig&gt;, TinyGsmSSL&lt;TinyGsmXBee, TinyGsmXBeeSslConfig&gt;, TinyGsmSMS&lt;TinyGsmXBee&gt;, TinyGsmBattery&lt;TinyGsmXBee&gt;, TinyGsmTemperature&lt;TinyGsmXBee&gt;
 
 ## Public Types
 
@@ -66,7 +66,7 @@ Inherits from TinyGsmModem&lt;TinyGsmXBee, TinyGsmXBeeModemConfig&gt;, TinyGsmGP
 | | Name |
 | --- | --- |
 | regStatusType | **[getRegistrationStatus](class_tiny_gsm_modem.md#a75286fdda3bb1672f1c88a06d010c04d)**()<br>Get the modem registration status on the network. |
-| bool | **[isNetworkConnected](class_tiny_gsm_modem.md#ac6923f6667d67ec47e88a15d34d365fe)**()<br>Confirm whether the module is currently connected to the GSM/GPRS/LTE network. |
+| bool | **[isNetworkConnected](class_tiny_gsm_modem.md#ac6923f6667d67ec47e88a15d34d365fe)**()<br>Confirm whether the module is currently connected to the cellular data (GSM/GPRS/eGPRS/EPS/LTE, etc) network. |
 | bool | **[waitForNetwork](class_tiny_gsm_modem.md#a8cdad3a71c520124dd1d5aed16ee726b)**(uint32_t timeout_ms = 60000L, bool check_signal = false)<br>Wait until the module has connected to the network. |
 | int16_t | **[getSignalQuality](class_tiny_gsm_modem.md#a714c21a155a823bb32a7be87fde815bd)**()<br>Get the signal quality report. |
 | String | **[getLocalIP](class_tiny_gsm_modem.md#a69cbe284005cf8831b0155f5ba721d87)**()<br>Get the Local IP address assigned to the module by the network as a String. |
@@ -76,28 +76,36 @@ Inherits from TinyGsmModem&lt;TinyGsmXBee, TinyGsmXBeeModemConfig&gt;, TinyGsmGP
 
 | | Name |
 | --- | --- |
-| void | **[streamWrite](class_tiny_gsm_modem.md#aa03b38efd4eb8437c9e5ed92aac89742)**(T last)<br>Write a value to the modem stream. |
+| void | **[streamPrint](class_tiny_gsm_modem.md#a03866a35c711956553c8acf7fd84aed4)**(T last)<br>Write a value to the modem stream. |
+| void | **[streamWrite](class_tiny_gsm_modem.md#a2c3e4abbc6c1b8550bb216bc05dbc1e5)**(const char \* data, uint16_t len)<br>Write length-delimited data from RAM to the modem stream. |
 | void | **[streamDump](class_tiny_gsm_modem.md#a20ccc061bab4e038a8800c244e761ecd)**(int16_t expected_len)<br>Dump the modem stream, completely discarding any data in it without attempting to parse any URC's in it. |
 
 ## SIM card functions
 
 | | Name |
 | --- | --- |
-| bool | **[simUnlock](class_tiny_gsm_g_p_r_s.md#a466fae623fa90d89e3b899f8ad9b6770)**(const char \* pin)<br>Unlock the SIM card with a PIN code. |
-| String | **[getSimCCID](class_tiny_gsm_g_p_r_s.md#a8ba9e16bbba657b10ebb7da122c21d54)**()<br>Get the SIM card's CCID via AT+CCID. |
-| String | **[getIMEI](class_tiny_gsm_g_p_r_s.md#a27acb4e97886f54e2d741c5554a25aa4)**()<br>Get the modem's TA Serial Number Identification (IMEI) via AT+GSN. |
-| String | **[getIMSI](class_tiny_gsm_g_p_r_s.md#a33c0b782e1076262c262063857d648a2)**()<br>Get the modem's International Mobile Subscriber Identity (IMSI) via AT+CIMI. |
-| [SimStatus](../files/_tiny_gsm_g_p_r_s_8tpp.md#a88faf9e645594ddb7300d159bc0fe5e0) | **[getSimStatus](class_tiny_gsm_g_p_r_s.md#a04fe0ca24dc592e8e564c9669fd4a314)**(uint32_t timeout_ms = 10000L)<br>Get the SIM card status. |
+| bool | **[simUnlock](class_tiny_gsm_cellular_data.md#a46b40b70163ca37dd1883f6e1bec7272)**(const char \* pin)<br>Unlock the SIM card with a PIN code. |
+| String | **[getSimCCID](class_tiny_gsm_cellular_data.md#a2394167c2b2c642ace167c119c3deeb4)**()<br>Get the SIM card's CCID via AT+CCID. |
+| String | **[getIMEI](class_tiny_gsm_cellular_data.md#a3f0b243a229a2aff6734338079d2e4e0)**()<br>Get the modem's TA Serial Number Identification (IMEI) via AT+GSN. |
+| String | **[getIMSI](class_tiny_gsm_cellular_data.md#a347b32fc42b5e83a9de8c1aed89f2b8f)**()<br>Get the modem's International Mobile Subscriber Identity (IMSI) via AT+CIMI. |
+| [SimStatus](../files/_tiny_gsm_cellular_data_8tpp.md#a88faf9e645594ddb7300d159bc0fe5e0) | **[getSimStatus](class_tiny_gsm_cellular_data.md#aa8dce718093a53a8be05dd75958f721b)**(uint32_t timeout_ms = 10000L)<br>Get the SIM card status. |
 
-## GPRS functions
+## Cellular data functions
 
+> [!TIP]
+> These functions are labeled `GPRS` for historical reasons - when the library was first developed, GPRS was the primary cellular data technology.
+
+<!-- end alert -->
 | | Name |
 | --- | --- |
-| bool | **[gprsConnect](class_tiny_gsm_g_p_r_s.md#a23ddc191f39cb31d183d91bc89b4bd44)**(const char \* apn, const char \* user = nullptr, const char \* pwd = nullptr)<br>Connect to a GPRS network. |
-| bool | **[gprsDisconnect](class_tiny_gsm_g_p_r_s.md#aa6decbde976ddbdee7e0d5a0047f46da)**()<br>Disconnect from the GPRS network. |
-| bool | **[isGprsConnected](class_tiny_gsm_g_p_r_s.md#a047ca5d9e0d99bcc87e5dbce11403aec)**()<br>Check if currently attached to GPRS/EPS service. |
-| String | **[getOperator](class_tiny_gsm_g_p_r_s.md#aa80d4559b92f4ab0d4a1142013364821)**()<br>Get the current network operator. |
-| String | **[getProvider](class_tiny_gsm_g_p_r_s.md#ab7e7f9a40980a4430c9320f307c0713d)**()<br>Get the current network provider. |
+| bool | **[dataConnect](class_tiny_gsm_cellular_data.md#a3f5c815c342ec843815275714f49ea38)**(const char \* apn, const char \* user = nullptr, const char \* pwd = nullptr)<br>Connect to a cellular data network. |
+| bool | **[dataDisconnect](class_tiny_gsm_cellular_data.md#a9cd2d7200cca08f6c77c5d0d7ad23297)**()<br>Disconnect from the cellular data network. |
+| bool | **[isDataConnected](class_tiny_gsm_cellular_data.md#a1986a60dd0359e7f7fcc00714bb7b596)**()<br>Check if currently attached to the cellular data network. |
+| bool | **[gprsConnect](class_tiny_gsm_cellular_data.md#a5e70cb2c0089d90785b4fbacad7d9cc6)**(const char \* apn, const char \* user = nullptr, const char \* pwd = nullptr)<br>Connect to a cellular data network. |
+| bool | **[gprsDisconnect](class_tiny_gsm_cellular_data.md#a9d9449ead109f7cd29c1f1a51b05262c)**()<br>Disconnect from the cellular data network. |
+| bool | **[isGprsConnected](class_tiny_gsm_cellular_data.md#a5320772696eee50a92607c08aeffe4f5)**()<br>Check if currently attached to the cellular data network. |
+| String | **[getOperator](class_tiny_gsm_cellular_data.md#a9f2024e87d6ee10f9ba63ba2d3803d83)**()<br>Get the current network operator. |
+| String | **[getProvider](class_tiny_gsm_cellular_data.md#a24b68e67990b72c3f27e2878ef4c6c36)**()<br>Get the current network provider. |
 
 ## WiFi functions
 
@@ -165,7 +173,7 @@ Inherits from TinyGsmModem&lt;TinyGsmXBee, TinyGsmXBeeModemConfig&gt;, TinyGsmGP
 | String | **[readResponseString](#a1a72d1d73504a3896664c294cc2d09f5)**(uint32_t timeout_ms = 1000L)<br>Reads a response from the XBee module as a string, waiting up to timeout_ms milliseconds for data to become available. |
 | int16_t | **[readResponseInt](#a58fd2a0081f95ca8a81abf6ad4950dd4)**(uint32_t timeout_ms = 1000L)<br>Reads a response from the XBee module as an integer, waiting up to timeout milliseconds for data to become available. |
 | String | **[sendATGetString](#adc63f167bef2ee9a27173899b322978a)**([GsmConstStr](../files/_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) cmd)<br>Send an AT command to the XBee module and read the response as a string. |
-| template <typename commandType><br>bool | **[changeSettingIfNeeded](#ae3909d28c0986b374846756be9320d6a)**(commandType cmd, int16_t newValue, uint32_t timeout_ms = 1000L)<br>Sends an AT command to the XBee module and changes the setting if needed. |
+| template <typename commandType><br>bool | **[changeSettingIfNeeded](#a0c9fb7b1b4f3e5d6570d87843e7193de)**(commandType cmd, uint16_t newValue, uint32_t timeout_ms = 1000L)<br>Sends an AT command to the XBee module and changes the setting if needed. |
 | template <typename commandType><br>bool | **[changeSettingIfNeeded](#a4d12d453b79f0c2865463939dc0570d3)**(commandType cmd, String newValue, uint32_t timeout_ms = 1000L)<br>Sends an AT command to the XBee module and changes the setting if needed. |
 
 ## Public Attributes
@@ -348,13 +356,13 @@ String sendATGetString(GsmConstStr cmd)
   - **cmd** The AT command to send.
 - **Return**: The response from the XBee module as a string.
 
-### function changeSettingIfNeeded(commandType, int16_t, uint32_t)
+### function changeSettingIfNeeded(commandType, uint16_t, uint32_t)
 
-<a id="ae3909d28c0986b374846756be9320d6a"></a>&#8203;
+<a id="a0c9fb7b1b4f3e5d6570d87843e7193de"></a>&#8203;
 
 ```cpp
 template <typename commandType>
-bool changeSettingIfNeeded(commandType cmd, int16_t newValue, uint32_t timeout_ms = 1000L)
+bool changeSettingIfNeeded(commandType cmd, uint16_t newValue, uint32_t timeout_ms = 1000L)
 ```
 
 - **Parameters**:
@@ -501,7 +509,7 @@ int8_t waitResponse(uint32_t timeout_ms, String & data, GsmConstStr r1 = <a href
 ```
 
 - **Parameters**:
-  - **timeout_ms** The time to wait for a response
+  - **timeout_ms** The time to wait for a response. If a response is in progress when this expires, a bounded inter-character grace period allows the current response to finish.
   - **data** A string of data to fill in with response results
   - **r1** The first output to test against, optional with a default value of "OK"
   - **r2** The second output to test against, optional with a default value of "ERROR"
@@ -753,16 +761,28 @@ IPAddress localIP()
 
 ### Utilities
 
-#### function streamWrite(T)
+#### function streamPrint(T)
 
-<a id="aa03b38efd4eb8437c9e5ed92aac89742"></a>&#8203;
+<a id="a03866a35c711956553c8acf7fd84aed4"></a>&#8203;
 
 ```cpp
-void streamWrite(T last)
+void streamPrint(T last)
 ```
 
 - **Parameters**:
   - **last** The value to write.
+
+#### function streamWrite(const char \*, uint16_t)
+
+<a id="a2c3e4abbc6c1b8550bb216bc05dbc1e5"></a>&#8203;
+
+```cpp
+void streamWrite(const char * data, uint16_t len)
+```
+
+- **Parameters**:
+  - **data** Pointer to the data in RAM.
+  - **len** The number of bytes to write.
 
 #### function streamDump(int16_t)
 
@@ -783,7 +803,7 @@ This is good for discarding an expected number of characters from the stream wit
 
 #### function simUnlock(const char \*)
 
-<a id="a466fae623fa90d89e3b899f8ad9b6770"></a>&#8203;
+<a id="a46b40b70163ca37dd1883f6e1bec7272"></a>&#8203;
 
 ```cpp
 bool simUnlock(const char * pin)
@@ -795,7 +815,7 @@ bool simUnlock(const char * pin)
 
 #### function getSimCCID()
 
-<a id="a8ba9e16bbba657b10ebb7da122c21d54"></a>&#8203;
+<a id="a2394167c2b2c642ace167c119c3deeb4"></a>&#8203;
 
 ```cpp
 String getSimCCID()
@@ -805,7 +825,7 @@ String getSimCCID()
 
 #### function getIMEI()
 
-<a id="a27acb4e97886f54e2d741c5554a25aa4"></a>&#8203;
+<a id="a3f0b243a229a2aff6734338079d2e4e0"></a>&#8203;
 
 ```cpp
 String getIMEI()
@@ -815,7 +835,7 @@ String getIMEI()
 
 #### function getIMSI()
 
-<a id="a33c0b782e1076262c262063857d648a2"></a>&#8203;
+<a id="a347b32fc42b5e83a9de8c1aed89f2b8f"></a>&#8203;
 
 ```cpp
 String getIMSI()
@@ -825,7 +845,7 @@ String getIMSI()
 
 #### function getSimStatus(uint32_t)
 
-<a id="a04fe0ca24dc592e8e564c9669fd4a314"></a>&#8203;
+<a id="aa8dce718093a53a8be05dd75958f721b"></a>&#8203;
 
 ```cpp
 SimStatus getSimStatus(uint32_t timeout_ms = 10000L)
@@ -833,47 +853,86 @@ SimStatus getSimStatus(uint32_t timeout_ms = 10000L)
 
 - **Parameters**:
   - **timeout_ms** The timeout in milliseconds to wait for a response.
-- **Return**: The SIM card status as a <a href="_tiny_gsm_g_p_r_s_8tpp.html#a88faf9e645594ddb7300d159bc0fe5e0" class="m-doc">SimStatus</a> enum value.
+- **Return**: The SIM card status as a <a href="_tiny_gsm_cellular_data_8tpp.html#a88faf9e645594ddb7300d159bc0fe5e0" class="m-doc">SimStatus</a> enum value.
 
-### GPRS functions
+### Cellular data functions
+
+> [!TIP]
+> These functions are labeled `GPRS` for historical reasons - when the library was first developed, GPRS was the primary cellular data technology.
+
+<!-- end alert -->
+
+#### function dataConnect(const char \*, const char \*, const char \*)
+
+<a id="a3f5c815c342ec843815275714f49ea38"></a>&#8203;
+
+```cpp
+bool dataConnect(const char * apn, const char * user = nullptr, const char * pwd = nullptr)
+```
+
+- **Parameters**:
+  - **apn** The Access Point Name (APN) for the network.
+  - **user** The username for the APN (optional).
+  - **pwd** The password for the APN (optional).
+- **Return**: True if the connection was successful, false otherwise.
+
+#### function dataDisconnect()
+
+<a id="a9cd2d7200cca08f6c77c5d0d7ad23297"></a>&#8203;
+
+```cpp
+bool dataDisconnect()
+```
+
+- **Return**: True if the disconnection was successful, false otherwise.
+
+#### function isDataConnected()
+
+<a id="a1986a60dd0359e7f7fcc00714bb7b596"></a>&#8203;
+
+```cpp
+bool isDataConnected()
+```
+
+- **Return**: True if connected, false otherwise.
 
 #### function gprsConnect(const char \*, const char \*, const char \*)
 
-<a id="a23ddc191f39cb31d183d91bc89b4bd44"></a>&#8203;
+<a id="a5e70cb2c0089d90785b4fbacad7d9cc6"></a>&#8203;
 
 ```cpp
 bool gprsConnect(const char * apn, const char * user = nullptr, const char * pwd = nullptr)
 ```
 
 - **Parameters**:
-  - **apn** The Access Point Name (APN) of the network.
+  - **apn** The Access Point Name (APN) for the network.
   - **user** The username for the APN (optional).
   - **pwd** The password for the APN (optional).
-- **Return**: True if the connection was successful, false otherwise.
+- **Return**: True if the connection was successful, false otherwise.    This is an overload for historical reasons. Use <code><a href="class_tiny_gsm_cellular_data.html#a3f5c815c342ec843815275714f49ea38" class="m-doc">dataConnect()</a></code> instead.
 
 #### function gprsDisconnect()
 
-<a id="aa6decbde976ddbdee7e0d5a0047f46da"></a>&#8203;
+<a id="a9d9449ead109f7cd29c1f1a51b05262c"></a>&#8203;
 
 ```cpp
 bool gprsDisconnect()
 ```
 
-- **Return**: True if the disconnection was successful, false otherwise.
+- **Return**: True if the disconnection was successful, false otherwise.    This is an overload for historical reasons. Use <code><a href="class_tiny_gsm_cellular_data.html#a9cd2d7200cca08f6c77c5d0d7ad23297" class="m-doc">dataDisconnect()</a></code> instead.
 
 #### function isGprsConnected()
 
-<a id="a047ca5d9e0d99bcc87e5dbce11403aec"></a>&#8203;
+<a id="a5320772696eee50a92607c08aeffe4f5"></a>&#8203;
 
 ```cpp
 bool isGprsConnected()
 ```
 
-- **Return**: True if connected, false otherwise.
+- **Return**: True if connected, false otherwise.    This is an overload for historical reasons. Use <code><a href="class_tiny_gsm_cellular_data.html#a1986a60dd0359e7f7fcc00714bb7b596" class="m-doc">isDataConnected()</a></code> instead.
 
 #### function getOperator()
 
-<a id="aa80d4559b92f4ab0d4a1142013364821"></a>&#8203;
+<a id="a9f2024e87d6ee10f9ba63ba2d3803d83"></a>&#8203;
 
 ```cpp
 String getOperator()
@@ -883,7 +942,7 @@ String getOperator()
 
 #### function getProvider()
 
-<a id="ab7e7f9a40980a4430c9320f307c0713d"></a>&#8203;
+<a id="a24b68e67990b72c3f27e2878ef4c6c36"></a>&#8203;
 
 ```cpp
 String getProvider()

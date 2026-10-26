@@ -5,7 +5,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "examples/BlynkClient/ReadMe.md"
-generated_at: "2026-10-02"
+generated_at: "2026-10-26"
 ---
 
 # Blynk Client
@@ -35,7 +35,7 @@ This example connects a TinyGSM modem to Blynk so a device can exchange data and
  * Ethernet, GSM, Bluetooth, BLE, USB/Serial connection methods. See more in
  * [Blynk library examples and community forum](http://community.blynk.cc/).
  *
- * Change GPRS apn, user, pass, and Blynk auth token to run :)
+ * Change SIM card apn, user, pass, and Blynk auth token to run :)
  * ========================================================================== */
 
 #define BLYNK_TEMPLATE_ID "TMPxxxxxx"
@@ -97,7 +97,7 @@ SoftwareSerial SerialAT(2, 3);  // RX, TX
 #endif
 
 
-// Your GPRS credentials, if any
+// Your SIM card credentials, if any
 const char apn[]  = "hologram";
 const char user[] = "";
 const char pass[] = "";

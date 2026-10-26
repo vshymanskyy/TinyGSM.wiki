@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmNTP.tpp"
 source_line: 26
-generated_at: "2026-10-02"
+generated_at: "2026-10-23"
 ---
 
 # TinyGsmNTP (class)
@@ -44,7 +44,7 @@ bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone 
 
 - **Parameters**:
   - **server** The NTP server to use
-  - **TimeZone** The timezone offset
+  - **TimeZone** The timezone offset from UTC, in quarter-hours (15-minute increments)
 - **Return**: True if the synchronization was successful, false otherwise.
 
 #### function NTPServerSync(const String &, int)
@@ -62,7 +62,7 @@ bool NTPServerSync(const String & server, int TimeZone = 0)
 
 - **Parameters**:
   - **server** The NTP server to use
-  - **TimeZone** The timezone offset
+  - **TimeZone** The timezone offset from UTC, in quarter-hours (15-minute increments)
 - **Return**: True if the synchronization was successful, false otherwise.
 
 #### function waitForTimeSync(uint16_t)

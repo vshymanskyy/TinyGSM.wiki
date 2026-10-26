@@ -5,13 +5,13 @@ kind: "page"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "todo"
-generated_at: "2026-10-19"
+generated_at: "2026-10-26"
 ---
 
 # Todo List
 
 **Module [aithinker_a6](../modules/group__aithinker__a6.md)**
-: In `gprsConnectImpl()`: wait AT+CGATT?
+: In `dataConnectImpl()`: wait AT+CGATT?
 
 In `dtmfSendImpl()`: correctly handle the duration parameter
 
@@ -31,9 +31,9 @@ Implement baud rate forcing using a 6s serial break to temporarily enter command
 **Class [GsmClient< modemType, tcpConfig >](../classes/class_gsm_client.md)**
 : In `<a href="class_gsm_client.html#ac3343dcdf3ba62f63aeb3b0775e4a93a" class="m-doc">GsmClient::<wbr />connect()</a>`, confirm that we can trust sock_connected at the start of a new connection before calling stop or if we should call stop regardless for static mux assignment.
 **Module [neoway_m590](../modules/group__neoway__m590.md)**
-: In `gprsConnectImpl()`: configure DNS settings if needed
+: In `dataConnectImpl()`: configure DNS settings if needed
 
-In `gprsDisconnectImpl()`: There is no command in AT command set
+In `dataDisconnectImpl()`: There is no command in AT command set
 
 In `modemConnect()`: no need for loop?
 **Module [quectel_bg96](../modules/group__quectel__bg96.md)**
@@ -59,17 +59,11 @@ In `getLocalIPSecure()`: figure out when to use each command properly
 
 In `deleteCertificateImpl()`: test
 
-In `<a href="class_gsm_client.html#ac3343dcdf3ba62f63aeb3b0775e4a93a" class="m-doc">connect()</a>` (secure path): Shouldn&#x27;t CCHSET be called only once during the init or during the GPRS connection process?
-
-In `<a href="class_gsm_client.html#ac3343dcdf3ba62f63aeb3b0775e4a93a" class="m-doc">connect()</a>` (secure path): Should CCHSTART be called once during the GPRS connection process instead of repeatedly here?
+In `dataDisconnectImpl()`: Should CCHSTOP come before NETCLOSE? Is it needed in addition to NETCLOSE?
 
 In `<a href="class_gsm_client.html#ac3343dcdf3ba62f63aeb3b0775e4a93a" class="m-doc">connect()</a>` (secure path): verify the socket returned by CCHOPEN
 
-In `<a href="class_gsm_client.html#ac3343dcdf3ba62f63aeb3b0775e4a93a" class="m-doc">connect()</a>` (non-secure path): Should NETOPEN be called once during the GPRS connection process instead of repeatedly here?
-
 In `modemSend()`: make sure requested and confirmed bytes match
-
-In `modemGetConnected()`: Does this work? It&#x27;s not the right command by the manual
 **Module [simcom_sim7000ssl](../modules/group__simcom__sim7000ssl.md)**
 : In `configureSSLContext()`: Skip verifying the context number?
 **Module [simcom_sim7080](../modules/group__simcom__sim7080.md)**
@@ -77,17 +71,13 @@ In `modemGetConnected()`: Does this work? It&#x27;s not the right command by the
 **Module [simcom_sim7600](../modules/group__simcom__sim7600.md)**
 : In GsmClientSim7600 constructor: Ensure the secure socket mux isn&#x27;t out of range
 
-In `gprsDisconnectImpl()`: Should CCHSTOP come before NETCLOSE? Is it needed in addition to NETCLOSE?
+In `dataDisconnectImpl()`: Should CCHSTOP come before NETCLOSE? Is it needed in addition to NETCLOSE?
 
 In `getGPSImpl()`: Can 1 be returned
-
-In `GsmClientSecureSim7600::connect()`: Should we specify the client_type as 2=SSL/TLS?
 
 In `GsmClientSecureSim7600::connect()`: verify CCHOPEN
 
 In `modemSend()`: make sure requested and confirmed bytes match
-
-In `modemGetConnected()`: I think this only returns the TCP socket connection status, not the SSL connection status
 **Page [TinyGSM](index.md)**
 : Update size specs for TinyGSM
 **Struct [TinyGsmA7672XTcpConfig](../modules/group__simcom__a7672x.md)**

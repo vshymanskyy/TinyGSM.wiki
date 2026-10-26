@@ -5,7 +5,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "README.md"
-generated_at: "2026-10-02"
+generated_at: "2026-10-26"
 ---
 
 # TinyGSM
@@ -132,17 +132,16 @@ The general flow of your code should be:
   - `modem.init()` or `modem.restart()`
   - Restart generally takes longer than init but ensures the module doesn't have lingering connections
 - Unlock your SIM, if necessary:
-  - `modem.simUnlock(GSM_PIN)`
+  - `modem.simUnlock(SIM_PIN)`
 - If using a **WiFi** module, specify your SSID information:
   - `modem.networkConnect(wifiSSID, wifiPass)`
   - Network registration should be automatic on cellular modules
 - Wait for network registration to be successful
   - `modem.waitForNetwork(600000L)`
   - New sim/tower combinations may take a *long* time to connect.
-- If using cellular, establish the GPRS or EPS data connection *after* you are successfully registered on the network
-  - `modem.gprsConnect(apn, gprsUser, gprsPass)` (or simply `modem.gprsConnect(apn)`)
-  - The same command is used for both GPRS or EPS connection
-  - If using a **Digi** brand cellular XBee, you must specify your GPRS/EPS connection information *before* waiting for the network. This is true ONLY for *Digi cellular XBees*! *For all other cellular modules, use the GPRS connect function after network registration.*
+- If using cellular, establish the cellular data connection *after* you are successfully registered on the network
+  - `modem.dataConnect(apn, simUser, simPass)` (or simply `modem.dataConnect(apn)`)
+  - If using a **Digi** brand cellular XBee, you must specify your cellular data connection information *before* waiting for the network. This is true ONLY for *Digi cellular XBees*! *For all other cellular modules, use the cellular data connect function after network registration.*
 - Connect the TCP or SSL client `client.connect(server, port)`
 - Send out your data.
 
@@ -158,13 +157,13 @@ The general flow of your code should be:
 
 Many GSM modems, WiFi and radio modules can be controlled by sending AT commands over Serial. TinyGSM knows which commands to send, and how to handle AT responses, and wraps that into standard Arduino Client interface.
 
-This library is "blocking" in all of its communication. Depending on the function, your code may be blocked for several *minutes* while waiting for the module responses. Apart from the obvious (i.e., `waitForNetwork()`) several other functions may block your code for up to several *minutes*. The `gprsConnect()` and `client.connect()` functions commonly block the longest, especially in poorer service regions. Shutting down or restarting the module may also be quite slow.
+This library is "blocking" in all of its communication. Depending on the function, your code may be blocked for several *minutes* while waiting for the module responses. Apart from the obvious (i.e., `waitForNetwork()`) several other functions may block your code for up to several *minutes*. The `dataConnect()` and `client.connect()` functions commonly block the longest, especially in poorer service regions. Shutting down or restarting the module may also be quite slow.
 
 This library *does not* support any sort of &quot;hardware&quot; or pin-level controls for the modules. If you need to turn your module on or reset it using some sort of High/Low/High pin sequence, you must write those functions yourself. If you&#x27;re interested in pin controls for your module, there&#x27;s documentation of the wake/sleep protocols for most of the modules supported by this library in the [ModularSensors library](https://github.com/EnviroDIY/ModularSensors/).
 
 ## API Reference
 
-For GPRS data streams, this library provides the standard [Arduino Client](https://www.arduino.cc/en/Reference/ClientConstructor) interface. For additional functions, please refer to [this example sketch](../pages/example_all_functions.md#md_examples_2_all_functions_2_read_me)
+For cellular data streams, this library provides the standard [Arduino Client](https://www.arduino.cc/en/Reference/ClientConstructor) interface. For additional functions, please refer to [this example sketch](../pages/example_all_functions.md#md_examples_2_all_functions_2_read_me)
 
 ## Troubleshooting
 
@@ -184,7 +183,9 @@ Most modules support some sort of "auto-bauding" feature where the module will a
 
 Some caveats with baud rates:
 
-- If you are using a slow baud rate to communicate with your module, you may need to define `-D <a href="_tiny_gsm_common_8h.html#ae5af7f0e7a1f3c60449defe113433ed2" class="m-doc">TINY_<wbr />GSM_<wbr />YIELD_<wbr />MS</a>=1` to prevent command responses from being spliced apart.
+- `<a href="_tiny_gsm_common_8h.html#a7877add0c7c5cb8520adb8b7a52ce7bf" class="m-doc">TINY_<wbr />GSM_<wbr />INTERCHAR_<wbr />TIMEOUT_<wbr />MS</a>` sets the maximum silence allowed while waiting for the next character during short inter-character operations. `waitResponse()` also uses it to avoid splitting a response that is still arriving when its overall timeout expires. The default is 10 ms.
+- `<a href="_tiny_gsm_common_8h.html#ae7c8b530d52734bd00740b657b8c256b" class="m-doc">TINY_<wbr />GSM_<wbr />RESPONSE_<wbr />MAX_<wbr />GRACE_<wbr />MS</a>` limits how long `waitResponse()` can continue beyond its overall timeout while a response is still arriving. The default is 1000 ms.
+- These timing defaults should work for most users. Override them before including TinyGSM only when a modem or stream transport is known to require different timing.
 - If you are using a slow baud rate to communicate with your module, you may end up with data loss when buffers fill faster than they can be emptied.
 - If you are using a very fast baud rate to communicate with your module, you may need to turn off AT debugging (using StreamDebugger or `DUMP_AT_COMMANDS`) to prevent data loss
 
@@ -192,14 +193,14 @@ Some caveats with baud rates:
 
 Sometimes (especially if you played with AT commands), your module configuration may become invalid. This may result in problems such as:
 
-- Can't connect to the GPRS network
+- Can't connect to the cellular data network
 - Can't connect to the server
 - Sent/received data contains invalid bytes
 - etc.
 
-To return module to **Factory Defaults**, use this sketch: File -&gt; Examples -&gt; TinyGSM -&gt; tools -&gt; [FactoryReset](https://github.com/vshymanskyy/TinyGSM/blob/master/extras/tools/FactoryReset/FactoryReset.ino)
+To return module to **Factory Defaults**, use this sketch: Open `extras/tools/FactoryReset/FactoryReset.ino` from the library folder.
 
-In some cases, you may need to set an initial APN to connect to the cellular network. Try using the `gprsConnect(APN)` function to set an initial APN if you are unable to register on the network. You may need set the APN again after registering. (In most cases, you should set the APN after registration.)
+In some cases, you may need to set an initial APN to connect to the cellular network. Try using the `dataConnect(APN)` function to set an initial APN if you are unable to register on the network. You may need set the APN again after registering. (In most cases, you should set the APN after registration.)
 
 ### Failed connection or no data received
 
@@ -209,7 +210,7 @@ If you are able to open a TCP connection but have the connection close before re
 
 ### Diagnostics sketch
 
-Use this sketch to help diagnose SIM card and GPRS connection issues: File -> Examples -> TinyGSM -> tools -> [Diagnostics](https://github.com/vshymanskyy/TinyGSM/blob/master/extras/tools/Diagnostics/Diagnostics.ino)
+Use this sketch to help diagnose SIM card and cellular data connection issues: Open `extras/tools/Diagnostics/Diagnostics.ino` from the library folder.
 
 If the diagnostics fail, uncomment this line to output some debugging comments from the library:
 
@@ -244,7 +245,7 @@ This library opens a TCP (or SSL) connection to a server. In the [OSI model](htt
 - Look at the "WebClient" example
 - Make sure you are including all required headers.
   - If you are testing with PostMan, make sure you un-hide and look at the "auto-generated" headers; you'll probably be surprised by how many of them there are.
-- Use `client.print(&quot;...&quot;)`, or `client.write(buf, #)`, or even `client.write(String(&quot;...&quot;))`, not `client.write(&quot;...&quot;)` to help prevent text being sent out one character at a time (typewriter style)
+- Use `client.print(&quot;...&quot;)` or `client.write(buf, #)` to help prevent text being sent out one character at a time (typewriter style).
 - Enclose the entirety of each header or line within a single string or print statement
 
 Use this:
@@ -275,7 +276,7 @@ client.println(" HTTP/1.1");
 
 ### SoftwareSerial problems
 
-When using `SoftwareSerial` (on Uno, Nano, etc), the speed **115200** may not work. Try selecting **57600**, **38400**, or even lower - the one that works best for you. In some cases **9600** is unstable, but using **38400** helps, etc. Be sure to set correct TX/RX pins in the sketch. Please note that not every Arduino pin can serve as TX or RX pin. **Read more about AVR Serial options and configuration [on Paul Stroffregen's site](https://www.pjrc.com/teensy/td_libs_AltSoftSerial.html) and [the Arduino reference site](https://www.arduino.cc/en/Reference/SoftwareSerial).**
+When using `SoftwareSerial` (on Uno, Nano, etc), the speed **115200** may not work. Try selecting **57600**, **38400**, or even lower - the one that works best for you. In some cases **9600** is unstable, but using **38400** helps, etc. Be sure to set correct TX/RX pins in the sketch. Please note that not every Arduino pin can serve as TX or RX pin. **Read more about AVR Serial options and configuration [on Paul Stoffregen's site](https://www.pjrc.com/teensy/td_libs_AltSoftSerial.html) and [the Arduino reference site](https://www.arduino.cc/en/Reference/SoftwareSerial).**
 
 ### ESP32 Notes
 

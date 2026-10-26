@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmModem.tpp"
 source_line: 102
-generated_at: "2026-10-02"
+generated_at: "2026-10-26"
 ---
 
 # TinyGsmModem (class)
@@ -56,7 +56,7 @@ The CRTP parent class for basic modem functions.
 | | Name |
 | --- | --- |
 | regStatusType | **[getRegistrationStatus](#a75286fdda3bb1672f1c88a06d010c04d)**()<br>Get the modem registration status on the network. |
-| bool | **[isNetworkConnected](#ac6923f6667d67ec47e88a15d34d365fe)**()<br>Confirm whether the module is currently connected to the GSM/GPRS/LTE network. |
+| bool | **[isNetworkConnected](#ac6923f6667d67ec47e88a15d34d365fe)**()<br>Confirm whether the module is currently connected to the cellular data (GSM/GPRS/eGPRS/EPS/LTE, etc) network. |
 | bool | **[waitForNetwork](#a8cdad3a71c520124dd1d5aed16ee726b)**(uint32_t timeout_ms = 60000L, bool check_signal = false)<br>Wait until the module has connected to the network. |
 | int16_t | **[getSignalQuality](#a714c21a155a823bb32a7be87fde815bd)**()<br>Get the signal quality report. |
 | String | **[getLocalIP](#a69cbe284005cf8831b0155f5ba721d87)**()<br>Get the Local IP address assigned to the module by the network as a String. |
@@ -66,8 +66,9 @@ The CRTP parent class for basic modem functions.
 
 | | Name |
 | --- | --- |
-| template <typename T><br>void | **[streamWrite](#aa03b38efd4eb8437c9e5ed92aac89742)**(T last)<br>Write a value to the modem stream. |
-| template <typename T, typename... Args><br>void | **[streamWrite](#a6f0a60b7020372ab7e7605f90d5eb2a5)**(T head, Args... tail)<br>Recursively write multiple values to the modem stream. |
+| template <typename T><br>void | **[streamPrint](#a03866a35c711956553c8acf7fd84aed4)**(T last)<br>Write a value to the modem stream. |
+| template <typename T, typename... Args><br>void | **[streamPrint](#a571ab0adb68e9ccf086d93d13f8fa9f3)**(T head, Args... tail)<br>Recursively write multiple values to the modem stream. |
+| void | **[streamWrite](#a2c3e4abbc6c1b8550bb216bc05dbc1e5)**(const char \* data, uint16_t len)<br>Write length-delimited data from RAM to the modem stream. |
 | void | **[streamClear](#a7879aad8a0f9def7cd8d7450800b2d64)**()<br>Clear the modem stream attempting to parse any URC's in it. |
 | void | **[streamDump](#a20ccc061bab4e038a8800c244e761ecd)**(int16_t expected_len)<br>Dump the modem stream, completely discarding any data in it without attempting to parse any URC's in it. |
 
@@ -186,7 +187,7 @@ int8_t waitResponse(uint32_t timeout_ms, String & data, GsmConstStr r1 = ModemCo
 ```
 
 - **Parameters**:
-  - **timeout_ms** The time to wait for a response
+  - **timeout_ms** The time to wait for a response. If a response is in progress when this expires, a bounded inter-character grace period allows the current response to finish.
   - **data** A string of data to fill in with response results
   - **r1** The first output to test against, optional with a default value of "OK"
   - **r2** The second output to test against, optional with a default value of "ERROR"
@@ -207,7 +208,7 @@ int8_t waitResponse(uint32_t timeout_ms, GsmConstStr r1 = ModemConfig::GSM_OK, G
 ```
 
 - **Parameters**:
-  - **timeout_ms** The time to wait for a response
+  - **timeout_ms** The time to wait for a response. If a response is in progress when this expires, a bounded inter-character grace period allows the current response to finish.
   - **r1** The first output to test against, optional with a default value of "OK"
   - **r2** The second output to test against, optional with a default value of "ERROR"
   - **r3** The third output to test against, optional with a default value of nullptr
@@ -477,13 +478,13 @@ IPAddress localIP()
 
 ### Utilities
 
-#### function streamWrite(T)
+#### function streamPrint(T)
 
-<a id="aa03b38efd4eb8437c9e5ed92aac89742"></a>&#8203;
+<a id="a03866a35c711956553c8acf7fd84aed4"></a>&#8203;
 
 ```cpp
 template <typename T>
-void streamWrite(T last)
+void streamPrint(T last)
 ```
 
 - **Parameters**:
@@ -491,13 +492,13 @@ void streamWrite(T last)
 - **Template Parameters**:
   - **T**
 
-#### function streamWrite(T, Args...)
+#### function streamPrint(T, Args...)
 
-<a id="a6f0a60b7020372ab7e7605f90d5eb2a5"></a>&#8203;
+<a id="a571ab0adb68e9ccf086d93d13f8fa9f3"></a>&#8203;
 
 ```cpp
 template <typename T, typename... Args>
-void streamWrite(T head, Args... tail)
+void streamPrint(T head, Args... tail)
 ```
 
 - **Parameters**:
@@ -506,6 +507,18 @@ void streamWrite(T head, Args... tail)
 - **Template Parameters**:
   - **T**
   - **Args**
+
+#### function streamWrite(const char \*, uint16_t)
+
+<a id="a2c3e4abbc6c1b8550bb216bc05dbc1e5"></a>&#8203;
+
+```cpp
+void streamWrite(const char * data, uint16_t len)
+```
+
+- **Parameters**:
+  - **data** Pointer to the data in RAM.
+  - **len** The number of bytes to write.
 
 #### function streamClear()
 

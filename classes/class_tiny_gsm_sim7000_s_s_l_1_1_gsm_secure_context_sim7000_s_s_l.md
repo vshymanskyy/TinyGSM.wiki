@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientSIM7000SSL.h"
-source_line: 275
-generated_at: "2026-10-19"
+source_line: 274
+generated_at: "2026-10-23"
 ---
 
 # TinyGsmSim7000SSL::GsmSecureContextSim7000SSL (class)
@@ -139,7 +139,7 @@ void setCACertName(const char * CAcertName)
 void setClientCredentials(const char * clientCertName, const char * clientKeyName)
 ```
 
-Both names are stored only when both are non-null and non-empty. Otherwise both stored names are cleared.
+Both names are stored only when both are non-null, non-empty, and fit in the configured buffers. Otherwise both stored names are cleared.
 
 - **Parameters**:
   - **clientCertName** The client certificate file name.
@@ -166,7 +166,7 @@ void setPSKTableName(const char * pskTableName)
 void setPreSharedKey(const char * pskIdent, const char * psKey)
 ```
 
-Both values are stored only when both are non-null and non-empty. Otherwise both stored values are cleared.
+Both values are stored only when both are non-null, non-empty, and fit in the configured buffers. Otherwise both stored values are cleared.
 
 - **Parameters**:
   - **pskIdent** The pre-shared key identity.

@@ -5,7 +5,7 @@ id: "group__espressif__esp32"
 kind: "group"
 project: "TinyGSM"
 version: "0.12.0"
-generated_at: "2026-10-20"
+generated_at: "2026-10-26"
 ---
 
 # Espressif ESP32 (AT) (group)
@@ -69,8 +69,7 @@ Manufacturer: Espressif. Models: ESP32 (AT firmware, version >= 3.2.0.0).
   - Socket listening functions ([TinyGsmTCP.tpp](../files/_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](../classes/class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
   - Secure socket layer (SSL) certificate management functions ([TinyGsmSSL.tpp](../files/_tiny_gsm_s_s_l_8tpp.md))
-    - [loadCertificate(const char* certificateName, const char* cert, const uint16_t len)](../classes/class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)
-    - [loadCertificate(const String& certificateName, const String& cert, const uint16_t len)](../classes/class_tiny_gsm_s_s_l.md#a69c6f8a4ae5996bb71a573ce7bfaf248)
+    - [loadCertificate(const char* certificateName, GsmConstStr cert, const uint16_t len)](../classes/class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)
     - [printCertificate(const char* filename, Stream& print_stream)](../classes/class_tiny_gsm_s_s_l.md#aef557d4519efee86cc40853b0b81d2cf)
     - [printCertificate(const String& filename, Stream& print_stream)](../classes/class_tiny_gsm_s_s_l.md#a8794589c2c1adf521e482d717b30aef7)
   - Secure socket layer (SSL) certificate management functions
@@ -78,6 +77,7 @@ Manufacturer: Espressif. Models: ESP32 (AT firmware, version >= 3.2.0.0).
     - [loadClientCert(uint8_t certNumber, const char* cert, const uint16_t len)](../classes/class_tiny_gsm_e_s_p32.md#aa11bae43440dd1a66a8b3e66be7299d1)
     - [loadPrivateKey(uint8_t keyNumber, const char* key, const uint16_t len)](../classes/class_tiny_gsm_e_s_p32.md#ae7604633676f19a5df62baf2a499576a)
     - [loadCertificateByNumber(CertificateType cert_type, uint8_t certNumber, const char* cert, const uint16_t len)](../classes/class_tiny_gsm_e_s_p32.md#a0de17e68be2535e0f44260b9c9a6cefa)
+    - [loadCertificateByNumber(CertificateType cert_type, uint8_t certNumber, GsmConstStr cert, const uint16_t len)](../classes/class_tiny_gsm_e_s_p32.md#a0de17e68be2535e0f44260b9c9a6cefa)
     - [deleteCertificateByNumber(CertificateType cert_type, uint8_t certNumber)](../classes/class_tiny_gsm_e_s_p32.md#aa8351b04e2bd1e90a71f49ebc9f2b469)
     - [printCertificateByNumber(CertificateType cert_type, uint8_t certNumber, Stream& print_stream)](../classes/class_tiny_gsm_e_s_p32.md#a9592eb4dfee250d6d8feb7b59d422136)
   - NTP server functions ([TinyGsmNTP.tpp](../files/_tiny_gsm_n_t_p_8tpp.md))
@@ -92,8 +92,10 @@ Manufacturer: Espressif. Models: ESP32 (AT firmware, version >= 3.2.0.0).
     - [setTimeZone(int8_t timezone, bool enable_sync=true)](../classes/class_tiny_gsm_e_s_p32.md#a175beb3d365396e994c5941c44ab1a7d)
     - [setTimeSyncInterval(uint16_t seconds)](../classes/class_tiny_gsm_e_s_p32.md#ac87ef12f3de5c30e9e211aa1b500587e)
   - Utilities ([TinyGsmModem.tpp](../files/_tiny_gsm_modem_8tpp.md))
-    - [streamWrite(T last)](../classes/class_tiny_gsm_modem.md#aa03b38efd4eb8437c9e5ed92aac89742)
-    - [streamWrite(T head, Args... tail)](../classes/class_tiny_gsm_modem.md#a6f0a60b7020372ab7e7605f90d5eb2a5)
+    - [streamPrint(T last)](../classes/class_tiny_gsm_modem.md#a03866a35c711956553c8acf7fd84aed4)
+    - [streamPrint(T head, Args... tail)](../classes/class_tiny_gsm_modem.md#a571ab0adb68e9ccf086d93d13f8fa9f3)
+    - [streamWrite(const char* data, uint16_t len)](../classes/class_tiny_gsm_modem.md#a2c3e4abbc6c1b8550bb216bc05dbc1e5)
+    - [streamWrite(GsmConstStr data, uint16_t len)](../classes/class_tiny_gsm_modem.md#a2c3e4abbc6c1b8550bb216bc05dbc1e5)
     - [streamClear()](../classes/class_tiny_gsm_modem.md#a7879aad8a0f9def7cd8d7450800b2d64)
     - [streamDump(int16_t expected_len)](../classes/class_tiny_gsm_modem.md#a20ccc061bab4e038a8800c244e761ecd)
 - [GsmClientESP32](../classes/class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md)

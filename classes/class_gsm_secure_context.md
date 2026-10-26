@@ -6,8 +6,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmSSL.tpp"
-source_line: 561
-generated_at: "2026-10-20"
+source_line: 575
+generated_at: "2026-10-23"
 ---
 
 # GsmSecureContext (class)
@@ -310,7 +310,7 @@ void setCACertName(const String & CAcertName)
 void setClientCredentials(const char * clientCertName, const char * clientKeyName)
 ```
 
-Both names are stored only when both are non-null and non-empty. Otherwise both stored names are cleared.
+Both names are stored only when both are non-null, non-empty, and fit in the configured buffers. Otherwise both stored names are cleared.
 
 - **Parameters**:
   - **clientCertName** The client certificate file name.
@@ -324,7 +324,7 @@ Both names are stored only when both are non-null and non-empty. Otherwise both 
 void setClientCredentials(const String & clientCertName, const String & clientKeyName)
 ```
 
-Both names are stored only when both are non-null and non-empty. Otherwise both stored names are cleared.
+Both names are stored only when both are non-null, non-empty, and fit in the configured buffers. Otherwise both stored names are cleared.
 
 - **Parameters**:
   - **clientCertName** The client certificate file name.
@@ -362,7 +362,7 @@ void setPSKTableName(const String & pskTableName)
 void setPreSharedKey(const char * pskIdent, const char * psKey)
 ```
 
-Both values are stored only when both are non-null and non-empty. Otherwise both stored values are cleared.
+Both values are stored only when both are non-null, non-empty, and fit in the configured buffers. Otherwise both stored values are cleared.
 
 - **Parameters**:
   - **pskIdent** The pre-shared key identity.
@@ -376,7 +376,7 @@ Both values are stored only when both are non-null and non-empty. Otherwise both
 void setPreSharedKey(const String & pskIdent, const String & psKey)
 ```
 
-Both values are stored only when both are non-null and non-empty. Otherwise both stored values are cleared.
+Both values are stored only when both are non-null, non-empty, and fit in the configured buffers. Otherwise both stored values are cleared.
 
 - **Parameters**:
   - **pskIdent** The pre-shared key identity.

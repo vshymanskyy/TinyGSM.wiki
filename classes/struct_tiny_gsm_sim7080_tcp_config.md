@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientSIM7080.h"
 source_line: 81
-generated_at: "2026-10-19"
+generated_at: "2026-10-26"
 ---
 
 # TinyGsmSim7080TcpConfig (struct)
@@ -21,7 +21,7 @@ In my testing, if the check for available space in the send buffer reports anyth
 
 `#include <src/TinyGsmClientSIM7080.h>`
 
-Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 12, 1360, 75, 15, 1360&gt;
+Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 12, 1360, 75, 15, 15, 75, 1360&gt;
 
 ---
 

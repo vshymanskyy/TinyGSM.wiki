@@ -7,7 +7,7 @@ project: "TinyGSM"
 version: "0.12.0"
 source_file: "src/TinyGsmClientESP8266.h"
 source_line: 275
-generated_at: "2026-10-20"
+generated_at: "2026-10-23"
 ---
 
 # TinyGsmESP8266::GsmSecureContextESP8266 (class)
@@ -236,7 +236,7 @@ void setPSKTableName(const char * pskTableName)
 void setPreSharedKey(const char * pskIdent, const char * psKey)
 ```
 
-Both values are stored only when both are non-null and non-empty. Otherwise both stored values are cleared.
+Both values are stored only when both are non-null, non-empty, and fit in the configured buffers. Otherwise both stored values are cleared.
 
 - **Parameters**:
   - **pskIdent** The pre-shared key identity.

@@ -5,7 +5,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.12.0"
 source_file: "extras/tools/test_build/ReadMe.md"
-generated_at: "2026-10-20"
+generated_at: "2026-10-26"
 ---
 
 # Test Build
@@ -56,8 +56,8 @@ void loop() {
   if (TinyGsmCapabilities::has_wifi<TinyGsm>::value) {
     Serial.println(F("WiFi capability: available"));
   }
-  if (TinyGsmCapabilities::has_gprs<TinyGsm>::value) {
-    Serial.println(F("GPRS capability: available"));
+  if (TinyGsmCapabilities::has_cellular_data<TinyGsm>::value) {
+    Serial.println(F("Cellular Data capability: available"));
   }
   if (TinyGsmCapabilities::has_sms<TinyGsm>::value) {
     Serial.println(F("SMS capability: available"));
@@ -158,7 +158,7 @@ void loop() {
   // TinyGsm - Utilities
   // ========================================================================
 
-  modem.streamWrite("AT", "\r\n");
+  modem.streamPrint("AT", "\r\n");
   modem.streamClear();
   modem.streamDump(2);
 
@@ -229,7 +229,7 @@ void loop() {
   // TinyGsm - SIM card functions
   // ========================================================================
 
-#if defined(TINY_GSM_MODEM_HAS_GPRS)
+#if defined(TINY_GSM_MODEM_HAS_CELLULAR_DATA)
   modem.simUnlock("1234");
   modem.getSimCCID();
   modem.getIMEI();
@@ -238,15 +238,15 @@ void loop() {
 #endif
 
   // ========================================================================
-  // TinyGsm - GPRS functions
+  // TinyGsm - Cellular data functions
   // ========================================================================
 
-#if defined(TINY_GSM_MODEM_HAS_GPRS)
-  modem.gprsConnect("myAPN");
-  modem.gprsConnect("myAPN", "myUser");
-  modem.gprsConnect("myAPN", "myAPNUser", "myAPNPass");
-  modem.gprsDisconnect();
-  modem.isGprsConnected();
+#if defined(TINY_GSM_MODEM_HAS_CELLULAR_DATA)
+  modem.dataConnect("myAPN");
+  modem.dataConnect("myAPN", "myUser");
+  modem.dataConnect("myAPN", "myAPNUser", "myAPNPass");
+  modem.dataDisconnect();
+  modem.isDataConnected();
   modem.getOperator();
 #if defined(TINY_GSM_MODEM_A7672X) || defined(TINY_GSM_MODEM_BG96) ||     \
     defined(TINY_GSM_MODEM_M95) || defined(TINY_GSM_MODEM_MC60) ||        \
@@ -279,7 +279,11 @@ void loop() {
   // ========================================================================
 
 #if defined(TINY_GSM_MODEM_HAS_SSL) && defined(TINY_GSM_MODEM_CAN_LOAD_CERTS)
+  static const char flash_certificate_content[] TINY_GSM_PROGMEM =
+      "certificate_content";
   modem.loadCertificate("certificateName", "certificate_content", 20);
+  modem.loadCertificate("certificateName", GFP(flash_certificate_content),
+                        sizeof(flash_certificate_content) - 1);
   modem.loadCertificate(String("certificateName"),
                         String("certificate_content"), 20);
 #if !defined(TINY_GSM_MODEM_A7672X) && !defined(TINY_GSM_MODEM_SIM7600)
@@ -311,6 +315,9 @@ void loop() {
   modem.loadPrivateKey(0, "private_key_data", 17);
   modem.loadCertificateByNumber(CertificateType::CA_CERTIFICATE, 0,
                                 "ca_certificate_data", 19);
+  modem.loadCertificateByNumber(CertificateType::CA_CERTIFICATE, 0,
+                                GFP(flash_certificate_content),
+                                sizeof(flash_certificate_content) - 1);
   modem.deleteCertificateByNumber(CertificateType::CA_CERTIFICATE, 0);
   modem.printCertificateByNumber(CertificateType::CA_CERTIFICATE, 0, Serial);
 #endif
@@ -474,7 +481,7 @@ void loop() {
   // ========================================================================
 
 #if defined(TINY_GSM_MODEM_HAS_NTP)
-  modem.NTPServerSync("pool.ntp.org", 3);
+  modem.NTPServerSync("pool.ntp.org", 12);
   modem.waitForTimeSync(1);
 #endif
 
