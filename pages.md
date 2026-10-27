@@ -1,43 +1,46 @@
+<!--
 ---
 title: Pages
 summary: Page Index
 project: "TinyGSM"
-version: "0.12.0"
+version: "0.13.0"
 ---
+-->
 
 
 
-- [TinyGSM](pages/index.md)
-  - [Supported Module Functions](pages/page_supported_module_functions.md)
-  - [TinyGSM Modem Client Configuration Summary](pages/page_supported_module_configuration.md)
-  - [ChangeLog](pages/change_log.md)
-  - [Todo List](pages/todo.md)
-  - [Deprecated List](pages/deprecated.md)
-- [TinyGSM Examples](pages/page_the_examples.md)
-  - [Basic Examples](pages/page_examples_basic_connections.md)
-    - [HTTP Client](pages/example_http_client.md)
-    - [HTTPS Client](pages/example_https_client.md)
-    - [MQTT Client](pages/example_mqtt_client.md)
-    - [Web Client](pages/example_web_client.md)
-  - [Complex Connections](pages/page_examples_complex_connections.md)
-    - [AWS IoT Core](pages/example_aws_iot_core.md)
-    - [File Download](pages/example_file_download.md)
-    - [Multiple Connections](pages/example_multiple_connections.md)
-    - [Multiple Modules](pages/example_multiple_modules.md)
-  - [Special Libraries](pages/page_examples_special_libraries.md)
-    - [Blynk Client](pages/example_blynk_client.md)
-  - [Library Features](pages/page_examples_library_features.md)
-    - [All Functions](pages/example_all_functions.md)
-    - [Capability Query](pages/example_capability_query.md)
-  - [Use Cases](pages/page_examples_use_cases.md)
-    - [Hologram Dash](pages/example_hologram_dash.md)
-    - [SIM800 SSL Set Cert](pages/example_sim800_ssl_set_cert.md)
-  - [TinyGSM Tools](pages/page_the_tools.md)
-    - [AT Debug](pages/tool_at_debug.md)
-    - [Diagnostics](pages/tool_diagnostics.md)
-    - [Factory Reset](pages/tool_factory_reset.md)
-    - [Espressif Firmware Update](pages/tool_esp_update.md)
-    - [Test Build](pages/tool_test_build.md)
+- [TinyGSM](index.md)
+  - [Supported Module Functions](page_supported_module_functions.md)
+  - [TinyGSM Modem Client Configuration Summary](page_supported_module_configuration.md)
+  - [ChangeLog](change_log.md)
+  - [Todo List](todo.md)
+  - [Deprecated List](deprecated.md)
+- [Supported Module Functions](supported_module_functions_supported-module-functions.md)
+- [TinyGSM Examples](page_the_examples.md)
+  - [Basic Examples](page_examples_basic_connections.md)
+    - [HTTP Client](example_http_client.md)
+    - [HTTPS Client](example_https_client.md)
+    - [MQTT Client](example_mqtt_client.md)
+    - [Web Client](example_web_client.md)
+  - [Complex Connections](page_examples_complex_connections.md)
+    - [AWS IoT Core](example_aws_iot_core.md)
+    - [File Download](example_file_download.md)
+    - [Multiple Connections](example_multiple_connections.md)
+    - [Multiple Modules](example_multiple_modules.md)
+  - [Special Libraries](page_examples_special_libraries.md)
+    - [Blynk Client](example_blynk_client.md)
+  - [Library Features](page_examples_library_features.md)
+    - [All Functions](example_all_functions.md)
+    - [Capability Query](example_capability_query.md)
+  - [Use Cases](page_examples_use_cases.md)
+    - [Hologram Dash](example_hologram_dash.md)
+    - [SIM800 SSL Set Cert](example_sim800_ssl_set_cert.md)
+  - [TinyGSM Tools](page_the_tools.md)
+    - [AT Debug](tool_at_debug.md)
+    - [Diagnostics](tool_diagnostics.md)
+    - [Factory Reset](tool_factory_reset.md)
+    - [Espressif Firmware Update](tool_esp_update.md)
+    - [Test Build](tool_test_build.md)
 
 ---
 
