@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientXBee.h"
 source_line: 227
-generated_at: "2026-10-27"
+generated_at: "2026-11-02"
 ---
 -->
 
@@ -20,6 +20,13 @@ Inner client.
 `#include <src/TinyGsmClientXBee.h>`
 
 Inherits from GsmClient&lt;TinyGsmXBee, TinyGsmXBeeTcpConfig&gt;
+
+## Arduino Client interface
+
+| | Name |
+| --- | --- |
+| bool | **[isAttached](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)**()<br>Check whether this client is initialized with a modem. |
+| void | **[detach](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)**()<br>Detach this client from its modem and release its socket slot. |
 
 ## Extended Client API
 
@@ -286,6 +293,30 @@ uint32_t lastConnectionCheck;
 ```
 
 ## Public Functions Documentation
+
+### Arduino Client interface
+
+#### function isAttached()
+
+<a id="a93f9f7b5506360d1acbf7fb7d319f75c"></a>&#8203;
+
+```cpp
+bool isAttached()
+```
+
+Use this after construction when registration may fail because all modem socket slots are already occupied.
+
+- **Return**: <code>true</code> when initialized; otherwise <code>false</code>.
+
+#### function detach()
+
+<a id="acb2ed428effc66f54c68ec477aebe411"></a>&#8203;
+
+```cpp
+void detach()
+```
+
+This only releases the TinyGSM client registration. It does not close an active connection. Call [stop()](class_gsm_client.md#a138ad35447383cc62d99c037743e4210) before detaching a connected client.
 
 ### Extended Client API
 

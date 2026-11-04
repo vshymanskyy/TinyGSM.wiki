@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientESP8266.h"
-source_line: 275
-generated_at: "2026-10-27"
+source_line: 248
+generated_at: "2026-11-02"
 ---
 -->
 
@@ -52,6 +52,7 @@ Inherits from GsmSecureContext&lt;TinyGsmESP8266, TinyGsmESP8266SslConfig&gt;
 | void | **[setCACertificateNumber](#ab7bb7287db602f1853511b1be62d602e)**(uint8_t certNumber)<br>Set the CA certificate number to use for this connection. |
 | void | **[setClientCredentialNumber](#a1f0b3fc9c86148e27eb4e70e7a7d7097)**(uint8_t certNumber)<br>Set the client certificate number to use for this connection. |
 | bool | **[isAttached](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75)**()<br>Check whether this context is registered with a modem. |
+| void | **[detach](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9)**()<br>Detach this context from its modem SSL context slot. |
 | uint8_t | **[getSSLContextIndex](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371)**()<br>Get the hardware SSL context index. |
 
 ## Public Functions Documentation
@@ -163,6 +164,16 @@ bool isAttached()
 ```
 
 - **Return**: <code>true</code> when attached; otherwise <code>false</code>.
+
+### function detach()
+
+<a id="a708b5907477f7be792ee54ba150574b9"></a>&#8203;
+
+```cpp
+void detach()
+```
+
+This releases only the TinyGSM context registration. It does not erase configuration already applied to the modem.
 
 ### function getSSLContextIndex()
 

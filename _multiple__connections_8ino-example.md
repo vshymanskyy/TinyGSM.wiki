@@ -7,7 +7,7 @@ kind: "example"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "docs/examples.dox"
-generated_at: "2026-10-27"
+generated_at: "2026-11-02"
 ---
 -->
 
@@ -92,7 +92,7 @@ SoftwareSerial SerialAT(2, 3);  // RX, TX
 #define TINY_GSM_USE_CELLULAR_DATA false
 #define TINY_GSM_USE_WIFI true
 
-// set GSM PIN, if any
+// set SIM card pin, if any
 #define SIM_PIN ""
 
 // Your SIM card credentials, if any

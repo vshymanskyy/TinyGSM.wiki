@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSIM7000SSL.h"
 source_line: 68
-generated_at: "2026-10-27"
+generated_at: "2026-11-02"
 ---
 -->
 

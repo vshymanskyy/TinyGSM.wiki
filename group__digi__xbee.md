@@ -6,7 +6,7 @@ id: "group__digi__xbee"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-10-27"
+generated_at: "2026-11-02"
 ---
 -->
 
@@ -143,6 +143,8 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
     - [connected()](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a292bf81509bec5a79245f29df758dd86)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [stop()](class_gsm_client.md#acac60bc3c9cb1e7d58e2b13833e4c720)
+    - [isAttached()](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)
+    - [detach()](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)
   - Extended Client API
     - [remoteIP()](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a52bfe5db6336dc2c2a64ca9b50717168)
   - Extended Client API ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
@@ -178,6 +180,8 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
     - [connected()](class_gsm_client.md#a5eb01b0909582692e00b07c41ec7bd22)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [stop()](class_gsm_client.md#acac60bc3c9cb1e7d58e2b13833e4c720)
+    - [isAttached()](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)
+    - [detach()](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)
   - Secure client configuration ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
     - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440)
   - Extended Client API
@@ -201,6 +205,7 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
     - [GsmSecureContextXBee(TinyGsmXBee& modem, int contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [init(TinyGsmXBee* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7)
     - [isAttached()](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75)
+    - [detach()](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9)
     - [getSSLContextIndex()](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371)
   - Secure context configuration functions ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
     - [setSSLAuthMode(SSLAuthMode mode)](class_gsm_secure_context.md#a83dfa7bb8b4a87131efa413e736fb0b7)

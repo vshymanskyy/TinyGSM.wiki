@@ -102,7 +102,6 @@ Watch this repo for new updates! And of course, contributions are welcome ;)
 - Disable PIN code on the SIM card
 - Check your balance
 - Check that APN, User, Pass are correct and you have internet
-
 1. Ensure the SIM card is correctly inserted into the module
 2. Ensure that GSM antenna is firmly attached
 3. Ensure that you have a stable power supply to the module of at least **2A**.

@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSIM800.h"
-source_line: 244
-generated_at: "2026-10-27"
+source_line: 217
+generated_at: "2026-11-02"
 ---
 -->
 
@@ -33,6 +33,8 @@ Inherits from TinyGsmSim800::GsmClientSim800
 | *override*<br>void | **[flush](class_gsm_client.md#ad7f9b8cf52f29a390fafc3003f1ecd99)**()<br>Flush the client's send buffer (ie, wait for all data to be sent). |
 | *override*<br>uint8_t | **[connected](class_gsm_client.md#a5eb01b0909582692e00b07c41ec7bd22)**()<br>Check if the client is connected. |
 | *override*<br> | **[operator bool](class_gsm_client.md#a4674f613e683a4b56ff42ac673573089)**()<br>Check if the client is connected (overrides operator bool). |
+| bool | **[isAttached](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)**()<br>Check whether this client is initialized with a modem. |
+| void | **[detach](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)**()<br>Detach this client from its modem and release its socket slot. |
 
 ## Extended Client API
 
@@ -185,6 +187,28 @@ uint8_t connected() override
 ```cpp
  operator bool() override
 ```
+
+#### function isAttached()
+
+<a id="a93f9f7b5506360d1acbf7fb7d319f75c"></a>&#8203;
+
+```cpp
+bool isAttached()
+```
+
+Use this after construction when registration may fail because all modem socket slots are already occupied.
+
+- **Return**: <code>true</code> when initialized; otherwise <code>false</code>.
+
+#### function detach()
+
+<a id="acb2ed428effc66f54c68ec477aebe411"></a>&#8203;
+
+```cpp
+void detach()
+```
+
+This only releases the TinyGSM client registration. It does not close an active connection. Call [stop()](class_gsm_client.md#a138ad35447383cc62d99c037743e4210) before detaching a connected client.
 
 ### Extended Client API
 

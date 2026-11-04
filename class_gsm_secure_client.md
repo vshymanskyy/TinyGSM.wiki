@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmSSL.tpp"
-source_line: 1024
-generated_at: "2026-10-27"
+source_line: 1031
+generated_at: "2026-11-02"
 ---
 -->
 

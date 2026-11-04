@@ -6,7 +6,7 @@ id: "group__simcom__sim7000"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-10-27"
+generated_at: "2026-11-02"
 ---
 -->
 
@@ -141,6 +141,8 @@ Manufacturer: SIMCom. Models: SIM7000.
     - [peek()](class_gsm_client.md#aa684170a2aa623822ccc3d428568913e)
     - [flush()](class_gsm_client.md#ad7f9b8cf52f29a390fafc3003f1ecd99)
     - [connected()](class_gsm_client.md#a5eb01b0909582692e00b07c41ec7bd22)
+    - [isAttached()](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)
+    - [detach()](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)
   - Extended Client API ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0)
     - [getConnectionID()](class_gsm_client.md#a198f6e1698d43841c3a1ab287bca914d)

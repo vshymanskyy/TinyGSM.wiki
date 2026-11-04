@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientA7672x.h"
-source_line: 255
-generated_at: "2026-10-27"
+source_line: 225
+generated_at: "2026-11-02"
 ---
 -->
 

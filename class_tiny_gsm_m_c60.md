@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientMC60.h"
 source_line: 92
-generated_at: "2026-10-27"
+generated_at: "2026-11-02"
 ---
 -->
 
