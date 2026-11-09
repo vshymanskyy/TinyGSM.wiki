@@ -7,7 +7,7 @@ kind: "example"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -63,9 +63,7 @@ For this example, you need to install PubSubClient library: [https://github.com/
 // #define TINY_GSM_MODEM_SIM7080
 // #define TINY_GSM_MODEM_A7672X
 // #define TINY_GSM_MODEM_ESP32
-// #define TINY_GSM_MODEM_SEQUANS_MONARCH
 // #define TINY_GSM_MODEM_BG96
-// #define TINY_GSM_MODEM_XBEE
 
 #define TINY_GSM_TCP_KEEP_ALIVE 180
 

@@ -44,7 +44,7 @@ bool init(TinyGsmSim7600 * modem, uint8_t mux = 0, bool strictAttach = false) ov
 ```
 
 > [!IMPORTANT]
-> The SSL client for the A7672x only supports multiplexing channel numbers 0 and 1 unlike the 10 channels supported for non-SSL sockets.
+> The SSL client for the SIM7600 only supports multiplexing channel numbers 0 and 1 unlike the 10 channels supported for non-SSL sockets.
 
 <!-- end alert -->
 

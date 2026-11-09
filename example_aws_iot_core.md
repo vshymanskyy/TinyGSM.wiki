@@ -6,7 +6,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "examples/AWS_IoTCore/ReadMe.md"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -54,9 +54,7 @@ This example shows how to provision certificates on supported modems and connect
 // #define TINY_GSM_MODEM_SIM7080
 // #define TINY_GSM_MODEM_A7672X
 // #define TINY_GSM_MODEM_ESP32
-// #define TINY_GSM_MODEM_SEQUANS_MONARCH
 // #define TINY_GSM_MODEM_BG96
-// #define TINY_GSM_MODEM_XBEE
 
 #define TINY_GSM_TCP_KEEP_ALIVE 180
 
