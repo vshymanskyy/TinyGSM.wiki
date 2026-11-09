@@ -6,7 +6,7 @@ id: "group__espressif__esp8266"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -71,8 +71,10 @@ Documentation for the ESP8266 AT firmware can be found here: [https://docs.espre
     - [networkDisconnect()](class_tiny_gsm_wifi.md#ad361ae16422d411d86dec9964678cb87)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Secure socket layer (SSL) certificate management functions ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
     - [loadCertificate(const char* certificateName, GsmConstStr cert, const uint16_t len)](class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)
+    - [findFirstUnassignedSSLContext(uint8_t availableContextCount=SslConfig::kContextCount)](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d)
   - NTP server functions ([TinyGsmNTP.tpp](_tiny_gsm_n_t_p_8tpp.md))
     - [NTPServerSync(const char* server=](class_tiny_gsm_n_t_p.md#a72a863af36cd16f7f0211b1f1f5105e8)pool.ntp.org&quot;, int TimeZone=0)&quot;
     - [NTPServerSync(const String& server, int TimeZone=0)](class_tiny_gsm_n_t_p.md#a8a9738236ba9b847613a48bac8c88bc4)
@@ -94,7 +96,6 @@ Documentation for the ESP8266 AT firmware can be found here: [https://docs.espre
   - Client constructors and initialization
     - [GsmClientESP8266()](class_tiny_gsm_e_s_p8266_1_1_gsm_client_e_s_p8266.md#a28f445d0f0f1babfbe2ed614c768e998)
     - [GsmClientESP8266(TinyGsmESP8266& modem, uint8_t mux=0)](class_tiny_gsm_e_s_p8266_1_1_gsm_client_e_s_p8266.md#a5122816a1c1bb302a10fa547ab2e90e5)
-    - [init(TinyGsmESP8266* modem, uint8_t mux=0)](class_tiny_gsm_e_s_p8266_1_1_gsm_client_e_s_p8266.md#a747a7e94d2ee21ceb3f094b9c5865f0d)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)
@@ -119,15 +120,15 @@ Documentation for the ESP8266 AT firmware can be found here: [https://docs.espre
     - [endWrite(uint16_t expected_size=0)](class_gsm_client.md#a36e18c3adb596ab7d299796e658f42a5)
 - [GsmClientSecureESP8266](class_tiny_gsm_e_s_p8266_1_1_gsm_client_secure_e_s_p8266.md)
   - Secure client constructors and initialization ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [GsmClientSecureESP8266()](class_gsm_secure_client.md)
-    - [GsmClientSecureESP8266(TinyGsmESP8266& modem, uint8_t mux=0)](class_gsm_secure_client.md)
-    - [GsmClientSecureESP8266(TinyGsmESP8266& modem, uint8_t mux, uint8_t sslCtxIndex)](class_gsm_secure_client.md)
+    - [GsmClientSecureESP8266()](class_gsm_client.md)
+    - [GsmClientSecureESP8266(TinyGsmESP8266& modem, uint8_t mux=0)](class_gsm_client.md)
+    - [GsmClientSecureESP8266(TinyGsmESP8266& modem, uint8_t mux, uint8_t sslCtxIndex)](class_gsm_client.md)
   - Secure client constructors and initialization
     - [GsmClientSecureESP8266()](class_gsm_client.md)
     - [GsmClientSecureESP8266(TinyGsmESP8266& modem, uint8_t mux=0)](class_gsm_client.md)
-    - [init(TinyGsmESP8266* modem, uint8_t mux=0)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
-    - [init(TinyGsmESP8266* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmESP8266* modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)
+    - [init(TinyGsmESP8266& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)
@@ -146,7 +147,7 @@ Documentation for the ESP8266 AT firmware can be found here: [https://docs.espre
     - [isAttached()](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)
     - [detach()](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)
   - Secure client configuration ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440)
+    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190)
   - Extended Client API ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0)
     - [getConnectionID()](class_gsm_client.md#a198f6e1698d43841c3a1ab287bca914d)
@@ -164,7 +165,7 @@ Documentation for the ESP8266 AT firmware can be found here: [https://docs.espre
     - [GsmSecureContextESP8266(TinyGsmESP8266& modem, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextESP8266(TinyGsmESP8266& modem, uint8_t contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextESP8266(TinyGsmESP8266& modem, int contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
-    - [init(TinyGsmESP8266* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7)
+    - [init(TinyGsmESP8266* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX, bool strictAttach=true)](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023)
     - [isAttached()](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75)
     - [detach()](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9)
     - [getSSLContextIndex()](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371)

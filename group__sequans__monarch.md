@@ -6,7 +6,7 @@ id: "group__sequans__monarch"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -79,6 +79,7 @@ Manufacturer: Sequans. Models: Monarch.
     - [getOperator()](class_tiny_gsm_cellular_data.md#a9f2024e87d6ee10f9ba63ba2d3803d83)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Phone call functions ([TinyGsmCalling.tpp](_tiny_gsm_calling_8tpp.md))
     - [callNumber(const String& number)](class_tiny_gsm_calling.md#ac37617522cec7757a026ff4afde827e2)
     - [callHangup()](class_tiny_gsm_calling.md#ad526aeba6fa6c5cadfc62bf0be261cb7)
@@ -104,7 +105,6 @@ Manufacturer: Sequans. Models: Monarch.
   - Client constructors and initialization
     - [GsmClientSequansMonarch()](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.md#adccb4f71d9126d2c03d7c7a4e65c2bb2)
     - [GsmClientSequansMonarch(TinyGsmSequansMonarch& modem, uint8_t mux=0)](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.md#aa1a2b3409d9f52fc5f69326f3ce4e1ba)
-    - [init(TinyGsmSequansMonarch* modem, uint8_t mux=0)](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.md#abdce5494dec3d7fb899186676100de03)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)
@@ -132,9 +132,9 @@ Manufacturer: Sequans. Models: Monarch.
     - [GsmClientSecureSequansMonarch()](class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.md#a65a7568a953cd9308f1534c3572cd7a6)
     - [GsmClientSecureSequansMonarch(TinyGsmSequansMonarch& modem, uint8_t mux=0)](class_gsm_client.md)
     - [GsmClientSecureSequansMonarch(TinyGsmSequansMonarch& modem, uint8_t mux=0)](class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.md#aa15aaa89822486c1b5b67824e8149ac5)
-    - [init(TinyGsmSequansMonarch* modem, uint8_t mux=0)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
-    - [init(TinyGsmSequansMonarch* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmSequansMonarch* modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)
+    - [init(TinyGsmSequansMonarch& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.md#a3e588ffc0b254e00ac6e62a84904efb1)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))

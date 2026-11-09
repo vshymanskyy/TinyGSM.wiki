@@ -7,7 +7,7 @@ kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmTCP.tpp"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 

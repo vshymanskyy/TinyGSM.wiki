@@ -6,7 +6,7 @@ id: "group__simcom__sim7000"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -86,6 +86,7 @@ Manufacturer: SIMCom. Models: SIM7000.
     - [getOperator()](class_tiny_gsm_cellular_data.md#a9f2024e87d6ee10f9ba63ba2d3803d83)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Text messaging (SMS) functions ([TinyGsmSMS.tpp](_tiny_gsm_s_m_s_8tpp.md))
     - [sendUSSD(const String& code)](class_tiny_gsm_s_m_s.md#a0d0e6c715e06650381620ec1417edcfd)
     - [sendSMS(const String& number, const String& text)](class_tiny_gsm_s_m_s.md#afbbd31f4c58b16319bef3e3b9e42b5dd)
@@ -125,7 +126,6 @@ Manufacturer: SIMCom. Models: SIM7000.
   - Client constructors and initialization
     - [GsmClientSim7000()](class_tiny_gsm_sim7000_1_1_gsm_client_sim7000.md#af7ecd58d417094e4d96017f8e54abce8)
     - [GsmClientSim7000(TinyGsmSim7000& modem, uint8_t mux=0)](class_tiny_gsm_sim7000_1_1_gsm_client_sim7000.md#a91b64af6f8dfcaec4d93e02b686c487d)
-    - [init(TinyGsmSim7000* modem, uint8_t mux=0)](class_tiny_gsm_sim7000_1_1_gsm_client_sim7000.md#aab316c2130c8311d9139dd2ceeb7796b)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)

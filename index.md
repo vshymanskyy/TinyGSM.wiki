@@ -6,7 +6,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "README.md"
-generated_at: "2026-10-27"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -68,7 +68,7 @@ Watch this repo for new updates! And of course, contributions are welcome ;)
 ## Features
 
 > [!TIP]
-> [There is a full table with all functions available by module.](supported_module_functions_supported-module-functions.md#md_docs_2_supported_module_functions)
+> [There is a full table with all functions available by module.](page_supported_module_functions.md#md_docs_2_supported_module_functions)
 
 <!-- end alert -->
 
@@ -125,8 +125,9 @@ The general flow of your code should be:
     - `TinyGsmClient clientX(modem, 0);`, `TinyGsmClient clientY(modem, 1);`, etc. or
     - `TinyGsmClientSecure clientX(modem, 0);`, `TinyGsmClientSecure clientY(modem, 1);`, etc.
   - Secure and insecure clients can usually be mixed when using multiple connections.
-  - The total number of connections possible varies by module
-    - You can verify the number of connections possible against the defines `TINY_GSM_MUX_COUNT` and `TINY_GSM_SECURE_MUX_COUNT`
+  - The total number of connections possible varies by module; check the [client configuration summary](page_supported_module_configuration.md#md_docs_2_client_configuration_summary) for your specific module.
+- The global aliases above are the simple API for sketches using one modem type.
+- Libraries and multi-modem sketches should include the modem-specific headers and use aliases scoped to the modem class, such as `<a href="class_tiny_gsm_sara_r4.html#a260af4b04bf9bc14567c860542ea22ac" class="m-doc">TinyGsmSaraR4::<wbr />TinyGsmClient</a>` and `<a href="class_tiny_gsm_sara_r4.html#a67c90ea1f8f97a97ae5f5fb8d4d31aef" class="m-doc">TinyGsmSaraR4::<wbr />TinyGsmClientSecure</a>`.
 - Begin your serial communication and set all your pins as required to power your module and bring it to full functionality.
   - The examples attempt to guess the module's baud rate. In working code, you should use a set baud.
 - Wait for the module to be ready (could be as much as 6s, depending on the module)

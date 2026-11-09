@@ -6,7 +6,7 @@ id: "group__ublox__sara__r5"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -83,6 +83,7 @@ Manufacturer: u-blox. Models: SARA-R5.
     - [getOperator()](class_tiny_gsm_cellular_data.md#a9f2024e87d6ee10f9ba63ba2d3803d83)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Phone call functions ([TinyGsmCalling.tpp](_tiny_gsm_calling_8tpp.md))
     - [callAnswer()](class_tiny_gsm_calling.md#a6b4a239a88045684c75450ba1fed7357)
     - [callNumber(const String& number)](class_tiny_gsm_calling.md#ac37617522cec7757a026ff4afde827e2)
@@ -121,7 +122,6 @@ Manufacturer: u-blox. Models: SARA-R5.
   - Client constructors and initialization
     - [GsmClientSaraR5()](class_tiny_gsm_sara_r5_1_1_gsm_client_sara_r5.md#a17ba3d0c824a6645191e461f62777883)
     - [GsmClientSaraR5(TinyGsmSaraR5& modem)](class_tiny_gsm_sara_r5_1_1_gsm_client_sara_r5.md#ab6ca4519de6653c454611c52e8138ca0)
-    - [init(TinyGsmSaraR5* modem)](class_tiny_gsm_sara_r5_1_1_gsm_client_sara_r5.md#a80f723038a8ec6f91f1f347a8ce8d4a1)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_tiny_gsm_sara_r5_1_1_gsm_client_sara_r5.md#aad31d5f31d9df6be98c0572a6f1cefaa)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
@@ -151,10 +151,10 @@ Manufacturer: u-blox. Models: SARA-R5.
     - [GsmClientSecureSaraR5()](class_tiny_gsm_sara_r5_1_1_gsm_client_secure_sara_r5.md#a7a00f1c8f08f722f12ba1e7217d2260c)
     - [GsmClientSecureSaraR5(TinyGsmSaraR5& modem)](class_tiny_gsm_sara_r5_1_1_gsm_client_sara_r5.md#ab6ca4519de6653c454611c52e8138ca0)
     - [GsmClientSecureSaraR5(TinyGsmSaraR5& modem)](class_tiny_gsm_sara_r5_1_1_gsm_client_secure_sara_r5.md#ad8fbf7c734fae0bd44c291ed940f87db)
-    - [init(TinyGsmSaraR5* modem)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [GsmClientSecureSaraR5(TinyGsmSaraR5& modem, uint8_t mux=0)](class_gsm_client.md)
-    - [init(TinyGsmSaraR5* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmSaraR5* modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)
+    - [init(TinyGsmSaraR5& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))

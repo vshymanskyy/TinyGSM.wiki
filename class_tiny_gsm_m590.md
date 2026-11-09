@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientM590.h"
 source_line: 86
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -26,6 +26,7 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmCe
 | | Name |
 | --- | --- |
 | class | GsmClientM590 |
+| typedef [GsmClientM590](class_tiny_gsm_m590_1_1_gsm_client_m590.md) | [TinyGsmClient](#ac04eddb06b9b2053ec9435ec10660816)<br>Arduino Client type for this modem. |
 | typedef typename [ModemConfig::RegStatus](group__neoway__m590.md#ga0489bf124b54370a8518222912d9e6ea) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
 
 ## Basic functions
@@ -112,6 +113,7 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmCe
 | | Name |
 | --- | --- |
 | void | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**()<br>Maintain the modem connection and check for incoming data. |
+| uint8_t | **[findFirstUnassignedMux](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)**(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)<br>Find the number of the first unassigned mux socket. |
 
 ## Text messaging (SMS) functions
 
@@ -139,6 +141,14 @@ Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmCe
 ## Public Types Documentation
 
 ### class GsmClientM590
+
+### typedef TinyGsmClient
+
+<a id="ac04eddb06b9b2053ec9435ec10660816"></a>&#8203;
+
+```cpp
+;
+```
 
 ### typedef regStatusType
 
@@ -732,6 +742,23 @@ String getProvider()
 ```cpp
 void maintain()
 ```
+
+#### function findFirstUnassignedMux(uint8_t)
+
+<a id="adbba649e6d8ebc2bf4ff4070c74cb37a"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedMux(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)
+```
+
+> [!NOTE]
+> This returns an unsigned int instead of a signed int to be easily comparable with the socket mux value, which is also unsigned.
+
+<!-- end alert -->
+
+- **Parameters**:
+  - **availableMuxCount** The number of socket positions to search.
+- **Return**: The mux number of the first unassigned socket, or 255 (0xFF, static_cast&lt;uint8_t&gt;(-1)) if all searched sockets are assigned
 
 ### Text messaging (SMS) functions
 

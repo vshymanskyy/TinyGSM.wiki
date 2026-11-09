@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmSSL.tpp"
 source_line: 192
-generated_at: "2026-10-27"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -46,6 +46,7 @@ The CRTP parent class for Secure Socket Layer (SSL) functions.
 | bool | **[convertPSKandID](#acf0c1c3ac1efb38316a51056d9e1225d)**(const String & psk, const String & pskIdent)<br>Convert a pre-shared key (PSK) and its corresponding identity. |
 | bool | **[convertPSKTable](#aad1719af492eabcff57899371c56440b)**(const char \* psk_table_name)<br>Convert a pre-shared key (PSK) table file. |
 | bool | **[convertPSKTable](#ac0330578643413a74bf22ba50f2dd504)**(const String & psk_table_name)<br>Convert a pre-shared key (PSK) table file. |
+| uint8_t | **[findFirstUnassignedSSLContext](#a1923d6ca2e9f0a3ee434a1b8d19fe97d)**(uint8_t availableContextCount = SslConfig::kContextCount)<br>Find the first unassigned SSL context slot. |
 
 ## Public Types Documentation
 
@@ -306,6 +307,18 @@ In some cases, a PSK table file needs to be converted into a format usable by th
 - **Parameters**:
   - **psk_table_name** The name of the PSK table file.
 - **Return**: True if the PSK table was successfully converted, false otherwise.
+
+#### function findFirstUnassignedSSLContext(uint8_t)
+
+<a id="a1923d6ca2e9f0a3ee434a1b8d19fe97d"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedSSLContext(uint8_t availableContextCount = SslConfig::kContextCount)
+```
+
+- **Parameters**:
+  - **availableContextCount** The number of context slots to scan.
+- **Return**: The first available slot index, or uint8_t(-1) if none are free.
 
 ---
 

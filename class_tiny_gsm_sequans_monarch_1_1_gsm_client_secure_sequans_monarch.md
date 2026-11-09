@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSequansMonarch.h"
-source_line: 238
-generated_at: "2026-11-02"
+source_line: 227
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -20,6 +20,12 @@ Inner secure client.
 `#include <src/TinyGsmClientSequansMonarch.h>`
 
 Inherits from TinyGsmSequansMonarch::GsmClientSequansMonarch
+
+## Client constructors and initialization
+
+| | Name |
+| --- | --- |
+| *virtual*<br>bool | **[init](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)**([TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.md) \* modem, uint8_t mux = 0, bool strictAttach = false)<br>Initialize this client with modem context and multiplexing channel. |
 
 ## Arduino Client interface
 
@@ -52,7 +58,6 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 | --- | --- |
 | *virtual*<br>*override*<br>int | **[connect](#a3e588ffc0b254e00ac6e62a84904efb1)**(const char \* host, uint16_t port, int timeout_s)<br>Connect to a server using a host name and port number, with a specified timeout. |
 | void | **[setStrictSSL](#a26aba20fa131fc673c2fdbabb808c0a5)**(bool strict)<br>Require minimum of TLS 1.2. |
-| *virtual*<br>*override*<br>bool | **[init](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.md#abdce5494dec3d7fb899186676100de03)**([TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.md) \* modem, uint8_t mux = 0)<br>Initialize the TCP client with a modem and optionally a multiplexing channel. |
 
 ## Public Functions Documentation
 
@@ -86,25 +91,25 @@ void setStrictSSL(bool strict)
 - **Parameters**:
   - **strict** True to require TLS 1.2, false to allow lower versions.
 
-### function init(TinyGsmSequansMonarch \*, uint8_t)
+## Public Functions Documentation
 
-<a id="abdce5494dec3d7fb899186676100de03"></a>&#8203;
+### Client constructors and initialization
+
+#### function init(TinyGsmSequansMonarch \*, uint8_t, bool)
+
+<a id="ae3ee4c7ba5b0cb8cab75d17a35b1ddf9"></a>&#8203;
 
 ```cpp
-virtual bool init(TinyGsmSequansMonarch * modem, uint8_t mux = 0) override
+virtual bool init(TinyGsmSequansMonarch * modem, uint8_t mux = 0, bool strictAttach = false)
 ```
 
-> [!NOTE]
-> The Monarch allows you choose the multiplexing channel number, but if the input mux channel number is already in use and other mux channels are available, this library will select the next available one. Use the [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) function to get the assigned multiplexing channel number after a successful connection.
-
-<!-- end alert -->
+The default implementation attaches the client without strict mux requirements. Derived classes may override this when they need module- specific attach behavior.
 
 - **Parameters**:
-  - **modem** Modem instance used by this client.
-  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. This is **NOT** the identifier the Monarch uses internally to identify the socket. The Monarch uses 1-indexed multiplexing channel numbers, so this library will convert the 0-indexed mux number to a 1-indexed multiplexing channel number for the Monarch.
-- **Return**: true if initialization was successful, false otherwise.
-
-## Public Functions Documentation
+  - **modem** Pointer to the modem instance.
+  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. For most modules, this is identical to the identifier the modem uses internally to identify the socket, but some modules (e.g., Sequans Monarch) use a 1-indexed identifier for the socket, so the mux number is not necessarily the same as the modem&#x27;s internal socket identifier.
+  - **strictAttach** If true, require the requested mux for static mux clients.
+- **Return**: true if initialization completed.
 
 ### Arduino Client interface
 

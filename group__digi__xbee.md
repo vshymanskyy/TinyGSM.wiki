@@ -6,7 +6,7 @@ id: "group__digi__xbee"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -86,8 +86,10 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
     - [networkDisconnect()](class_tiny_gsm_wifi.md#ad361ae16422d411d86dec9964678cb87)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Secure socket layer (SSL) certificate management functions ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
     - [loadCertificate(const char* certificateName, GsmConstStr cert, const uint16_t len)](class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)
+    - [findFirstUnassignedSSLContext(uint8_t availableContextCount=SslConfig::kContextCount)](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d)
   - SSL context functions
     - [configureSSLContext(uint8_t context_id, SSLAuthMode sslAuthMode, SSLVersion sslVersion, const char* CAcertName, const char* clientCertName, const char* clientKeyName)](class_tiny_gsm_x_bee.md#a1a8762d61b956401e0f9c915c84b8948)
     - [configureSSLContext(uint8_t context_id)](class_tiny_gsm_x_bee.md#ad151641fc3257007dbd991fd3d77afb5)
@@ -126,7 +128,6 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
   - Client constructors and initialization
     - [GsmClientXBee()](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#ae1a552ceb510ba576dcb2857d69498f3)
     - [GsmClientXBee(TinyGsmXBee& modem)](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a434d4552afd479bd63d5e5bcb1d9569b)
-    - [init(TinyGsmXBee* modem)](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a0212186fe8e1e04c8fa4f81232ca591a)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a11b3b08eab473c8750c3128a5560391f)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#acd63798ba05b8603dc182e556ac071c4)
@@ -154,16 +155,16 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
     - [endWrite(uint16_t expected_size=0)](class_gsm_client.md#a36e18c3adb596ab7d299796e658f42a5)
 - [GsmClientSecureXBee](class_tiny_gsm_x_bee_1_1_gsm_client_secure_x_bee.md)
   - Secure client constructors and initialization ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [GsmClientSecureXBee()](class_gsm_secure_client.md)
-    - [GsmClientSecureXBee(TinyGsmXBee& modem, uint8_t mux=0)](class_gsm_secure_client.md)
-    - [GsmClientSecureXBee(TinyGsmXBee& modem, uint8_t mux, uint8_t sslCtxIndex)](class_gsm_secure_client.md)
+    - [GsmClientSecureXBee()](class_gsm_client.md)
+    - [GsmClientSecureXBee(TinyGsmXBee& modem, uint8_t mux=0)](class_gsm_client.md)
+    - [GsmClientSecureXBee(TinyGsmXBee& modem, uint8_t mux, uint8_t sslCtxIndex)](class_gsm_client.md)
   - Secure client constructors and initialization
     - [GsmClientSecureXBee()](class_gsm_client.md)
     - [GsmClientSecureXBee(TinyGsmXBee& modem)](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a434d4552afd479bd63d5e5bcb1d9569b)
-    - [init(TinyGsmXBee* modem)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [GsmClientSecureXBee(TinyGsmXBee& modem, uint8_t mux=0)](class_gsm_client.md)
-    - [init(TinyGsmXBee* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmXBee* modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)
+    - [init(TinyGsmXBee& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a11b3b08eab473c8750c3128a5560391f)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#acd63798ba05b8603dc182e556ac071c4)
@@ -183,7 +184,7 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
     - [isAttached()](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)
     - [detach()](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)
   - Secure client configuration ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440)
+    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190)
   - Extended Client API
     - [remoteIP()](class_gsm_client.md#aad926ad92b0e7754620e9ab249ad73e8)
   - Extended Client API ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
@@ -203,7 +204,7 @@ Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modules.
     - [GsmSecureContextXBee(TinyGsmXBee& modem, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextXBee(TinyGsmXBee& modem, uint8_t contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextXBee(TinyGsmXBee& modem, int contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
-    - [init(TinyGsmXBee* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7)
+    - [init(TinyGsmXBee* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX, bool strictAttach=true)](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023)
     - [isAttached()](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75)
     - [detach()](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9)
     - [getSSLContextIndex()](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371)

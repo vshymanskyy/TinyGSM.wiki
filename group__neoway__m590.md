@@ -6,7 +6,7 @@ id: "group__neoway__m590"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -80,6 +80,7 @@ Manufacturer: Neoway. Models: M590.
     - [getOperator()](class_tiny_gsm_cellular_data.md#a9f2024e87d6ee10f9ba63ba2d3803d83)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Text messaging (SMS) functions ([TinyGsmSMS.tpp](_tiny_gsm_s_m_s_8tpp.md))
     - [sendUSSD(const String& code)](class_tiny_gsm_s_m_s.md#a0d0e6c715e06650381620ec1417edcfd)
     - [sendSMS(const String& number, const String& text)](class_tiny_gsm_s_m_s.md#afbbd31f4c58b16319bef3e3b9e42b5dd)
@@ -99,7 +100,6 @@ Manufacturer: Neoway. Models: M590.
   - Client constructors and initialization
     - [GsmClientM590()](class_tiny_gsm_m590_1_1_gsm_client_m590.md#ad1808b1c21a23ba60905ae58115b8cb5)
     - [GsmClientM590(TinyGsmM590& modem, uint8_t mux=0)](class_tiny_gsm_m590_1_1_gsm_client_m590.md#a585a7340a9fcc826fbad9d6f54830c95)
-    - [init(TinyGsmM590* modem, uint8_t mux=0)](class_tiny_gsm_m590_1_1_gsm_client_m590.md#a5bea986ac314c7fb6a561c2aab34abab)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)

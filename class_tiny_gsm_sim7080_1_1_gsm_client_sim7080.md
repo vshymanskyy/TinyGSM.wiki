@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSIM7080.h"
 source_line: 138
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -52,28 +52,29 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 | | Name |
 | --- | --- |
-| *virtual*<br>*override*<br>bool | **[init](#ad830ae4b8112737a6c5106bec512eeed)**([TinyGsmSim7080](class_tiny_gsm_sim7080.md) \* modem, uint8_t mux = 0)<br>Initialize the TCP client with a modem and optionally a multiplexing channel. |
+| *virtual*<br>*override*<br>bool | **[init](#ab7ba59cd22129139e923b7ecd4d2e55c)**([TinyGsmSim7080](class_tiny_gsm_sim7080.md) \* modem, uint8_t mux = 0, bool strictAttach = false)<br>Initialize this client with modem context and multiplexing channel. |
 | *virtual*<br>*override*<br>int | **[connect](#a4ebc34355c1a16f6fcbdf1a3b59476de)**(const char \* host, uint16_t port, int timeout_s)<br>Connect to a server using a host name and port number, with a specified timeout. |
 
 ## Public Functions Documentation
 
-### function init(TinyGsmSim7080 \*, uint8_t)
+### function init(TinyGsmSim7080 \*, uint8_t, bool)
 
-<a id="ad830ae4b8112737a6c5106bec512eeed"></a>&#8203;
+<a id="ab7ba59cd22129139e923b7ecd4d2e55c"></a>&#8203;
 
 ```cpp
-virtual bool init(TinyGsmSim7080 * modem, uint8_t mux = 0) override
+virtual bool init(TinyGsmSim7080 * modem, uint8_t mux = 0, bool strictAttach = false) override
 ```
 
 > [!NOTE]
-> The SIM7080 and similar variants allow you choose the multiplexing channel number, but if the input mux channel number is already in use and other mux channels are available, this library will select the next available one. Use the [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) function to get the assigned multiplexing channel number after a successful connection.
+> The SIM7080 uses an [init()](class_tiny_gsm_sim7080_1_1_gsm_client_sim7080.md#ab7ba59cd22129139e923b7ecd4d2e55c) override to set the real maximum send size for the TCP client.
 
 <!-- end alert -->
 
 - **Parameters**:
-  - **modem** Modem instance used by this client.
-  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. This is identical to the identifier the modem uses internally to identify the socket for the SIM7080.
-- **Return**: true if initialization was successful, false otherwise.
+  - **modem** Pointer to the modem instance.
+  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array.
+  - **strictAttach** If true, require the requested mux for static mux clients.
+- **Return**: true if initialization completed.
 
 ### function connect(const char \*, uint16_t, int)
 

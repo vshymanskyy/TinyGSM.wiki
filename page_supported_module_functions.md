@@ -6,7 +6,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "docs/generated_doc_helpers/supported_module_functions.dox"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -114,6 +114,7 @@ generated_at: "2026-11-02"
 | | Ai-Thinker A6 | Digi XBee | Espressif ESP32 | Espressif ESP8266 | Espressif ESP8266 (NonOS) | Neoway M590 | Quectel BG96 | Quectel M95 | Quectel MC60 | SIMCom A7672x | SIMCom SIM5360 | SIMCom SIM7000 | SIMCom SIM7000 (SSL) | SIMCom SIM7080 | SIMCom SIM7600 | SIMCom SIM800 | Sequans Monarch | u-blox 2G and 3G modules | u-blox SARA-R4 | u-blox SARA-R5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | maintain() | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) | [✅](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc) |
+| findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) | [✅](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a) |
 
 ## Modem - Secure socket layer (SSL) certificate management functions
 
@@ -139,6 +140,7 @@ generated_at: "2026-11-02"
 | convertClientCertificates(const String& client_cert_name, const String& client_cert_key) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | [✅](class_tiny_gsm_s_s_l.md#a5db6567bd884fdfe42ec44c67977affc) | [✅](class_tiny_gsm_s_s_l.md#a5db6567bd884fdfe42ec44c67977affc) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | convertPSKTable(const char* psk_table_name) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | [✅](class_tiny_gsm_s_s_l.md#aad1719af492eabcff57899371c56440b) | [✅](class_tiny_gsm_s_s_l.md#aad1719af492eabcff57899371c56440b) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | convertPSKTable(const String& psk_table_name) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | [✅](class_tiny_gsm_s_s_l.md#ac0330578643413a74bf22ba50f2dd504) | [✅](class_tiny_gsm_s_s_l.md#ac0330578643413a74bf22ba50f2dd504) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
+| findFirstUnassignedSSLContext(uint8_t availableContextCount=SslConfig::kContextCount) | ❌️ | [✅](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d) | [✅](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d) | [✅](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d) | ❌️ | ❌️ | [✅](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d) | ❌️ | ❌️ | [✅](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d) | ❌️ | ❌️ | [✅](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d) | [✅](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d) | [✅](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 
 ## Modem - SSL context functions
 
@@ -281,9 +283,8 @@ generated_at: "2026-11-02"
 | TinyGsmClient() | [✅](class_tiny_gsm_a6_1_1_gsm_client_a6.md#acc9d75a64184b4b8a4d368431b26b57a) | [✅](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#ae1a552ceb510ba576dcb2857d69498f3) | [✅](class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md#a171633b311b79c639458cc346bb49f98) | [✅](class_tiny_gsm_e_s_p8266_1_1_gsm_client_e_s_p8266.md#a28f445d0f0f1babfbe2ed614c768e998) | [✅](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.md#a8a8bf71fde853c3c517d23466e42b132) | [✅](class_tiny_gsm_m590_1_1_gsm_client_m590.md#ad1808b1c21a23ba60905ae58115b8cb5) | [✅](class_tiny_gsm_b_g96_1_1_gsm_client_b_g96.md#a61482eafa4f9b621999d494b088dddb7) | [✅](class_tiny_gsm_m95_1_1_gsm_client_m95.md#a846189b94c59db75647ddbf7736739c3) | [✅](class_tiny_gsm_m_c60_1_1_gsm_client_m_c60.md#acbdb819f4f9740caa490a115881ac71c) | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_a7672_x.md#acebd88efc4df57d898d65655e4b178a5) | [✅](class_tiny_gsm_sim5360_1_1_gsm_client_sim5360.md#aa9009ae8147f12a94a67fbd66a856a60) | [✅](class_tiny_gsm_sim7000_1_1_gsm_client_sim7000.md#af7ecd58d417094e4d96017f8e54abce8) | [✅](class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_sim7000_s_s_l.md#a2f1d505a9bb543ac5a81ed1d372641f0) | [✅](class_tiny_gsm_sim7080_1_1_gsm_client_sim7080.md#aa50fbdcbe26a6a70fec2d88a408b8cc8) | [✅](class_tiny_gsm_sim7600_1_1_gsm_client_sim7600.md#a7e89c0c9efe02991bba0321aa4d2c424) | [✅](class_tiny_gsm_sim800_1_1_gsm_client_sim800.md#a9fef3c96762c2ab3c38cb0397620c9cd) | [✅](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.md#adccb4f71d9126d2c03d7c7a4e65c2bb2) | [✅](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#a6c8e08c0c6d4f7054217b9275de7de36) | [✅](class_tiny_gsm_sara_r4_1_1_gsm_client_sara_r4.md#a751356e873d690f22db331a6f76df7b2) | [✅](class_tiny_gsm_sara_r5_1_1_gsm_client_sara_r5.md#a17ba3d0c824a6645191e461f62777883) |
 | TinyGsmClient(TinyGsm& modem) | [✅](class_tiny_gsm_a6_1_1_gsm_client_a6.md#ae703042abc6f8de201047b0766917dc2) | [✅](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a434d4552afd479bd63d5e5bcb1d9569b) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | [✅](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#a5cb7abd8a32cc282706d352120165485) | [✅](class_tiny_gsm_sara_r4_1_1_gsm_client_sara_r4.md#ab18764462d83b6cf7795ede4262a633f) | [✅](class_tiny_gsm_sara_r5_1_1_gsm_client_sara_r5.md#ab6ca4519de6653c454611c52e8138ca0) |
 | TinyGsmClient(TinyGsm& modem, uint8_t mux=0) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md#a701a0e8de3a46d34d771465020878510) | [✅](class_tiny_gsm_e_s_p8266_1_1_gsm_client_e_s_p8266.md#a5122816a1c1bb302a10fa547ab2e90e5) | [✅](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.md#ac00cab445b602b9c398d6f0679f62600) | [✅](class_tiny_gsm_m590_1_1_gsm_client_m590.md#a585a7340a9fcc826fbad9d6f54830c95) | [✅](class_tiny_gsm_b_g96_1_1_gsm_client_b_g96.md#a40fac49cec3fc4c80ecffed6b5524065) | [✅](class_tiny_gsm_m95_1_1_gsm_client_m95.md#a1de4146a0552c7c0ddf99a3c381e4f44) | [✅](class_tiny_gsm_m_c60_1_1_gsm_client_m_c60.md#a74cc30a8571119be18f164aed94b0f02) | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_a7672_x.md#a1e0ae21f253e1a6e5b46adc124df1aa5) | [✅](class_tiny_gsm_sim5360_1_1_gsm_client_sim5360.md#a98384361705df95309979005b3112bb9) | [✅](class_tiny_gsm_sim7000_1_1_gsm_client_sim7000.md#a91b64af6f8dfcaec4d93e02b686c487d) | [✅](class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_sim7000_s_s_l.md#a2b0cc8e75a43f4db1e438a4b402fa3fb) | [✅](class_tiny_gsm_sim7080_1_1_gsm_client_sim7080.md#a6ab91a5890a713bcc50bb817101c48af) | [✅](class_tiny_gsm_sim7600_1_1_gsm_client_sim7600.md#a4a2466964432725576db57afa6abde8e) | [✅](class_tiny_gsm_sim800_1_1_gsm_client_sim800.md#a35e3d7b8625adcd7a8ac519dab815c3b) | [✅](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.md#aa1a2b3409d9f52fc5f69326f3ce4e1ba) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) |
-| init(TinyGsm* modem) | [✅](class_tiny_gsm_a6_1_1_gsm_client_a6.md#ae7777d795bed7b2566d8cd3596340176) | [✅](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a0212186fe8e1e04c8fa4f81232ca591a) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | [✅](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#aef441086ee28a9eeb10b1d30d74ebacf) | [✅](class_tiny_gsm_sara_r4_1_1_gsm_client_sara_r4.md#a19929c97869fbcef9f6f65d8b16bc093) | [✅](class_tiny_gsm_sara_r5_1_1_gsm_client_sara_r5.md#a80f723038a8ec6f91f1f347a8ce8d4a1) |
-| init(TinyGsm* modem, uint8_t mux) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) |
-| init(TinyGsm* modem, uint8_t mux=0) | ❌️ | ❌️ | [✅](class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md#a3dc3734e65a27388116c54598143ea31) | [✅](class_tiny_gsm_e_s_p8266_1_1_gsm_client_e_s_p8266.md#a747a7e94d2ee21ceb3f094b9c5865f0d) | [✅](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.md#ad382c03e0c365b997704c9515a072d98) | [✅](class_tiny_gsm_m590_1_1_gsm_client_m590.md#a5bea986ac314c7fb6a561c2aab34abab) | [✅](class_tiny_gsm_b_g96_1_1_gsm_client_b_g96.md#a18e26d6459c313864c86e6fe6915871f) | [✅](class_tiny_gsm_m95_1_1_gsm_client_m95.md#a671c30f527322dbce922415bd2e2e281) | [✅](class_tiny_gsm_m_c60_1_1_gsm_client_m_c60.md#a8861afe4ec970dc5b68cc6afaeee2d41) | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_a7672_x.md#a3d00fe1e5269b384f07690c4e52d7ce7) | [✅](class_tiny_gsm_sim5360_1_1_gsm_client_sim5360.md#a2b94542bf529061c670f0bcc4944f861) | [✅](class_tiny_gsm_sim7000_1_1_gsm_client_sim7000.md#aab316c2130c8311d9139dd2ceeb7796b) | [✅](class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_sim7000_s_s_l.md#ab16c24a6a0e8fd4ec9ada2355e7ff421) | [✅](class_tiny_gsm_sim7080_1_1_gsm_client_sim7080.md#ad830ae4b8112737a6c5106bec512eeed) | [✅](class_tiny_gsm_sim7600_1_1_gsm_client_sim7600.md#ade674226be9678a211b0ace962770c56) | [✅](class_tiny_gsm_sim800_1_1_gsm_client_sim800.md#ab1f1de41ab430323e347217551be9936) | [✅](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.md#abdce5494dec3d7fb899186676100de03) | ❌️ | ❌️ | ❌️ |
+| init(TinyGsm* modem, uint8_t mux=0, bool strictAttach=false) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_tiny_gsm_sim7080_1_1_gsm_client_sim7080.md#ab7ba59cd22129139e923b7ecd4d2e55c) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) |
+| init(TinyGsm& modem, uint8_t mux=0, bool strictAttach=false) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) |
 
 ## TCP Client - Arduino Client interface
 
@@ -320,13 +321,12 @@ generated_at: "2026-11-02"
 
 | | Ai-Thinker A6 | Digi XBee | Espressif ESP32 | Espressif ESP8266 | Espressif ESP8266 (NonOS) | Neoway M590 | Quectel BG96 | Quectel M95 | Quectel MC60 | SIMCom A7672x | SIMCom SIM5360 | SIMCom SIM7000 | SIMCom SIM7000 (SSL) | SIMCom SIM7080 | SIMCom SIM7600 | SIMCom SIM800 | Sequans Monarch | u-blox 2G and 3G modules | u-blox SARA-R4 | u-blox SARA-R5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TinyGsmClientSecure() | ❌️ | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.md#aa8f1e4522cab7fb4927d77395b4e79d8) | ❌️ | [✅](class_gsm_secure_client.md) | ❌️ | ❌️ | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md#af13e1745f911bcdfee8f78e7bd92e5f9) | ❌️ | ❌️ | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800.md#acb701c59af2b32b0d1da4d0824f0852a) | [✅](class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.md#a65a7568a953cd9308f1534c3572cd7a6) | [✅](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_secure_u_b_l_o_x.md#a65edb0dcfa36d7e7bf3908e41a1368e9) | [✅](class_tiny_gsm_sara_r4_1_1_gsm_client_secure_sara_r4.md#a34088561c7fd84b2824f0d8dcabbbcb9) | [✅](class_tiny_gsm_sara_r5_1_1_gsm_client_secure_sara_r5.md#a7a00f1c8f08f722f12ba1e7217d2260c) |
-| TinyGsmClientSecure(TinyGsm& modem) | ❌️ | [✅](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a434d4552afd479bd63d5e5bcb1d9569b) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | [✅](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#a5cb7abd8a32cc282706d352120165485) | [✅](class_tiny_gsm_sara_r4_1_1_gsm_client_secure_sara_r4.md#af4d85c4f96c975dbf211f8a2ea0934f3) | [✅](class_tiny_gsm_sara_r5_1_1_gsm_client_secure_sara_r5.md#ad8fbf7c734fae0bd44c291ed940f87db) |
-| TinyGsmClientSecure(TinyGsm& modem, uint8_t mux=0) | ❌️ | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.md#a2dd84c1b4a34f2de2411974aa1f319c4) | ❌️ | [✅](class_gsm_secure_client.md) | ❌️ | ❌️ | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md#a931039bfb9f6af0f4505a1a60a0dcf88) | ❌️ | ❌️ | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800.md#a3ac5a8b5912a9d9dfd1aca03fa2710e4) | [✅](class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.md#aa15aaa89822486c1b5b67824e8149ac5) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) |
-| TinyGsmClientSecure(TinyGsm& modem, uint8_t mux, uint8_t sslCtxIndex) | ❌️ | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | ❌️ | ❌️ | [✅](class_gsm_secure_client.md) | ❌️ | ❌️ | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md#a9aa413b87dabbf704bf34f33f386e728) | ❌️ | ❌️ | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | [✅](class_gsm_secure_client.md) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
-| init(TinyGsm* modem) | ❌️ | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) |
-| init(TinyGsm* modem, uint8_t mux) | ❌️ | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | ❌️ | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | ❌️ | ❌️ | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | ❌️ | ❌️ | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) |
-| init(TinyGsm* modem, uint8_t mux=0) | ❌️ | ❌️ | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | ❌️ | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | ❌️ | ❌️ | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md#ab9356145a3d053eb9356e4e41464230d) | ❌️ | ❌️ | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | [✅](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) | ❌️ | ❌️ | ❌️ |
+| TinyTinyGsmClientSecure() | ❌️ | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.md#aa8f1e4522cab7fb4927d77395b4e79d8) | ❌️ | [✅](class_gsm_client.md) | ❌️ | ❌️ | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md#af13e1745f911bcdfee8f78e7bd92e5f9) | ❌️ | ❌️ | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md#a369db181e5dad140029d90add1bc5924) | [✅](class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800.md#acb701c59af2b32b0d1da4d0824f0852a) | [✅](class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.md#a65a7568a953cd9308f1534c3572cd7a6) | [✅](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_secure_u_b_l_o_x.md#a65edb0dcfa36d7e7bf3908e41a1368e9) | [✅](class_tiny_gsm_sara_r4_1_1_gsm_client_secure_sara_r4.md#a34088561c7fd84b2824f0d8dcabbbcb9) | [✅](class_tiny_gsm_sara_r5_1_1_gsm_client_secure_sara_r5.md#a7a00f1c8f08f722f12ba1e7217d2260c) |
+| TinyTinyGsmClientSecure(TinyGsm& modem) | ❌️ | [✅](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.md#a434d4552afd479bd63d5e5bcb1d9569b) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | [✅](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#a5cb7abd8a32cc282706d352120165485) | [✅](class_tiny_gsm_sara_r4_1_1_gsm_client_secure_sara_r4.md#af4d85c4f96c975dbf211f8a2ea0934f3) | [✅](class_tiny_gsm_sara_r5_1_1_gsm_client_secure_sara_r5.md#ad8fbf7c734fae0bd44c291ed940f87db) |
+| TinyTinyGsmClientSecure(TinyGsm& modem, uint8_t mux=0) | ❌️ | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.md#a2dd84c1b4a34f2de2411974aa1f319c4) | ❌️ | [✅](class_gsm_client.md) | ❌️ | ❌️ | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md#a931039bfb9f6af0f4505a1a60a0dcf88) | ❌️ | ❌️ | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md#a1b472ddf7d9cb5035f87457f3cfa9bb0) | [✅](class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800.md#a3ac5a8b5912a9d9dfd1aca03fa2710e4) | [✅](class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.md#aa15aaa89822486c1b5b67824e8149ac5) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) |
+| TinyTinyGsmClientSecure(TinyGsm& modem, uint8_t mux, uint8_t sslCtxIndex) | ❌️ | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | ❌️ | ❌️ | [✅](class_gsm_client.md) | ❌️ | ❌️ | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md#a9aa413b87dabbf704bf34f33f386e728) | ❌️ | ❌️ | [✅](class_gsm_client.md) | [✅](class_gsm_client.md) | [✅](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md#a11a953d25d28cc10ccd3a9b7eb3f7c64) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
+| init(TinyGsm* modem, uint8_t mux=0, bool strictAttach=false) | ❌️ | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | ❌️ | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | ❌️ | ❌️ | [✅](class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x.md#a0c9e0a0ec7064e59b15d185dff86933d) | ❌️ | ❌️ | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md#a5fe46eb6ab68b85b4d73f08997ae567e) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) | [✅](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) |
+| init(TinyGsm& modem, uint8_t mux=0, bool strictAttach=false) | ❌️ | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | ❌️ | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | ❌️ | ❌️ | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | ❌️ | ❌️ | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) | [✅](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9) |
 
 ## Secure Client - Arduino Client interface
 
@@ -353,7 +353,7 @@ generated_at: "2026-11-02"
 
 | | Ai-Thinker A6 | Digi XBee | Espressif ESP32 | Espressif ESP8266 | Espressif ESP8266 (NonOS) | Neoway M590 | Quectel BG96 | Quectel M95 | Quectel MC60 | SIMCom A7672x | SIMCom SIM5360 | SIMCom SIM7000 | SIMCom SIM7000 (SSL) | SIMCom SIM7080 | SIMCom SIM7600 | SIMCom SIM800 | Sequans Monarch | u-blox 2G and 3G modules | u-blox SARA-R4 | u-blox SARA-R5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| setSSLContextIndex(uint8_t sslCtxIndex) | ❌️ | [✅](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440) | [✅](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440) | [✅](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440) | ❌️ | ❌️ | [✅](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440) | ❌️ | ❌️ | [✅](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440) | ❌️ | ❌️ | [✅](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440) | [✅](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440) | [✅](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
+| setSSLContextIndex(uint8_t sslCtxIndex) | ❌️ | [✅](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190) | [✅](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190) | [✅](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190) | ❌️ | ❌️ | [✅](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190) | ❌️ | ❌️ | [✅](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190) | ❌️ | ❌️ | [✅](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190) | [✅](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190) | [✅](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | setStrictSSL(bool strict) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ | [✅](class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.md#a26aba20fa131fc673c2fdbabb808c0a5) | ❌️ | ❌️ | ❌️ |
 
 ## Secure Client - Extended Client API
@@ -380,7 +380,7 @@ generated_at: "2026-11-02"
 | TinyGsmSecureContext(TinyGsm& modem, const char* pskTableName, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862)) | ❌️ | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | TinyGsmSecureContext(TinyGsm& modem, uint8_t contextIndex, const char* pskTableName, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862)) | ❌️ | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | TinyGsmSecureContext(TinyGsm& modem, int contextIndex, const char* pskTableName, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862)) | ❌️ | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | [✅](class_gsm_secure_context.md) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
-| init(TinyGsm* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX) | ❌️ | [✅](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7) | [✅](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7) | [✅](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7) | [✅](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7) | [✅](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
+| init(TinyGsm* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX, bool strictAttach=true) | ❌️ | [✅](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023) | [✅](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023) | [✅](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023) | [✅](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023) | [✅](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | isAttached() | ❌️ | [✅](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75) | [✅](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75) | [✅](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75) | [✅](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75) | [✅](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | detach() | ❌️ | [✅](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9) | [✅](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9) | [✅](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9) | [✅](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9) | [✅](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | getSSLContextIndex() | ❌️ | [✅](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371) | [✅](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371) | [✅](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371) | [✅](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371) | [✅](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
@@ -411,6 +411,406 @@ generated_at: "2026-11-02"
 | setPSKTableName(const String& pskTableName) | ❌️ | [✅](class_gsm_secure_context.md#a1c6ab7ee6482ea3eb205c4390e76ebe6) | [✅](class_gsm_secure_context.md#a1c6ab7ee6482ea3eb205c4390e76ebe6) | [✅](class_gsm_secure_context.md#a1c6ab7ee6482ea3eb205c4390e76ebe6) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a1c6ab7ee6482ea3eb205c4390e76ebe6) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a1c6ab7ee6482ea3eb205c4390e76ebe6) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#a1c6ab7ee6482ea3eb205c4390e76ebe6) | [✅](class_gsm_secure_context.md#a1c6ab7ee6482ea3eb205c4390e76ebe6) | [✅](class_gsm_secure_context.md#a1c6ab7ee6482ea3eb205c4390e76ebe6) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | setPreSharedKey(const char*pskIdent, const char* psKey) | ❌️ | [✅](class_gsm_secure_context.md#ac352727e01f6988e25f5ffc740a0c4ce) | [✅](class_gsm_secure_context.md#ac352727e01f6988e25f5ffc740a0c4ce) | [✅](class_gsm_secure_context.md#ac352727e01f6988e25f5ffc740a0c4ce) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#ac352727e01f6988e25f5ffc740a0c4ce) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#ac352727e01f6988e25f5ffc740a0c4ce) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#ac352727e01f6988e25f5ffc740a0c4ce) | [✅](class_gsm_secure_context.md#ac352727e01f6988e25f5ffc740a0c4ce) | [✅](class_gsm_secure_context.md#ac352727e01f6988e25f5ffc740a0c4ce) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
 | setPreSharedKey(const String& pskIdent, const String& psKey) | ❌️ | [✅](class_gsm_secure_context.md#ab18a08cdd05b57ba0b62c9032a046a17) | [✅](class_gsm_secure_context.md#ab18a08cdd05b57ba0b62c9032a046a17) | [✅](class_gsm_secure_context.md#ab18a08cdd05b57ba0b62c9032a046a17) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#ab18a08cdd05b57ba0b62c9032a046a17) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#ab18a08cdd05b57ba0b62c9032a046a17) | ❌️ | ❌️ | [✅](class_gsm_secure_context.md#ab18a08cdd05b57ba0b62c9032a046a17) | [✅](class_gsm_secure_context.md#ab18a08cdd05b57ba0b62c9032a046a17) | [✅](class_gsm_secure_context.md#ab18a08cdd05b57ba0b62c9032a046a17) | ❌️ | ❌️ | ❌️ | ❌️ | ❌️ |
+
+## Modem - GSM Modem Constructor
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TinyGsm(Stream& stream) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| TinyGsm(Stream& stream, int8_t resetPin) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - Basic functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| begin(const char* pin=nullptr) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| init(const char* pin=nullptr) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| sendAT(Args... cmd) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| setBaud(uint32_t baud) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| setDefaultBaud(uint32_t baud) | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| forceModemBaud(StreamObject& at_serial, uint32_t targetBaud) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| testAT(uint32_t timeout_ms=10000L) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| waitResponse(uint32_t timeout_ms, String& data, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r1=[GFP(ModemConfig::GSM_OK)](_tiny_gsm_common_8h.md#aeb13a6f7de94e1e36a4ecad3d1abb6d8), [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r2=[GFP(ModemConfig::GSM_ERROR)](_tiny_gsm_common_8h.md#aeb13a6f7de94e1e36a4ecad3d1abb6d8), [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r3=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r4=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r5=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r6=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r7=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r8=nullptr) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| waitResponse(uint32_t timeout_ms, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r1=[GFP(ModemConfig::GSM_OK)](_tiny_gsm_common_8h.md#aeb13a6f7de94e1e36a4ecad3d1abb6d8), [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r2=[GFP(ModemConfig::GSM_ERROR)](_tiny_gsm_common_8h.md#aeb13a6f7de94e1e36a4ecad3d1abb6d8), [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r3=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r4=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r5=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r6=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r7=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r8=nullptr) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| waitResponse([GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r1=[GFP(ModemConfig::GSM_OK)](_tiny_gsm_common_8h.md#aeb13a6f7de94e1e36a4ecad3d1abb6d8), [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r2=[GFP(ModemConfig::GSM_ERROR)](_tiny_gsm_common_8h.md#aeb13a6f7de94e1e36a4ecad3d1abb6d8), [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r3=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r4=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r5=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r6=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r7=nullptr, [GsmConstStr](_tiny_gsm_common_8h.md#a9c8c9c8249f99863e157f8fae76e7cab) r8=nullptr) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getConfiguredModem() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getModemInfo() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getModemName() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getModemManufacturer() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getModemModel() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getModemRevision() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getModemSerialNumber() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| factoryDefault() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Modem - Power functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| restart(const char* pin=nullptr) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| powerOff() | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| radioOff() | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| sleepEnable(bool enable=true) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| setPhoneFunctionality(uint8_t fun, bool reset=false) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Modem - Generic network functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| getLocalIPSecure() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getRegistrationStatus() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| isNetworkConnected() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| waitForNetwork(uint32_t timeout_ms=60000L, bool check_signal=false) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getSignalQuality() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getLocalIP() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| localIP() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Modem - Network mode / type / technology functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| getNetworkModes() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setRadioAccessTechnology(uint8_t, uint8_t) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| getCurrentRadioAccessTechnology() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ |
+| getNetworkMode() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setNetworkMode(uint8_t mode) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getPreferredModes() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getPreferredMode() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setPreferredMode(uint8_t mode) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getNetworkSystemMode(bool& n, int16_t& stat) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setNetworkSystemMode(bool n) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - SIM card functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| simUnlock(const char* pin) | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getSimCCID() | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getIMEI() | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getIMSI() | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getSimStatus(uint32_t timeout_ms=10000L) | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Modem - Cellular data functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| dataConnect(const char*apn, const char* user=nullptr, const char* pwd=nullptr) | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| dataDisconnect() | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| isDataConnected() | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| gprsConnect(const char*apn, const char* user=nullptr, const char* pwd=nullptr) | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| gprsDisconnect() | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| isGprsConnected() | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getOperator() | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getProvider() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - WiFi functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| networkConnect(const char*ssid, const char* pwd) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| networkDisconnect() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - Socket listening functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| maintain() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Modem - Secure socket layer (SSL) certificate management functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| loadCACert(uint8_t certNumber, const char* cert, const uint16_t len) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| loadCertificate(const char*certificateName, const char* cert, const uint16_t len) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| loadCertificate(const char* certificateName, GsmConstStr cert, const uint16_t len) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| loadClientCert(uint8_t certNumber, const char* cert, const uint16_t len) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| loadCertificate(const String& certificateName, const String& cert, const uint16_t len) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| loadPrivateKey(uint8_t keyNumber, const char* key, const uint16_t len) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| loadCertificateByNumber(CertificateType cert_type, uint8_t certNumber, const char* cert, const uint16_t len) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| loadCertificateByNumber(CertificateType cert_type, uint8_t certNumber, GsmConstStr cert, const uint16_t len) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| printCertificate(const char* filename, Stream& print_stream) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| deleteCertificateByNumber(CertificateType cert_type, uint8_t certNumber) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| printCertificate(const String& filename, Stream& print_stream) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| convertCertificate(CertificateType cert_type, const char* filename) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| printCertificateByNumber(CertificateType cert_type, uint8_t certNumber, Stream& print_stream) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| convertCertificate(CertificateType cert_type, const String& filename) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| convertCACertificate(const char* ca_cert_name) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| convertCACertificate(const String& ca_cert_name) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| convertClientCertificates(const char*client_cert_name, const char* client_cert_key) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| convertClientCertificates(const String& client_cert_name, const String& client_cert_key) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| convertPSKTable(const char* psk_table_name) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| convertPSKTable(const String& psk_table_name) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| findFirstUnassignedSSLContext(uint8_t availableContextCount=SslConfig::kContextCount) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - SSL context functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| configureSSLContext(uint8_t context_id, SSLAuthMode sslAuthMode, SSLVersion sslVersion) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| configureSSLContext(uint8_t context_id, SSLAuthMode sslAuthMode, SSLVersion sslVersion, const char*CAcertName, const char* clientCertName, const char* clientKeyName) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| configureSSLContext(uint8_t context_id) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| configureSSLSNI(uint8_t context_id, const char* sni) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| applySSLCertificates(uint8_t mux, uint8_t context_id, SSLAuthMode sslAuthMode, const char*CAcertName, const char* clientCertName, const char* clientKeyName) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| applySSLCertificates(uint8_t mux, uint8_t context_id) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| applySSLPSK(uint8_t mux, uint8_t context_id, const char* pskTableName) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| applySSLPSK(uint8_t mux, uint8_t context_id) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| linkSSLContext(uint8_t mux, uint8_t context_id) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - Phone call functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| callAnswer() | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| setGsmBusy(bool busy=true) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| callNumber(const String& number) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| callHangup() | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| dtmfSend(char cmd, int duration_ms=100) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+
+## Modem - Audio functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| audioSetHeadphones() | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setVolume(uint8_t volume=50) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| audioSetSpeaker() | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getVolume() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| audioMuteMic(bool mute) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setMicVolume(uint8_t channel, uint8_t level) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| setAudioChannel(uint8_t channel) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| playToolkitTone(uint8_t tone, uint32_t duration) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - Text messaging (SMS) functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| sendUSSD(const String& code) | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| deleteAllSMS() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| sendSMS(const String& number, const String& text) | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| sendSMS_UTF16(const char*const number, const void* text, size_t len) | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Modem - GSM location functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| getGsmLocationRaw() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| getGsmLocation() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| getGsmLocation(float*lat, float* lon, float*accuracy=0, int* year=0, int*month=0, int* day=0, int*hour=0, int* minute=0, int* second=0) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| getGsmLocationTime(int*year, int* month, int*day, int* hour, int*minute, int* second) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+
+## Modem - GPS (GNSS, GLONASS) functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| enableGPS() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| disableGPS() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| getGPSraw() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| getGPS(float*lat, float* lon, float*speed=0, float* alt=0, int*vsat=0, int* usat=0, float*accuracy=0, int* year=0, int*month=0, int* day=0, int*hour=0, int* minute=0, int* second=0) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| getGPSTime(int*year, int* month, int*day, int* hour, int*minute, int* second) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| setGNSSMode(uint8_t mode, bool dpo) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getGNSSMode() | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - NTP server functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| NTPServerSync(const char* server="pool.ntp.org", int TimeZone=0) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| NTPServerSync(const String& server, int TimeZone=0) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| waitForTimeSync(uint16_t timeout_s=120) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - Time functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| getGSMDateTime(TinyGSMDateTimeFormat format) | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| setTimeZone(int8_t timezone, bool enable_sync=true) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getNetworkTime(int*year, int* month, int*day, int* hour, int*minute, int* second, float* timezone) | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| setTimeSyncInterval(uint16_t seconds) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getNetworkUTCTime(int*year, int* month, int*day, int* hour, int*minute, int* second, float* timezone) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getNetworkEpoch([TinyGSM_EpochStart](_tiny_gsm_time_8tpp.md#a5addcc95a1822928505c18c8b9b9a277) epoch=[TinyGSM_EpochStart::UNIX](_tiny_gsm_time_8tpp.md#a5addcc95a1822928505c18c8b9b9a277a15395d0642f86c5992abbca5e56e2b29)) | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Modem - Battery functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| getBattVoltage() | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| getBattPercent() | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| getBattChargeState() | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| getBattStats(int8_t& chargeState, int8_t& percent, int16_t& milliVolts) | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+
+## Modem - Temperature functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| getTemperature() | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ |
+
+## Modem - Utilities
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| streamPrint(T last) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| streamPrint(T head, Args... tail) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| streamWrite(const char* data, uint16_t len) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| streamWrite(GsmConstStr data, uint16_t len) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| streamClear() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| streamDump(int16_t expected_len) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Modem - XBee identifier functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| getBeeType() | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getBeeName() | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getSeries(void) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Modem - XBee specific utilities
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| commandMode(uint8_t retries=5) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| writeChanges(void) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| exitCommand(void) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| exitAndFail(void) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| readResponseString(uint32_t timeout_ms=1000L) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| readResponseInt(uint32_t timeout_ms=1000L) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| sendATGetString(GsmConstStr cmd) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| changeSettingIfNeeded(commandType cmd, uint16_t newValue, uint32_t timeout_ms=1000L) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| changeSettingIfNeeded(commandType cmd, String newValue, uint32_t timeout_ms=1000L) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## TCP Client - Client constructors and initialization
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TinyGsmClient() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| TinyGsmClient(TinyGsm& modem) | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| TinyGsmClient(TinyGsm& modem, uint8_t mux=0) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| init(TinyGsm* modem, uint8_t mux=0, bool strictAttach=false) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| init(TinyGsm& modem, uint8_t mux=0, bool strictAttach=false) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## TCP Client - Arduino Client interface
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| connect(const char* host, uint16_t port, int timeout_s) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| connect(IPAddress ip, uint16_t port, int timeout_s) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| connect(const char* host, uint16_t port) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| connect(IPAddress ip, uint16_t port) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| stop(uint32_t maxWaitMs) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| stop() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| write(const uint8_t* buf, size_t size) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| write(uint8_t c) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| available() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| read(uint8_t* buf, size_t size) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| read() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| peek() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| flush() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| connected() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| isAttached() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| detach() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## TCP Client - Extended Client API
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| remoteIP() | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getMux() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getConnectionID() | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| beginWrite(uint16_t size) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| endWrite(uint16_t expected_size=0) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Secure Client - Constructors and initialization
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TinyTinyGsmClientSecure() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| TinyTinyGsmClientSecure(TinyGsm& modem) | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| TinyTinyGsmClientSecure(TinyGsm& modem, uint8_t mux=0) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| TinyTinyGsmClientSecure(TinyGsm& modem, uint8_t mux, uint8_t sslCtxIndex) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| init(TinyGsm* modem, uint8_t mux=0, bool strictAttach=false) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| init(TinyGsm& modem, uint8_t mux=0, bool strictAttach=false) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Secure Client - Arduino Client interface
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| connect(const char* host, uint16_t port, int timeout_s) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| connect(IPAddress ip, uint16_t port, int timeout_s) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| connect(const char* host, uint16_t port) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| connect(IPAddress ip, uint16_t port) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| stop(uint32_t maxWaitMs) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| stop() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| write(const uint8_t* buf, size_t size) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| write(uint8_t c) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| available() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| read(uint8_t* buf, size_t size) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| read() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| peek() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| flush() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| connected() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| isAttached() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| detach() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Secure Client - Configuration
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| setSSLContextIndex(uint8_t sslCtxIndex) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setStrictSSL(bool strict) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+
+## Secure Client - Extended Client API
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| remoteIP() | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getMux() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| getConnectionID() | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| beginWrite(uint16_t size) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| endWrite(uint16_t expected_size=0) | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+## Secure Context - Constructors and initialization
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TinyGsmSecureContext() | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TinyGsmSecureContext(TinyGsm& modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TinyGsmSecureContext(TinyGsm& modem, int contextIndex) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TinyGsmSecureContext(TinyGsm& modem, [SSLAuthMode](_tiny_gsm_s_s_l_8tpp.md#ae4aaaef78c1c56ea03b96c5d9fbc7de6) sslAuthMode, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862), const char*CAcertName=nullptr, const char* clientCertName=nullptr, const char* clientKeyName=nullptr) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TinyGsmSecureContext(TinyGsm& modem, uint8_t contextIndex, [SSLAuthMode](_tiny_gsm_s_s_l_8tpp.md#ae4aaaef78c1c56ea03b96c5d9fbc7de6) sslAuthMode, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862), const char*CAcertName=nullptr, const char* clientCertName=nullptr, const char* clientKeyName=nullptr) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TinyGsmSecureContext(TinyGsm& modem, const char*pskIdent, const char* psKey, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862)) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TinyGsmSecureContext(TinyGsm& modem, uint8_t contextIndex, const char*pskIdent, const char* psKey, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862)) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TinyGsmSecureContext(TinyGsm& modem, const char* pskTableName, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862)) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TinyGsmSecureContext(TinyGsm& modem, uint8_t contextIndex, const char* pskTableName, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862)) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| TinyGsmSecureContext(TinyGsm& modem, int contextIndex, const char* pskTableName, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion=[SSLVersion::TLS1_2](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862)) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| init(TinyGsm* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX, bool strictAttach=true) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| isAttached() | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| detach() | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| getSSLContextIndex() | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Secure Context - Configuration functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| setSSLAuthMode(SSLAuthMode mode) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setSSLVersion(SSLVersion version) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Secure Context - Certificate assignment functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| setCACertName(const char* CAcertName) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setCACertName(const String& CAcertName) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setClientCredentials(const char*clientCertName, const char* clientKeyName) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setClientCredentials(const String& clientCertName, const String& clientKeyName) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setCACertificateNumber(uint8_t certNumber) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setClientCredentialNumber(uint8_t certNumber) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+## Secure Context - PSK assignment functions
+
+| | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| setPSKTableName(const char* pskTableName) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setPSKTableName(const String& pskTableName) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setPreSharedKey(const char*pskIdent, const char* psKey) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| setPreSharedKey(const String& pskIdent, const String& psKey) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
 ---
 

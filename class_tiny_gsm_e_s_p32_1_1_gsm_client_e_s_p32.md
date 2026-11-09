@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientESP32.h"
 source_line: 159
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -20,6 +20,12 @@ Inner client.
 `#include <src/TinyGsmClientESP32.h>`
 
 Inherits from GsmClient&lt;TinyGsmESP32, TinyGsmESP32TcpConfig&gt;
+
+## Client constructors and initialization
+
+| | Name |
+| --- | --- |
+| *virtual*<br>bool | **[init](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)**([TinyGsmESP32](class_tiny_gsm_e_s_p32.md) \* modem, uint8_t mux = 0, bool strictAttach = false)<br>Initialize this client with modem context and multiplexing channel. |
 
 ## Arduino Client interface
 
@@ -51,29 +57,10 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 | | Name |
 | --- | --- |
-| *virtual*<br>*override*<br>bool | **[init](#a3dc3734e65a27388116c54598143ea31)**([TinyGsmESP32](class_tiny_gsm_e_s_p32.md) \* modem, uint8_t mux = 0)<br>Initialize the TCP client with a modem and optionally a multiplexing channel. |
 | *virtual*<br>*override*<br>int | **[connect](#af17f605a4a14f702590843df26f332f2)**(const char \* host, uint16_t port, int timeout_s)<br>Connect to a server using a host name and port number, with a specified timeout. |
 | *virtual*<br>*override*<br>void | **[stop](#aa946e604e204c5b18fee5d8a32937413)**(uint32_t maxWaitMs)<br>Close the client connection, with a specified maximum wait time for the operation. |
 
 ## Public Functions Documentation
-
-### function init(TinyGsmESP32 \*, uint8_t)
-
-<a id="a3dc3734e65a27388116c54598143ea31"></a>&#8203;
-
-```cpp
-virtual bool init(TinyGsmESP32 * modem, uint8_t mux = 0) override
-```
-
-> [!NOTE]
-> The requested mux is used when available. If it is already in use, another available mux may be selected. Use [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) to get the mux assigned to the connection.
-
-<!-- end alert -->
-
-- **Parameters**:
-  - **modem** Modem instance used by this client.
-  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. This is identical to the identifier the modem uses internally to identify the socket for the ESP32.
-- **Return**: true if initialization was successful, false otherwise.
 
 ### function connect(const char \*, uint16_t, int)
 
@@ -113,6 +100,24 @@ If there is modem remaining in the modem buffer before the connection is closed,
   - **maxWaitMs** The maximum time to wait for the connection to close, in milliseconds.
 
 ## Public Functions Documentation
+
+### Client constructors and initialization
+
+#### function init(TinyGsmESP32 \*, uint8_t, bool)
+
+<a id="ae3ee4c7ba5b0cb8cab75d17a35b1ddf9"></a>&#8203;
+
+```cpp
+virtual bool init(TinyGsmESP32 * modem, uint8_t mux = 0, bool strictAttach = false)
+```
+
+The default implementation attaches the client without strict mux requirements. Derived classes may override this when they need module- specific attach behavior.
+
+- **Parameters**:
+  - **modem** Pointer to the modem instance.
+  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. For most modules, this is identical to the identifier the modem uses internally to identify the socket, but some modules (e.g., Sequans Monarch) use a 1-indexed identifier for the socket, so the mux number is not necessarily the same as the modem&#x27;s internal socket identifier.
+  - **strictAttach** If true, require the requested mux for static mux clients.
+- **Return**: true if initialization completed.
 
 ### Arduino Client interface
 

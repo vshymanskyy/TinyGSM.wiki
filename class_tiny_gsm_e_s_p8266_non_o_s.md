@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientESP8266NonOS.h"
 source_line: 124
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -32,6 +32,8 @@ Inherits from TinyGsmEspressif&lt;TinyGsmESP8266NonOS, TinyGsmESP8266NonOSModemC
 | --- | --- |
 | class | GsmClientESP8266NonOS |
 | class | TinyGsmESP8266NonOS::GsmClientSecureESP8266NonOS |
+| typedef [GsmClientESP8266NonOS](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.md) | [TinyGsmClient](#a71062a58f56455be4e0006b9d835ce3e)<br>Arduino Client type for this modem. |
+| typedef [GsmClientSecureESP8266NonOS](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.md) | [TinyGsmClientSecure](#a6a8f423f744fca7c6fa0933d922dcf68)<br>Secure Arduino Client type for this modem. |
 | typedef typename [ModemConfig::RegStatus](group__espressif__esp8266__nonos.md#ga80b205ca7c2feeadab267cf0bc853171) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
 
 ## Basic functions
@@ -98,6 +100,7 @@ Inherits from TinyGsmEspressif&lt;TinyGsmESP8266NonOS, TinyGsmESP8266NonOSModemC
 | | Name |
 | --- | --- |
 | void | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**()<br>Maintain the modem connection and check for incoming data. |
+| uint8_t | **[findFirstUnassignedMux](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)**(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)<br>Find the number of the first unassigned mux socket. |
 
 ## Public Attributes
 
@@ -110,6 +113,22 @@ Inherits from TinyGsmEspressif&lt;TinyGsmESP8266NonOS, TinyGsmESP8266NonOSModemC
 ### class GsmClientESP8266NonOS
 
 ### class TinyGsmESP8266NonOS::GsmClientSecureESP8266NonOS
+
+### typedef TinyGsmClient
+
+<a id="a71062a58f56455be4e0006b9d835ce3e"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef TinyGsmClientSecure
+
+<a id="a6a8f423f744fca7c6fa0933d922dcf68"></a>&#8203;
+
+```cpp
+;
+```
 
 ### typedef regStatusType
 
@@ -577,6 +596,23 @@ bool networkDisconnect()
 ```cpp
 void maintain()
 ```
+
+#### function findFirstUnassignedMux(uint8_t)
+
+<a id="adbba649e6d8ebc2bf4ff4070c74cb37a"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedMux(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)
+```
+
+> [!NOTE]
+> This returns an unsigned int instead of a signed int to be easily comparable with the socket mux value, which is also unsigned.
+
+<!-- end alert -->
+
+- **Parameters**:
+  - **availableMuxCount** The number of socket positions to search.
+- **Return**: The mux number of the first unassigned socket, or 255 (0xFF, static_cast&lt;uint8_t&gt;(-1)) if all searched sockets are assigned
 
 ---
 

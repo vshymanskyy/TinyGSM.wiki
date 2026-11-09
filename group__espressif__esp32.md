@@ -6,7 +6,7 @@ id: "group__espressif__esp32"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -70,10 +70,12 @@ Manufacturer: Espressif. Models: ESP32 (AT firmware, version >= 3.2.0.0).
     - [networkDisconnect()](class_tiny_gsm_wifi.md#ad361ae16422d411d86dec9964678cb87)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Secure socket layer (SSL) certificate management functions ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
     - [loadCertificate(const char* certificateName, GsmConstStr cert, const uint16_t len)](class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)
     - [printCertificate(const char* filename, Stream& print_stream)](class_tiny_gsm_s_s_l.md#aef557d4519efee86cc40853b0b81d2cf)
     - [printCertificate(const String& filename, Stream& print_stream)](class_tiny_gsm_s_s_l.md#a8794589c2c1adf521e482d717b30aef7)
+    - [findFirstUnassignedSSLContext(uint8_t availableContextCount=SslConfig::kContextCount)](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d)
   - Secure socket layer (SSL) certificate management functions
     - [loadCACert(uint8_t certNumber, const char* cert, const uint16_t len)](class_tiny_gsm_e_s_p32.md#a1f0c00b54c4de4373c8bde18a68ceb26)
     - [loadClientCert(uint8_t certNumber, const char* cert, const uint16_t len)](class_tiny_gsm_e_s_p32.md#aa11bae43440dd1a66a8b3e66be7299d1)
@@ -104,7 +106,6 @@ Manufacturer: Espressif. Models: ESP32 (AT firmware, version >= 3.2.0.0).
   - Client constructors and initialization
     - [GsmClientESP32()](class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md#a171633b311b79c639458cc346bb49f98)
     - [GsmClientESP32(TinyGsmESP32& modem, uint8_t mux=0)](class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md#a701a0e8de3a46d34d771465020878510)
-    - [init(TinyGsmESP32* modem, uint8_t mux=0)](class_tiny_gsm_e_s_p32_1_1_gsm_client_e_s_p32.md#a3dc3734e65a27388116c54598143ea31)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)
@@ -130,15 +131,15 @@ Manufacturer: Espressif. Models: ESP32 (AT firmware, version >= 3.2.0.0).
     - [endWrite(uint16_t expected_size=0)](class_gsm_client.md#a36e18c3adb596ab7d299796e658f42a5)
 - [GsmClientSecureESP32](class_tiny_gsm_e_s_p32_1_1_gsm_client_secure_e_s_p32.md)
   - Secure client constructors and initialization ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [GsmClientSecureESP32()](class_gsm_secure_client.md)
-    - [GsmClientSecureESP32(TinyGsmESP32& modem, uint8_t mux=0)](class_gsm_secure_client.md)
-    - [GsmClientSecureESP32(TinyGsmESP32& modem, uint8_t mux, uint8_t sslCtxIndex)](class_gsm_secure_client.md)
+    - [GsmClientSecureESP32()](class_gsm_client.md)
+    - [GsmClientSecureESP32(TinyGsmESP32& modem, uint8_t mux=0)](class_gsm_client.md)
+    - [GsmClientSecureESP32(TinyGsmESP32& modem, uint8_t mux, uint8_t sslCtxIndex)](class_gsm_client.md)
   - Secure client constructors and initialization
     - [GsmClientSecureESP32()](class_gsm_client.md)
     - [GsmClientSecureESP32(TinyGsmESP32& modem, uint8_t mux=0)](class_gsm_client.md)
-    - [init(TinyGsmESP32* modem, uint8_t mux=0)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
-    - [init(TinyGsmESP32* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmESP32* modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)
+    - [init(TinyGsmESP32& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)
@@ -158,7 +159,7 @@ Manufacturer: Espressif. Models: ESP32 (AT firmware, version >= 3.2.0.0).
   - Arduino Client interface
     - [stop(uint32_t maxWaitMs)](class_gsm_client.md#a138ad35447383cc62d99c037743e4210)
   - Secure client configuration ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440)
+    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190)
   - Extended Client API ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0)
     - [getConnectionID()](class_gsm_client.md#a198f6e1698d43841c3a1ab287bca914d)
@@ -176,7 +177,7 @@ Manufacturer: Espressif. Models: ESP32 (AT firmware, version >= 3.2.0.0).
     - [GsmSecureContextESP32(TinyGsmESP32& modem, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextESP32(TinyGsmESP32& modem, uint8_t contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextESP32(TinyGsmESP32& modem, int contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
-    - [init(TinyGsmESP32* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7)
+    - [init(TinyGsmESP32* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX, bool strictAttach=true)](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023)
     - [isAttached()](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75)
     - [detach()](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9)
     - [getSSLContextIndex()](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371)

@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientA7672x.h"
-source_line: 225
-generated_at: "2026-11-02"
+source_line: 214
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -19,44 +19,40 @@ Inner secure client.
 
 `#include <src/TinyGsmClientA7672x.h>`
 
-Inherits from GsmSecureClient&lt;GsmClientA7672X, TinyGsmA7672X&gt;
+Inherits from GsmClientSecure&lt;GsmClientA7672X, TinyGsmA7672X&gt;
 
 ## Secure client configuration
 
 | | Name |
 | --- | --- |
-| void | **[setSSLContextIndex](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440)**(uint8_t sslCtxIndex)<br>Select the hardware SSL context for this client. |
+| void | **[setSSLContextIndex](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190)**(uint8_t sslCtxIndex)<br>Select the hardware SSL context for this client. |
 
 ## Public Functions
 
 | | Name |
 | --- | --- |
-| *override*<br>bool | **[init](#ab9356145a3d053eb9356e4e41464230d)**([TinyGsmA7672X](class_tiny_gsm_a7672_x.md) \* modem, uint8_t mux = 0)<br>Initialize the SSL client with a modem and optionally a multiplexing channel. |
+| *override*<br>bool | **[init](#a0c9e0a0ec7064e59b15d185dff86933d)**([TinyGsmA7672X](class_tiny_gsm_a7672_x.md) \* modem, uint8_t mux = 0, bool strictAttach = false)<br>Initialize this client with modem context and multiplexing channel. |
 
 ## Public Functions Documentation
 
-### function init(TinyGsmA7672X \*, uint8_t)
+### function init(TinyGsmA7672X \*, uint8_t, bool)
 
-<a id="ab9356145a3d053eb9356e4e41464230d"></a>&#8203;
+<a id="a0c9e0a0ec7064e59b15d185dff86933d"></a>&#8203;
 
 ```cpp
-bool init(TinyGsmA7672X * modem, uint8_t mux = 0) override
+bool init(TinyGsmA7672X * modem, uint8_t mux = 0, bool strictAttach = false) override
 ```
 
-> [!NOTE]
-> The A7672x allows you choose the multiplexing channel number, but if the input mux channel number is already in use and other mux channels are available, this library will select the next available one. Use the getMux() function to get the assigned multiplexing channel number after a successful connection.
-
-<!-- end alert -->
-
 > [!IMPORTANT]
-> The SSL client only supports multiplexing channel numbers 0 and 1.
+> The SSL client for the A7672x only supports multiplexing channel numbers 0 and 1 unlike the 10 channels supported for non-SSL sockets.
 
 <!-- end alert -->
 
 - **Parameters**:
-  - **modem** Modem instance used by this client.
-  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. This is identical to the identifier the modem uses internally to identify the socket for the A7672x.
-- **Return**: true if initialization was successful, false otherwise.
+  - **modem** Pointer to the modem instance.
+  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array.
+  - **strictAttach** If true, require the requested mux for static mux clients.
+- **Return**: true if initialization completed.
 
 ## Public Functions Documentation
 
@@ -64,7 +60,7 @@ bool init(TinyGsmA7672X * modem, uint8_t mux = 0) override
 
 #### function setSSLContextIndex(uint8_t)
 
-<a id="a146822537a5ba062b71c5c87b8864440"></a>&#8203;
+<a id="ad0e5a8de815249f5cac857d03baa6190"></a>&#8203;
 
 ```cpp
 void setSSLContextIndex(uint8_t sslCtxIndex)

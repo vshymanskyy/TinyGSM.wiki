@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmSSL.tpp"
-source_line: 575
-generated_at: "2026-11-02"
+source_line: 591
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -36,7 +36,7 @@ A context registers itself with one hardware SSL context slot in a modem. The ap
 | | **[GsmSecureContext](#a606c397b41eab46c506c12a6109d86fd)**(modemType & modem, uint8_t contextIndex, const char \* pskTableName, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>)<br>Create an SSL context with PSK table and explicit context index. |
 | | **[GsmSecureContext](#a6289b24cc1e2e97a56c2ac3aac6c9821)**(modemType & modem, int contextIndex, const char \* pskTableName, [SSLVersion](_tiny_gsm_s_s_l_8tpp.md#a4cec5319261492fb0afbc8c3aded7055) sslVersion = <a href="_tiny_gsm_s_s_l_8tpp.html#a4cec5319261492fb0afbc8c3aded7055a856386e3fab2cb40740622b380459862" class="m-doc">SSLVersion::<wbr />TLS1_2</a>)<br>Create an SSL context with a PSK table and integer context index. |
 | | **[~GsmSecureContext](#a7a97b3edd8de61ef01b67dc230f082ef)**()<br>Unregister this context from its modem. |
-| bool | **[init](#a8fed605792bff749384631b9eee780f7)**(modemType \* modem, uint8_t contextIndex = 0)<br>Attach or reattach this object to a modem SSL context slot. |
+| bool | **[init](#a7fd3e1e27d2b1e665c634524e4128023)**(modemType \* modem, uint8_t contextIndex = 0, bool strictAttach = true)<br>Attach or reattach this object to a modem SSL context slot. |
 
 ## Secure context configuration functions
 
@@ -252,19 +252,20 @@ explicit  GsmSecureContext(modemType & modem, int contextIndex, const char * psk
  ~GsmSecureContext()
 ```
 
-#### function init(modemType \*, uint8_t)
+#### function init(modemType \*, uint8_t, bool)
 
-<a id="a8fed605792bff749384631b9eee780f7"></a>&#8203;
+<a id="a7fd3e1e27d2b1e665c634524e4128023"></a>&#8203;
 
 ```cpp
-bool init(modemType * modem, uint8_t contextIndex = 0)
+bool init(modemType * modem, uint8_t contextIndex = 0, bool strictAttach = true)
 ```
 
-Reattaching to the same modem and slot succeeds. An invalid index, null modem, or slot registered to another context is rejected without changing the current attachment. When changing slots, the old slot is detached only after the requested slot has been validated.
+Reattaching to the same modem and slot succeeds. An invalid index or null modem is rejected without changing the current attachment. When strictAttach is true, a slot registered to another context is rejected. When strictAttach is false, attachment falls back to the first free context slot. When changing slots, the old slot is detached only after the target slot has been validated.
 
 - **Parameters**:
   - **modem** The modem that owns the hardware SSL context.
-  - **contextIndex** The zero-based hardware SSL context index.
+  - **contextIndex** The preferred zero-based hardware SSL context index.
+  - **strictAttach** If true, require the requested slot. If false, allow fallback to the first free slot.
 - **Return**: <code>true</code> if this object is registered in the requested slot; otherwise <code>false</code>.
 
 ### Secure context configuration functions

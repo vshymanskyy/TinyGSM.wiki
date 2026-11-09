@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientM95.h"
 source_line: 113
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -20,6 +20,12 @@ Inner client.
 `#include <src/TinyGsmClientM95.h>`
 
 Inherits from GsmClient&lt;TinyGsmM95, TinyGsmM95TcpConfig&gt;
+
+## Client constructors and initialization
+
+| | Name |
+| --- | --- |
+| *virtual*<br>bool | **[init](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)**([TinyGsmM95](class_tiny_gsm_m95.md) \* modem, uint8_t mux = 0, bool strictAttach = false)<br>Initialize this client with modem context and multiplexing channel. |
 
 ## Arduino Client interface
 
@@ -52,28 +58,9 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 | | Name |
 | --- | --- |
-| *virtual*<br>*override*<br>bool | **[init](#a671c30f527322dbce922415bd2e2e281)**([TinyGsmM95](class_tiny_gsm_m95.md) \* modem, uint8_t mux = 0)<br>Initialize the TCP client with a modem and optionally a multiplexing channel. |
 | *virtual*<br>*override*<br>int | **[connect](#aadd4cdcf16592f4e3703b9d76c85ba70)**(const char \* host, uint16_t port, int timeout_s)<br>Connect to a server using a host name and port number, with a specified timeout. |
 
 ## Public Functions Documentation
-
-### function init(TinyGsmM95 \*, uint8_t)
-
-<a id="a671c30f527322dbce922415bd2e2e281"></a>&#8203;
-
-```cpp
-virtual bool init(TinyGsmM95 * modem, uint8_t mux = 0) override
-```
-
-> [!NOTE]
-> The M95 allows you choose the multiplexing channel number, but if the input mux channel number is already in use and other mux channels are available, this library will select the next available one. Use the [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) function to get the assigned multiplexing channel number after a successful connection.
-
-<!-- end alert -->
-
-- **Parameters**:
-  - **modem** Modem instance used by this client.
-  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. This is identical to the identifier the modem uses internally to identify the socket for the M95.
-- **Return**: true if initialization was successful, false otherwise.
 
 ### function connect(const char \*, uint16_t, int)
 
@@ -95,6 +82,24 @@ virtual int connect(const char * host, uint16_t port, int timeout_s) override
 - **Return**: 1 if the connection was successful, 0 otherwise.
 
 ## Public Functions Documentation
+
+### Client constructors and initialization
+
+#### function init(TinyGsmM95 \*, uint8_t, bool)
+
+<a id="ae3ee4c7ba5b0cb8cab75d17a35b1ddf9"></a>&#8203;
+
+```cpp
+virtual bool init(TinyGsmM95 * modem, uint8_t mux = 0, bool strictAttach = false)
+```
+
+The default implementation attaches the client without strict mux requirements. Derived classes may override this when they need module- specific attach behavior.
+
+- **Parameters**:
+  - **modem** Pointer to the modem instance.
+  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. For most modules, this is identical to the identifier the modem uses internally to identify the socket, but some modules (e.g., Sequans Monarch) use a 1-indexed identifier for the socket, so the mux number is not necessarily the same as the modem&#x27;s internal socket identifier.
+  - **strictAttach** If true, require the requested mux for static mux clients.
+- **Return**: true if initialization completed.
 
 ### Arduino Client interface
 

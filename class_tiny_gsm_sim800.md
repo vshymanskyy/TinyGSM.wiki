@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSIM800.h"
 source_line: 116
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -28,6 +28,8 @@ Inherited by TinyGsmSim808
 | --- | --- |
 | class | GsmClientSim800 |
 | class | TinyGsmSim800::GsmClientSecureSim800 |
+| typedef [GsmClientSim800](class_tiny_gsm_sim800_1_1_gsm_client_sim800.md) | [TinyGsmClient](#a33c14618f63a6b7a124f60044408e06b)<br>Arduino Client type for this modem. |
+| typedef [GsmClientSecureSim800](class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800.md) | [TinyGsmClientSecure](#a8a37dc2165e51d0ac3f5d37b2847ee04)<br>Secure Arduino Client type for this modem. |
 | typedef typename [ModemConfig::RegStatus](group__simcom__sim800.md#gad0290ebdedc8f50a17bb6b2fe74fadb0) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
 
 ## Basic functions
@@ -114,6 +116,7 @@ Inherited by TinyGsmSim808
 | | Name |
 | --- | --- |
 | void | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**()<br>Maintain the modem connection and check for incoming data. |
+| uint8_t | **[findFirstUnassignedMux](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)**(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)<br>Find the number of the first unassigned mux socket. |
 
 ## Phone call functions
 
@@ -187,6 +190,22 @@ Inherited by TinyGsmSim808
 ### class GsmClientSim800
 
 ### class TinyGsmSim800::GsmClientSecureSim800
+
+### typedef TinyGsmClient
+
+<a id="a33c14618f63a6b7a124f60044408e06b"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef TinyGsmClientSecure
+
+<a id="a8a37dc2165e51d0ac3f5d37b2847ee04"></a>&#8203;
+
+```cpp
+;
+```
 
 ### typedef regStatusType
 
@@ -854,6 +873,23 @@ String getProvider()
 ```cpp
 void maintain()
 ```
+
+#### function findFirstUnassignedMux(uint8_t)
+
+<a id="adbba649e6d8ebc2bf4ff4070c74cb37a"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedMux(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)
+```
+
+> [!NOTE]
+> This returns an unsigned int instead of a signed int to be easily comparable with the socket mux value, which is also unsigned.
+
+<!-- end alert -->
+
+- **Parameters**:
+  - **availableMuxCount** The number of socket positions to search.
+- **Return**: The mux number of the first unassigned socket, or 255 (0xFF, static_cast&lt;uint8_t&gt;(-1)) if all searched sockets are assigned
 
 ### Phone call functions
 

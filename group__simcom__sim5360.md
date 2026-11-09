@@ -6,7 +6,7 @@ id: "group__simcom__sim5360"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -82,6 +82,7 @@ Manufacturer: SIMCom. Models: SIM5320, SIM5360, SIM5300, SIM7100.
     - [getProvider()](class_tiny_gsm_cellular_data.md#a24b68e67990b72c3f27e2878ef4c6c36)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Text messaging (SMS) functions ([TinyGsmSMS.tpp](_tiny_gsm_s_m_s_8tpp.md))
     - [sendUSSD(const String& code)](class_tiny_gsm_s_m_s.md#a0d0e6c715e06650381620ec1417edcfd)
     - [sendSMS(const String& number, const String& text)](class_tiny_gsm_s_m_s.md#afbbd31f4c58b16319bef3e3b9e42b5dd)
@@ -123,7 +124,6 @@ Manufacturer: SIMCom. Models: SIM5320, SIM5360, SIM5300, SIM7100.
   - Client constructors and initialization
     - [GsmClientSim5360()](class_tiny_gsm_sim5360_1_1_gsm_client_sim5360.md#aa9009ae8147f12a94a67fbd66a856a60)
     - [GsmClientSim5360(TinyGsmSim5360& modem, uint8_t mux=0)](class_tiny_gsm_sim5360_1_1_gsm_client_sim5360.md#a98384361705df95309979005b3112bb9)
-    - [init(TinyGsmSim5360* modem, uint8_t mux=0)](class_tiny_gsm_sim5360_1_1_gsm_client_sim5360.md#a2b94542bf529061c670f0bcc4944f861)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)

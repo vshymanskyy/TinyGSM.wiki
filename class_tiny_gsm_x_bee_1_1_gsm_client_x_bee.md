@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientXBee.h"
 source_line: 227
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -20,6 +20,12 @@ Inner client.
 `#include <src/TinyGsmClientXBee.h>`
 
 Inherits from GsmClient&lt;TinyGsmXBee, TinyGsmXBeeTcpConfig&gt;
+
+## Client constructors and initialization
+
+| | Name |
+| --- | --- |
+| *virtual*<br>bool | **[init](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)**([TinyGsmXBee](class_tiny_gsm_x_bee.md) \* modem, uint8_t mux = 0, bool strictAttach = false)<br>Initialize this client with modem context and multiplexing channel. |
 
 ## Arduino Client interface
 
@@ -43,7 +49,6 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 
 | | Name |
 | --- | --- |
-| *virtual*<br>*override*<br>bool | **[init](#a0212186fe8e1e04c8fa4f81232ca591a)**([TinyGsmXBee](class_tiny_gsm_x_bee.md) \* modem, uint8_t  = 0)<br>Initialize the TCP client with a modem. |
 | *virtual*<br>*override*<br>int | **[connect](#a11b3b08eab473c8750c3128a5560391f)**(const char \* host, uint16_t port, int timeout_s)<br>Connect to a server using a host name and port number, with a specified timeout. |
 | *override*<br>int | **[connect](#a40b4b293e14190d414fb3da6c74d2be7)**(const char \* host, uint16_t port)<br>Connect to a server using a host name and port number. |
 | *override*<br>int | **[connect](#acd63798ba05b8603dc182e556ac071c4)**(IPAddress ip, uint16_t port, int timeout_s)<br>Connect to a server using an IPAddress and port number, with a specified timeout. |
@@ -66,24 +71,6 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 | uint32_t | **[lastConnectionCheck](#a90aa1016e981ad52ccff6954bf263115)**<br>The last time the connection was checked. Since the modem doesn't give us any URC's in transparent mode, we use this to check periodically if the connection is still alive. |
 
 ## Public Functions Documentation
-
-### function init(TinyGsmXBee \*, uint8_t)
-
-<a id="a0212186fe8e1e04c8fa4f81232ca591a"></a>&#8203;
-
-```cpp
-virtual bool init(TinyGsmXBee * modem, uint8_t  = 0) override
-```
-
-> [!NOTE]
-> The XBee does not support multiplexing in transparent/command mode. The much more complicated API mode is needed for multiplexing.
-
-<!-- end alert -->
-
-- **Parameters**:
-  - **modem** Modem instance used by this client.
-  - **uint8_t**
-- **Return**: true if initialization was successful, false otherwise.
 
 ### function connect(const char \*, uint16_t, int)
 
@@ -293,6 +280,24 @@ uint32_t lastConnectionCheck;
 ```
 
 ## Public Functions Documentation
+
+### Client constructors and initialization
+
+#### function init(TinyGsmXBee \*, uint8_t, bool)
+
+<a id="ae3ee4c7ba5b0cb8cab75d17a35b1ddf9"></a>&#8203;
+
+```cpp
+virtual bool init(TinyGsmXBee * modem, uint8_t mux = 0, bool strictAttach = false)
+```
+
+The default implementation attaches the client without strict mux requirements. Derived classes may override this when they need module- specific attach behavior.
+
+- **Parameters**:
+  - **modem** Pointer to the modem instance.
+  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. For most modules, this is identical to the identifier the modem uses internally to identify the socket, but some modules (e.g., Sequans Monarch) use a 1-indexed identifier for the socket, so the mux number is not necessarily the same as the modem&#x27;s internal socket identifier.
+  - **strictAttach** If true, require the requested mux for static mux clients.
+- **Return**: true if initialization completed.
 
 ### Arduino Client interface
 

@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientUBLOX.h"
-source_line: 242
-generated_at: "2026-11-02"
+source_line: 232
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -20,6 +20,12 @@ Inner secure client.
 `#include <src/TinyGsmClientUBLOX.h>`
 
 Inherits from TinyGsmUBLOX::GsmClientUBLOX
+
+## Client constructors and initialization
+
+| | Name |
+| --- | --- |
+| *virtual*<br>bool | **[init](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)**([TinyGsmUBLOX](class_tiny_gsm_u_b_l_o_x.md) \* modem, uint8_t mux = 0, bool strictAttach = false)<br>Initialize this client with modem context and multiplexing channel. |
 
 ## Arduino Client interface
 
@@ -53,7 +59,6 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 | | Name |
 | --- | --- |
 | *virtual*<br>*override*<br>int | **[connect](#afaa62ec07859b16b812bb5ee2e510dbe)**(const char \* host, uint16_t port, int timeout_s)<br>Connect to a server using a host name and port number, with a specified timeout. |
-| *virtual*<br>*override*<br>bool | **[init](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#aef441086ee28a9eeb10b1d30d74ebacf)**([TinyGsmUBLOX](class_tiny_gsm_u_b_l_o_x.md) \* modem, uint8_t  = 0)<br>Initialize the TCP client with a modem. |
 
 ## Public Functions Documentation
 
@@ -81,25 +86,25 @@ virtual int connect(const char * host, uint16_t port, int timeout_s) override
   - **timeout_s** The timeout for the connection attempt, in seconds.
 - **Return**: 1 if the connection was successful, 0 otherwise.
 
-### function init(TinyGsmUBLOX \*, uint8_t)
+## Public Functions Documentation
 
-<a id="aef441086ee28a9eeb10b1d30d74ebacf"></a>&#8203;
+### Client constructors and initialization
+
+#### function init(TinyGsmUBLOX \*, uint8_t, bool)
+
+<a id="ae3ee4c7ba5b0cb8cab75d17a35b1ddf9"></a>&#8203;
 
 ```cpp
-virtual bool init(TinyGsmUBLOX * modem, uint8_t  = 0) override
+virtual bool init(TinyGsmUBLOX * modem, uint8_t mux = 0, bool strictAttach = false)
 ```
 
-> [!NOTE]
-> The u-blox modules do not allow you to specify the multiplexing channel. The modem will automatically assign a channel when the client connects to a server. Use the [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0) function to get the assigned multiplexing channel number after a successful connection.
-
-<!-- end alert -->
+The default implementation attaches the client without strict mux requirements. Derived classes may override this when they need module- specific attach behavior.
 
 - **Parameters**:
-  - **modem** Modem instance used by this client.
-  - **uint8_t**
-- **Return**: true if initialization was successful, false otherwise.
-
-## Public Functions Documentation
+  - **modem** Pointer to the modem instance.
+  - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. For most modules, this is identical to the identifier the modem uses internally to identify the socket, but some modules (e.g., Sequans Monarch) use a 1-indexed identifier for the socket, so the mux number is not necessarily the same as the modem&#x27;s internal socket identifier.
+  - **strictAttach** If true, require the requested mux for static mux clients.
+- **Return**: true if initialization completed.
 
 ### Arduino Client interface
 

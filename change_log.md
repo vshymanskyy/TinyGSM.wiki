@@ -6,7 +6,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "ChangeLog.md"
-generated_at: "2026-10-27"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -60,6 +60,7 @@ GitHub Release: [Unreleased]
 
 ### Added
 
+- Added modem-scoped `TinyGsmClient`, `TinyGsmClientSecure`, and `TinyGsmSecureContext` aliases for libraries and multi-modem sketches while preserving the global single-modem aliases.
 - Added support for selecting SSL version and authentication types on select modules
 - Added support for SSL pre-shared keys and PSK tables on select modules.
 - Added support for writing/loading certificates on select modules

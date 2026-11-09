@@ -12,7 +12,6 @@
   - [ChangeLog](change_log.md)
   - [Todo List](todo.md)
   - [Deprecated List](deprecated.md)
-- [Supported Module Functions](supported_module_functions_supported-module-functions.md)
 - [TinyGSM Examples](page_the_examples.md)
   - [Basic Examples](page_examples_basic_connections.md)
     - [HTTP Client](example_http_client.md)

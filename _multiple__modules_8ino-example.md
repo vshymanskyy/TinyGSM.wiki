@@ -7,13 +7,13 @@ kind: "example"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
 # Multiple_Modules.ino (example)
 
-This example shows how to use two different modems together in the same code.The key thing to notice is that instead of defining the modem type and including the [TinyGsmClient.h](_tiny_gsm_client_8h.md) file, it includes the specific modem headers. You cannot use the typedefs `TinyGsm`, `TinyGsmClient`, and `TinyGsmClientSecure` for the modem and the clients. You must use the full class names instead.
+This example shows how to use two different modems together in the same code.The key thing to notice is that instead of defining the modem type and including the [TinyGsmClient.h](_tiny_gsm_client_8h.md) file, it includes the specific modem headers. The global aliases `TinyGsm`, `TinyGsmClient`, and `TinyGsmClientSecure` select only one modem type. Use each modem class and its scoped client aliases when multiple modem headers are included.
 
 ```cpp
 /** ============================================================================
@@ -24,9 +24,9 @@ This example shows how to use two different modems together in the same code.The
  *
  * The key thing to notice is that instead of defining the modem type and
  * including the TinyGsmClient.h file, it includes the specific modem headers.
- * You cannot use the typedefs `TinyGsm`, `TinyGsmClient`, and
- * `TinyGsmClientSecure` for the modem and the clients. You must use the full
- * class names instead.
+ * The global aliases `TinyGsm`, `TinyGsmClient`, and `TinyGsmClientSecure`
+ * select only one modem type. Use each modem class and its scoped client
+ * aliases when multiple modem headers are included.
  * ========================================================================== */
 
 // NOTE: DO NOT set a modem define!
@@ -131,11 +131,11 @@ TinyGsmSim7080 modem1(SerialAT1);
 TinyGsmESP32   modem2(SerialAT2);
 #endif
 
-TinyGsmSim7080::GsmClientSecureSim7080 client1(modem1);
-const int                              port1 = 443;
+TinyGsmSim7080::TinyGsmClientSecure client1(modem1);
+const int                           port1 = 443;
 
-TinyGsmESP32::GsmClientSecureESP32 client2(modem2);
-const int                          port2 = 443;
+TinyGsmESP32::TinyGsmClientSecure client2(modem2);
+const int                         port2 = 443;
 
 void setup() {
   // Set console baud rate

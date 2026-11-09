@@ -6,7 +6,7 @@ id: "group__espressif__esp8266__nonos"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -73,6 +73,7 @@ Manufacturer: Espressif. Models: ESP8266 (Non-OS AT firmware, version ~1.7.4).
     - [networkDisconnect()](class_tiny_gsm_wifi.md#ad361ae16422d411d86dec9964678cb87)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Utilities ([TinyGsmModem.tpp](_tiny_gsm_modem_8tpp.md))
     - [streamPrint(T last)](class_tiny_gsm_modem.md#a03866a35c711956553c8acf7fd84aed4)
     - [streamPrint(T head, Args... tail)](class_tiny_gsm_modem.md#a571ab0adb68e9ccf086d93d13f8fa9f3)
@@ -84,7 +85,6 @@ Manufacturer: Espressif. Models: ESP8266 (Non-OS AT firmware, version ~1.7.4).
   - Client constructors and initialization
     - [GsmClientESP8266NonOS()](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.md#a8a8bf71fde853c3c517d23466e42b132)
     - [GsmClientESP8266NonOS(TinyGsmESP8266NonOS& modem, uint8_t mux=0)](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.md#ac00cab445b602b9c398d6f0679f62600)
-    - [init(TinyGsmESP8266NonOS* modem, uint8_t mux=0)](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.md#ad382c03e0c365b997704c9515a072d98)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)
@@ -113,9 +113,9 @@ Manufacturer: Espressif. Models: ESP8266 (Non-OS AT firmware, version ~1.7.4).
     - [GsmClientSecureESP8266NonOS()](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.md#aa8f1e4522cab7fb4927d77395b4e79d8)
     - [GsmClientSecureESP8266NonOS(TinyGsmESP8266NonOS& modem, uint8_t mux=0)](class_gsm_client.md)
     - [GsmClientSecureESP8266NonOS(TinyGsmESP8266NonOS& modem, uint8_t mux=0)](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.md#a2dd84c1b4a34f2de2411974aa1f319c4)
-    - [init(TinyGsmESP8266NonOS* modem, uint8_t mux=0)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
-    - [init(TinyGsmESP8266NonOS* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmESP8266NonOS* modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)
+    - [init(TinyGsmESP8266NonOS& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)

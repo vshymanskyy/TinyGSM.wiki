@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmTCP.tpp"
-source_line: 720
-generated_at: "2026-11-02"
+source_line: 725
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -32,7 +32,8 @@ The TCP client class.
 | --- | --- |
 | | **[GsmClient](#aaac2caa051e733446db50d3edc9d351c)**()<br>Create a new TCP client. |
 | | **[GsmClient](#ae9a7f8a471490153f35f2c71a8b32369)**(modemType & modem, uint8_t mux = 0)<br>Create a new TCP client and bind it to a modem and optionally a multiplexing channel. |
-| *virtual*<br>bool | **[init](#a3dc5e17ba6749c68983d3bf39fabb29e)**(modemType \* modem, uint8_t mux) = 0<br>Initialize this client with modem context and multiplexing channel. |
+| *virtual*<br>bool | **[init](#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)**(modemType \* modem, uint8_t mux = 0, bool strictAttach = false)<br>Initialize this client with modem context and multiplexing channel. |
+| bool | **[init](#a634cebf24566373e04d29f43009bd1f9)**(modemType & modem, uint8_t mux = 0, bool strictAttach = false)<br>Initialize this client with optional strict mux assignment. |
 
 ## Arduino Client interface
 
@@ -82,7 +83,7 @@ These functions are **NOT** virtual to avoid linker errors if one or more of the
 ```
 
 > [!WARNING]
-> You must call the [init()](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e) method before attempting to use a client created with this constructor.
+> You must call the [init()](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9) method before attempting to use a client created with this constructor.
 
 <!-- end alert -->
 
@@ -98,18 +99,37 @@ explicit  GsmClient(modemType & modem, uint8_t mux = 0)
   - **modem** Modem instance used by this client.
   - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. For most modules, this is identical to the identifier the modem uses internally to identify the socket, but some modules (e.g., Sequans Monarch) use a 1-indexed identifier for the socket, so the mux number is not necessarily the same as the modem&#x27;s internal socket identifier.
 
-#### function init(modemType \*, uint8_t)
+#### function init(modemType \*, uint8_t, bool)
 
-<a id="a3dc5e17ba6749c68983d3bf39fabb29e"></a>&#8203;
+<a id="ae3ee4c7ba5b0cb8cab75d17a35b1ddf9"></a>&#8203;
 
 ```cpp
-virtual bool init(modemType * modem, uint8_t mux) = 0
+virtual bool init(modemType * modem, uint8_t mux = 0, bool strictAttach = false)
 ```
+
+The default implementation attaches the client without strict mux requirements. Derived classes may override this when they need module- specific attach behavior.
 
 - **Parameters**:
   - **modem** Pointer to the modem instance.
   - **mux** The **zero-indexed** position of this client in the corresponding modem&#x27;s socket array. For most modules, this is identical to the identifier the modem uses internally to identify the socket, but some modules (e.g., Sequans Monarch) use a 1-indexed identifier for the socket, so the mux number is not necessarily the same as the modem&#x27;s internal socket identifier.
+  - **strictAttach** If true, require the requested mux for static mux clients.
 - **Return**: true if initialization completed.
+
+#### function init(modemType &, uint8_t, bool)
+
+<a id="a634cebf24566373e04d29f43009bd1f9"></a>&#8203;
+
+```cpp
+bool init(modemType & modem, uint8_t mux = 0, bool strictAttach = false)
+```
+
+This helper is supported only for static mux modems. Dynamic mux clients do not support strict assignment and strict requests will fail.
+
+- **Parameters**:
+  - **modem** Pointer to the modem instance.
+  - **mux** The preferred zero-indexed socket position.
+  - **strictAttach** If true, require the requested mux for static mux clients.
+- **Return**: true if initialization completed; otherwise false.
 
 ### Arduino Client interface
 

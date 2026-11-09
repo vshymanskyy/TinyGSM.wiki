@@ -6,7 +6,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "docs/ClientConfigurationSummary.md"
-generated_at: "2026-10-27"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -30,7 +30,7 @@ This table provides a comprehensive overview of TCP/SSL socket configuration and
 | SequansMonarch | 6 (combined) | — | 6 | Static | Readable and Sizable | 750 | 75 | 15 | 1 |
 | SIM5360 | 10 | N/A | N/A | Static | Readable and Sizable | 1500 | 15 | 15 | 1 |
 | SIM7000 | 8 | N/A | N/A | Static | Readable and Sizable | 1500 | 75 | 15 | 1 |
-| SIM7000SSL | 2 (combined) | - | 6 | Static | Readable and Sizable | 1460 | 75 | 15 | 1 |
+| SIM7000SSL | 2 (combined) | — | 6 | Static | Readable and Sizable | 1460 | 75 | 15 | 1 |
 | SIM7080 | 12 (combined) | — | 6 | Static | Readable and Sizable | 1360 | 75 | 15 | 1360 |
 | SIM7600 | 10 | 2 | 10 | Static | Readable and Sizable | 1500 | 75 | 15 | 1 |
 | SIM800 | 8 | 5 | — | Static | Readable and Sizable | 1500 | 75 | 15 | 1 |

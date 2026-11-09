@@ -6,7 +6,7 @@ id: "group__ublox__cellular"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -84,6 +84,7 @@ Manufacturer: u-blox. Models: 2G and 3G cellular modules, including LARA, LEON, 
     - [getOperator()](class_tiny_gsm_cellular_data.md#a9f2024e87d6ee10f9ba63ba2d3803d83)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Phone call functions ([TinyGsmCalling.tpp](_tiny_gsm_calling_8tpp.md))
     - [callAnswer()](class_tiny_gsm_calling.md#a6b4a239a88045684c75450ba1fed7357)
     - [callNumber(const String& number)](class_tiny_gsm_calling.md#ac37617522cec7757a026ff4afde827e2)
@@ -122,7 +123,6 @@ Manufacturer: u-blox. Models: 2G and 3G cellular modules, including LARA, LEON, 
   - Client constructors and initialization
     - [GsmClientUBLOX()](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#a6c8e08c0c6d4f7054217b9275de7de36)
     - [GsmClientUBLOX(TinyGsmUBLOX& modem)](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#a5cb7abd8a32cc282706d352120165485)
-    - [init(TinyGsmUBLOX* modem)](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#aef441086ee28a9eeb10b1d30d74ebacf)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#afaa62ec07859b16b812bb5ee2e510dbe)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
@@ -152,10 +152,10 @@ Manufacturer: u-blox. Models: 2G and 3G cellular modules, including LARA, LEON, 
     - [GsmClientSecureUBLOX()](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_secure_u_b_l_o_x.md#a65edb0dcfa36d7e7bf3908e41a1368e9)
     - [GsmClientSecureUBLOX(TinyGsmUBLOX& modem)](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md#a5cb7abd8a32cc282706d352120165485)
     - [GsmClientSecureUBLOX(TinyGsmUBLOX& modem)](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_secure_u_b_l_o_x.md#ab70fe8e34da234b714d2280152a02db8)
-    - [init(TinyGsmUBLOX* modem)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [GsmClientSecureUBLOX(TinyGsmUBLOX& modem, uint8_t mux=0)](class_gsm_client.md)
-    - [init(TinyGsmUBLOX* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmUBLOX* modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)
+    - [init(TinyGsmUBLOX& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))

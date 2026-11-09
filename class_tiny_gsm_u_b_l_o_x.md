@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientUBLOX.h"
 source_line: 115
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -27,6 +27,8 @@ Inherits from TinyGsmModem&lt;TinyGsmUBLOX, TinyGsmUBLOXModemConfig&gt;, TinyGsm
 | --- | --- |
 | class | GsmClientUBLOX |
 | class | TinyGsmUBLOX::GsmClientSecureUBLOX |
+| typedef [GsmClientUBLOX](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.md) | [TinyGsmClient](#abe3d625c01e4f49b475b1c140c75fc10)<br>Arduino Client type for this modem. |
+| typedef [GsmClientSecureUBLOX](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_secure_u_b_l_o_x.md) | [TinyGsmClientSecure](#a245e8868115b29c302ba5313252c5cc9)<br>Secure Arduino Client type for this modem. |
 | typedef typename [ModemConfig::RegStatus](group__ublox__cellular.md#gaede97bdd2b4c6dc67f535f77ac99fee7) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
 
 ## Basic functions
@@ -113,6 +115,7 @@ Inherits from TinyGsmModem&lt;TinyGsmUBLOX, TinyGsmUBLOXModemConfig&gt;, TinyGsm
 | | Name |
 | --- | --- |
 | void | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**()<br>Maintain the modem connection and check for incoming data. |
+| uint8_t | **[findFirstUnassignedMux](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)**(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)<br>Find the number of the first unassigned mux socket. |
 
 ## Phone call functions
 
@@ -187,6 +190,22 @@ Inherits from TinyGsmModem&lt;TinyGsmUBLOX, TinyGsmUBLOXModemConfig&gt;, TinyGsm
 ### class GsmClientUBLOX
 
 ### class TinyGsmUBLOX::GsmClientSecureUBLOX
+
+### typedef TinyGsmClient
+
+<a id="abe3d625c01e4f49b475b1c140c75fc10"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef TinyGsmClientSecure
+
+<a id="a245e8868115b29c302ba5313252c5cc9"></a>&#8203;
+
+```cpp
+;
+```
 
 ### typedef regStatusType
 
@@ -821,6 +840,23 @@ String getProvider()
 ```cpp
 void maintain()
 ```
+
+#### function findFirstUnassignedMux(uint8_t)
+
+<a id="adbba649e6d8ebc2bf4ff4070c74cb37a"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedMux(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)
+```
+
+> [!NOTE]
+> This returns an unsigned int instead of a signed int to be easily comparable with the socket mux value, which is also unsigned.
+
+<!-- end alert -->
+
+- **Parameters**:
+  - **availableMuxCount** The number of socket positions to search.
+- **Return**: The mux number of the first unassigned socket, or 255 (0xFF, static_cast&lt;uint8_t&gt;(-1)) if all searched sockets are assigned
 
 ### Phone call functions
 

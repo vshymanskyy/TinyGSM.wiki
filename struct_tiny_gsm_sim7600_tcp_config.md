@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSIM7600.h"
 source_line: 107
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-02"
 **Module:** **[TinyGsmSim7600TcpConfig](struct_tiny_gsm_sim7600_tcp_config.html)**
 TCP behavior and limits for the SIMCom SIM7600 modem family.
 
-The module supports 10 TCP sockets or 2 SSL
+The module supports 10 TCP sockets or 2 SSL sockets.
 
 **Todo**: [todo](todo.html#_todo000018)
 

@@ -7,7 +7,7 @@ kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmSSL.tpp"
-generated_at: "2026-10-27"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -35,7 +35,7 @@ Nov 2016
 | struct | **TinyGsmSslConfigPreset** |
 | class | **TinyGsmSSL** |
 | class | **GsmSecureContext** |
-| class | **GsmSecureClient** |
+| class | **GsmClientSecure** |
 
 ## Types
 
@@ -151,7 +151,7 @@ This is the maximum length of the key itself, not a reference or file name. 32 c
 #define TINY_GSM_DEFAULT_SSL_CTX 0
 ```
 
-This applies to **all** modems using the [GsmSecureClient](class_gsm_secure_client.md) class. The SSL context is a collection of SSL settings, not the connection identifier. This library uses SSL context 0 by default. At this time, all modems that support SSL via contexts show using context 0 in their documentation. If you find a modem that uses a different context, please let us know and we will add it to the list of modems that use a different default context.
+This applies to **all** modems using the [GsmClientSecure](class_gsm_client_secure.md) class. The SSL context is a collection of SSL settings, not the connection identifier. This library uses SSL context 0 by default. At this time, all modems that support SSL via contexts show using context 0 in their documentation. If you find a modem that uses a different context, please let us know and we will add it to the list of modems that use a different default context.
 
 ---
 

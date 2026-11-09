@@ -6,7 +6,7 @@ id: "group__simcom__sim808"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-10-27"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -78,6 +78,7 @@ Manufacturer: SIMCom. Models: SIM808, SIM868.
     - [getProvider()](class_tiny_gsm_cellular_data.md#a24b68e67990b72c3f27e2878ef4c6c36)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Phone call functions ([TinyGsmCalling.tpp](_tiny_gsm_calling_8tpp.md))
     - [callAnswer()](class_tiny_gsm_calling.md#a6b4a239a88045684c75450ba1fed7357)
     - [callNumber(const String& number)](class_tiny_gsm_calling.md#ac37617522cec7757a026ff4afde827e2)

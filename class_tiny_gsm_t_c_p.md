@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmTCP.tpp"
 source_line: 103
-generated_at: "2026-10-27"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -24,6 +24,7 @@ The CRTP parent class for TCP functions of the modem.
 | | Name |
 | --- | --- |
 | void | **[maintain](#a35e2f8d26fd77dd0c217631b153d41bc)**()<br>Maintain the modem connection and check for incoming data. |
+| uint8_t | **[findFirstUnassignedMux](#adbba649e6d8ebc2bf4ff4070c74cb37a)**(uint8_t availableMuxCount = TcpConfig::kMuxCount)<br>Find the number of the first unassigned mux socket. |
 
 ## Public Functions Documentation
 
@@ -36,6 +37,23 @@ The CRTP parent class for TCP functions of the modem.
 ```cpp
 void maintain()
 ```
+
+#### function findFirstUnassignedMux(uint8_t)
+
+<a id="adbba649e6d8ebc2bf4ff4070c74cb37a"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedMux(uint8_t availableMuxCount = TcpConfig::kMuxCount)
+```
+
+> [!NOTE]
+> This returns an unsigned int instead of a signed int to be easily comparable with the socket mux value, which is also unsigned.
+
+<!-- end alert -->
+
+- **Parameters**:
+  - **availableMuxCount** The number of socket positions to search.
+- **Return**: The mux number of the first unassigned socket, or 255 (0xFF, static_cast&lt;uint8_t&gt;(-1)) if all searched sockets are assigned
 
 ---
 

@@ -6,7 +6,7 @@ id: "group__quectel__bg96"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -81,12 +81,14 @@ Manufacturer: Quectel. Models: BG95, BG96.
     - [getProvider()](class_tiny_gsm_cellular_data.md#a24b68e67990b72c3f27e2878ef4c6c36)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Secure socket layer (SSL) certificate management functions ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
     - [loadCertificate(const char* certificateName, const char* cert, const uint16_t len)](class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)
     - [loadCertificate(const char* certificateName, GsmConstStr cert, const uint16_t len)](class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)
     - [loadCertificate(const String& certificateName, const String& cert, const uint16_t len)](class_tiny_gsm_s_s_l.md#a69c6f8a4ae5996bb71a573ce7bfaf248)
     - [printCertificate(const char* filename, Stream& print_stream)](class_tiny_gsm_s_s_l.md#aef557d4519efee86cc40853b0b81d2cf)
     - [printCertificate(const String& filename, Stream& print_stream)](class_tiny_gsm_s_s_l.md#a8794589c2c1adf521e482d717b30aef7)
+    - [findFirstUnassignedSSLContext(uint8_t availableContextCount=SslConfig::kContextCount)](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d)
   - SSL context functions
     - [configureSSLContext(uint8_t context_id, SSLAuthMode sslAuthMode, SSLVersion sslVersion, const char* CAcertName, const char* clientCertName, const char* clientKeyName)](class_tiny_gsm_b_g96.md#ad04541873c2c7ac4a1e95941d08c4545)
     - [configureSSLContext(uint8_t context_id)](class_tiny_gsm_b_g96.md#ae8f55f2de5dbccd44f1c526a07e04353)
@@ -132,7 +134,6 @@ Manufacturer: Quectel. Models: BG95, BG96.
   - Client constructors and initialization
     - [GsmClientBG96()](class_tiny_gsm_b_g96_1_1_gsm_client_b_g96.md#a61482eafa4f9b621999d494b088dddb7)
     - [GsmClientBG96(TinyGsmBG96& modem, uint8_t mux=0)](class_tiny_gsm_b_g96_1_1_gsm_client_b_g96.md#a40fac49cec3fc4c80ecffed6b5524065)
-    - [init(TinyGsmBG96* modem, uint8_t mux=0)](class_tiny_gsm_b_g96_1_1_gsm_client_b_g96.md#a18e26d6459c313864c86e6fe6915871f)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)
@@ -157,15 +158,15 @@ Manufacturer: Quectel. Models: BG95, BG96.
     - [endWrite(uint16_t expected_size=0)](class_gsm_client.md#a36e18c3adb596ab7d299796e658f42a5)
 - [GsmClientSecureBG96](class_tiny_gsm_b_g96_1_1_gsm_client_secure_b_g96.md)
   - Secure client constructors and initialization ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [GsmClientSecureBG96()](class_gsm_secure_client.md)
-    - [GsmClientSecureBG96(TinyGsmBG96& modem, uint8_t mux=0)](class_gsm_secure_client.md)
-    - [GsmClientSecureBG96(TinyGsmBG96& modem, uint8_t mux, uint8_t sslCtxIndex)](class_gsm_secure_client.md)
+    - [GsmClientSecureBG96()](class_gsm_client.md)
+    - [GsmClientSecureBG96(TinyGsmBG96& modem, uint8_t mux=0)](class_gsm_client.md)
+    - [GsmClientSecureBG96(TinyGsmBG96& modem, uint8_t mux, uint8_t sslCtxIndex)](class_gsm_client.md)
   - Secure client constructors and initialization
     - [GsmClientSecureBG96()](class_gsm_client.md)
     - [GsmClientSecureBG96(TinyGsmBG96& modem, uint8_t mux=0)](class_gsm_client.md)
-    - [init(TinyGsmBG96* modem, uint8_t mux=0)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
-    - [init(TinyGsmBG96* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmBG96* modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)
+    - [init(TinyGsmBG96& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_tiny_gsm_b_g96_1_1_gsm_client_b_g96.md#a57c99271fefc57847726f33bedf61efe)
     - [available()](class_tiny_gsm_b_g96_1_1_gsm_client_secure_b_g96.md#ab4cec47a16e502cb46dbae02d6c73ebe)
@@ -185,7 +186,7 @@ Manufacturer: Quectel. Models: BG95, BG96.
     - [isAttached()](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)
     - [detach()](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)
   - Secure client configuration ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440)
+    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190)
   - Extended Client API ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0)
     - [getConnectionID()](class_gsm_client.md#a198f6e1698d43841c3a1ab287bca914d)
@@ -203,7 +204,7 @@ Manufacturer: Quectel. Models: BG95, BG96.
     - [GsmSecureContextBG96(TinyGsmBG96& modem, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextBG96(TinyGsmBG96& modem, uint8_t contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextBG96(TinyGsmBG96& modem, int contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
-    - [init(TinyGsmBG96* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7)
+    - [init(TinyGsmBG96* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX, bool strictAttach=true)](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023)
     - [isAttached()](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75)
     - [detach()](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9)
     - [getSSLContextIndex()](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371)

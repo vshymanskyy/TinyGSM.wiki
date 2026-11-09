@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSaraR4.h"
 source_line: 117
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -28,6 +28,8 @@ Inherits from TinyGsmModem&lt;TinyGsmSaraR4, TinyGsmSaraR4ModemConfig&gt;, TinyG
 | class | GsmClientSaraR4 |
 | class | TinyGsmSaraR4::GsmClientSecureSaraR4 |
 | typedef [GsmClientSecureSaraR4](class_tiny_gsm_sara_r4_1_1_gsm_client_secure_sara_r4.md) | [GsmClientSecureR4](#aba0231a259f508625c688c41aeb693d6)<br>Typedef for backward compatibility. |
+| typedef [GsmClientSaraR4](class_tiny_gsm_sara_r4_1_1_gsm_client_sara_r4.md) | [TinyGsmClient](#a260af4b04bf9bc14567c860542ea22ac)<br>Arduino Client type for this modem. |
+| typedef [GsmClientSecureSaraR4](class_tiny_gsm_sara_r4_1_1_gsm_client_secure_sara_r4.md) | [TinyGsmClientSecure](#a67c90ea1f8f97a97ae5f5fb8d4d31aef)<br>Secure Arduino Client type for this modem. |
 | typedef typename [ModemConfig::RegStatus](group__ublox__sara__r4.md#gad44e05aaff0980f6c7e2c203a64e08da) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
 
 ## Basic functions
@@ -114,6 +116,7 @@ Inherits from TinyGsmModem&lt;TinyGsmSaraR4, TinyGsmSaraR4ModemConfig&gt;, TinyG
 | | Name |
 | --- | --- |
 | void | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**()<br>Maintain the modem connection and check for incoming data. |
+| uint8_t | **[findFirstUnassignedMux](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)**(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)<br>Find the number of the first unassigned mux socket. |
 
 ## Text messaging (SMS) functions
 
@@ -188,6 +191,22 @@ Inherits from TinyGsmModem&lt;TinyGsmSaraR4, TinyGsmSaraR4ModemConfig&gt;, TinyG
 ### typedef GsmClientSecureR4
 
 <a id="aba0231a259f508625c688c41aeb693d6"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef TinyGsmClient
+
+<a id="a260af4b04bf9bc14567c860542ea22ac"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef TinyGsmClientSecure
+
+<a id="a67c90ea1f8f97a97ae5f5fb8d4d31aef"></a>&#8203;
 
 ```cpp
 ;
@@ -804,6 +823,23 @@ String getProvider()
 ```cpp
 void maintain()
 ```
+
+#### function findFirstUnassignedMux(uint8_t)
+
+<a id="adbba649e6d8ebc2bf4ff4070c74cb37a"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedMux(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)
+```
+
+> [!NOTE]
+> This returns an unsigned int instead of a signed int to be easily comparable with the socket mux value, which is also unsigned.
+
+<!-- end alert -->
+
+- **Parameters**:
+  - **availableMuxCount** The number of socket positions to search.
+- **Return**: The mux number of the first unassigned socket, or 255 (0xFF, static_cast&lt;uint8_t&gt;(-1)) if all searched sockets are assigned
 
 ### Text messaging (SMS) functions
 

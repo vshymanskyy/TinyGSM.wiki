@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSIM7080.h"
-source_line: 237
-generated_at: "2026-10-27"
+source_line: 223
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -19,13 +19,13 @@ Inner secure client.
 
 `#include <src/TinyGsmClientSIM7080.h>`
 
-Inherits from GsmSecureClient&lt;GsmClientSim7080, TinyGsmSim7080&gt;
+Inherits from GsmClientSecure&lt;GsmClientSim7080, TinyGsmSim7080&gt;
 
 ## Secure client configuration
 
 | | Name |
 | --- | --- |
-| void | **[setSSLContextIndex](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440)**(uint8_t sslCtxIndex)<br>Select the hardware SSL context for this client. |
+| void | **[setSSLContextIndex](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190)**(uint8_t sslCtxIndex)<br>Select the hardware SSL context for this client. |
 
 ## Public Functions Documentation
 
@@ -33,7 +33,7 @@ Inherits from GsmSecureClient&lt;GsmClientSim7080, TinyGsmSim7080&gt;
 
 #### function setSSLContextIndex(uint8_t)
 
-<a id="a146822537a5ba062b71c5c87b8864440"></a>&#8203;
+<a id="ad0e5a8de815249f5cac857d03baa6190"></a>&#8203;
 
 ```cpp
 void setSSLContextIndex(uint8_t sslCtxIndex)

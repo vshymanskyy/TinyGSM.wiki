@@ -6,7 +6,7 @@ id: "group__simcom__sim7600"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -88,8 +88,10 @@ Manufacturer: SIMCom. Models: SIM7500, SIM7600, SIM7800.
     - [getProvider()](class_tiny_gsm_cellular_data.md#a24b68e67990b72c3f27e2878ef4c6c36)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Secure socket layer (SSL) certificate management functions ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
     - [loadCertificate(const char* certificateName, GsmConstStr cert, const uint16_t len)](class_tiny_gsm_s_s_l.md#afa8ff0e3881bb5b025cb6daf2b4efa02)
+    - [findFirstUnassignedSSLContext(uint8_t availableContextCount=SslConfig::kContextCount)](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d)
   - SSL context functions
     - [configureSSLContext(uint8_t context_id, SSLAuthMode sslAuthMode, SSLVersion sslVersion, const char* CAcertName, const char* clientCertName, const char* clientKeyName)](class_tiny_gsm_sim7600.md#a7386e24aa137118408e1490be9f6b524)
     - [configureSSLContext(uint8_t context_id)](class_tiny_gsm_sim7600.md#a61e08736f1a288f95a0aa22c776b6980)
@@ -140,7 +142,6 @@ Manufacturer: SIMCom. Models: SIM7500, SIM7600, SIM7800.
   - Client constructors and initialization
     - [GsmClientSim7600()](class_tiny_gsm_sim7600_1_1_gsm_client_sim7600.md#a7e89c0c9efe02991bba0321aa4d2c424)
     - [GsmClientSim7600(TinyGsmSim7600& modem, uint8_t mux=0)](class_tiny_gsm_sim7600_1_1_gsm_client_sim7600.md#a4a2466964432725576db57afa6abde8e)
-    - [init(TinyGsmSim7600* modem, uint8_t mux=0)](class_tiny_gsm_sim7600_1_1_gsm_client_sim7600.md#ade674226be9678a211b0ace962770c56)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)
@@ -164,16 +165,15 @@ Manufacturer: SIMCom. Models: SIM7500, SIM7600, SIM7800.
     - [beginWrite(uint16_t size)](class_gsm_client.md#a3faf91fd6a17294a5915ce57ac5bdc0d)
     - [endWrite(uint16_t expected_size=0)](class_gsm_client.md#a36e18c3adb596ab7d299796e658f42a5)
 - [GsmClientSecureSim7600](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md)
-  - Secure client constructors and initialization ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [GsmClientSecureSim7600()](class_gsm_secure_client.md)
-    - [GsmClientSecureSim7600(TinyGsmSim7600& modem, uint8_t mux=0)](class_gsm_secure_client.md)
-    - [GsmClientSecureSim7600(TinyGsmSim7600& modem, uint8_t mux, uint8_t sslCtxIndex)](class_gsm_secure_client.md)
   - Secure client constructors and initialization
+    - [GsmClientSecureSim7600()](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md#a369db181e5dad140029d90add1bc5924)
     - [GsmClientSecureSim7600()](class_gsm_client.md)
+    - [GsmClientSecureSim7600(TinyGsmSim7600& modem, uint8_t mux=0)](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md#a1b472ddf7d9cb5035f87457f3cfa9bb0)
     - [GsmClientSecureSim7600(TinyGsmSim7600& modem, uint8_t mux=0)](class_gsm_client.md)
-    - [init(TinyGsmSim7600* modem, uint8_t mux=0)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [GsmClientSecureSim7600(TinyGsmSim7600& modem, uint8_t mux, uint8_t sslCtxIndex)](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md#a11a953d25d28cc10ccd3a9b7eb3f7c64)
+    - [init(TinyGsmSim7600* modem, uint8_t mux=0, bool strictAttach=false)](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.md#a5fe46eb6ab68b85b4d73f08997ae567e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
-    - [init(TinyGsmSim7600* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmSim7600& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_tiny_gsm_sim7600_1_1_gsm_client_sim7600.md#a9a6aa7a1d443cee02102e4696079abd4)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
@@ -193,7 +193,7 @@ Manufacturer: SIMCom. Models: SIM7500, SIM7600, SIM7800.
     - [isAttached()](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)
     - [detach()](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)
   - Secure client configuration ([TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.md))
-    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_secure_client.md#a146822537a5ba062b71c5c87b8864440)
+    - [setSSLContextIndex(uint8_t sslCtxIndex)](class_gsm_client_secure.md#ad0e5a8de815249f5cac857d03baa6190)
   - Extended Client API ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [getMux()](class_gsm_client.md#a9dc458d3a5eced0cfecdbdc72e06d6c0)
     - [getConnectionID()](class_gsm_client.md#a198f6e1698d43841c3a1ab287bca914d)
@@ -211,7 +211,7 @@ Manufacturer: SIMCom. Models: SIM7500, SIM7600, SIM7800.
     - [GsmSecureContextSim7600(TinyGsmSim7600& modem, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextSim7600(TinyGsmSim7600& modem, uint8_t contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
     - [GsmSecureContextSim7600(TinyGsmSim7600& modem, int contextIndex, const char* pskTableName, SSLVersion sslVersion=SSLVersion::TLS1_2)](class_gsm_secure_context.md)
-    - [init(TinyGsmSim7600* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX)](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7)
+    - [init(TinyGsmSim7600* modem, uint8_t contextIndex=TINY_GSM_DEFAULT_SSL_CTX, bool strictAttach=true)](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023)
     - [isAttached()](class_gsm_secure_context.md#a9dc81138f8352b3d99ac71ca2e37be75)
     - [detach()](class_gsm_secure_context.md#a708b5907477f7be792ee54ba150574b9)
     - [getSSLContextIndex()](class_gsm_secure_context.md#ab51b6e334d3bd90ebd5484a051e50371)

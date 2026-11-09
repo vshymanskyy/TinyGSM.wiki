@@ -1,20 +1,20 @@
 <!--
 ---
-title: "GsmSecureClient"
+title: "GsmClientSecure"
 description: "Template for secure clients with SSL context index management."
-id: "class_gsm_secure_client"
+id: "class_gsm_client_secure"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmSSL.tpp"
-source_line: 1031
-generated_at: "2026-11-02"
+source_line: 1058
+generated_at: "2026-11-09"
 ---
 -->
 
-# GsmSecureClient (class)
+# GsmClientSecure (class)
 
-**Module:** **[ClientType](class_client_type.html)** **/** **[GsmSecureClient](class_gsm_secure_client.html)**
+**Module:** **[ClientType](class_client_type.html)** **/** **[GsmClientSecure](class_gsm_client_secure.html)**
 Template for secure clients with SSL context index management.
 
 This template provides constructors and SSL context index management for all modem-specific secure client implementations. Derived classes provide only protocol-specific functionality.
@@ -25,15 +25,15 @@ This template provides constructors and SSL context index management for all mod
 
 | | Name |
 | --- | --- |
-| void | **[setSSLContextIndex](#a146822537a5ba062b71c5c87b8864440)**(uint8_t sslCtxIndex)<br>Select the hardware SSL context for this client. |
+| void | **[setSSLContextIndex](#ad0e5a8de815249f5cac857d03baa6190)**(uint8_t sslCtxIndex)<br>Select the hardware SSL context for this client. |
 
 ## Secure client constructors and initialization
 
 | | Name |
 | --- | --- |
-| | **[GsmSecureClient](#aefe1d2ea8b13b0e7edb2b70697dba699)**()<br>Default constructor creating an unattached secure client. |
-| | **[GsmSecureClient](#a32f5cee4d0c3ed691c1d25d4cb2fe772)**(modemType & modem, uint8_t mux = 0)<br>Create a secure client attached to a modem socket. |
-| | **[GsmSecureClient](#a7e2675623cf5585d483353d569c6d522)**(modemType & modem, uint8_t mux, uint8_t sslCtxIndex)<br>Create a secure client with an explicit SSL context. |
+| | **[GsmClientSecure](#a769b5e6ca219623984dad00c4f1decc2)**()<br>Default constructor creating an unattached secure client. |
+| | **[GsmClientSecure](#ad99daf68fdab670b88eb808a4517cb5f)**(modemType & modem, uint8_t mux = 0)<br>Create a secure client attached to a modem socket. |
+| | **[GsmClientSecure](#ac4e25f6e75a37d5b19795b0b70052887)**(modemType & modem, uint8_t mux, uint8_t sslCtxIndex)<br>Create a secure client with an explicit SSL context. |
 
 ## Public Functions Documentation
 
@@ -41,7 +41,7 @@ This template provides constructors and SSL context index management for all mod
 
 #### function setSSLContextIndex(uint8_t)
 
-<a id="a146822537a5ba062b71c5c87b8864440"></a>&#8203;
+<a id="ad0e5a8de815249f5cac857d03baa6190"></a>&#8203;
 
 ```cpp
 void setSSLContextIndex(uint8_t sslCtxIndex)
@@ -62,32 +62,32 @@ void setSSLContextIndex(uint8_t sslCtxIndex)
 
 ### Secure client constructors and initialization
 
-#### function GsmSecureClient()
+#### function GsmClientSecure()
 
-<a id="aefe1d2ea8b13b0e7edb2b70697dba699"></a>&#8203;
+<a id="a769b5e6ca219623984dad00c4f1decc2"></a>&#8203;
 
 ```cpp
- GsmSecureClient()
+ GsmClientSecure()
 ```
 
-#### function GsmSecureClient(modemType &, uint8_t)
+#### function GsmClientSecure(modemType &, uint8_t)
 
-<a id="a32f5cee4d0c3ed691c1d25d4cb2fe772"></a>&#8203;
+<a id="ad99daf68fdab670b88eb808a4517cb5f"></a>&#8203;
 
 ```cpp
-explicit  GsmSecureClient(modemType & modem, uint8_t mux = 0)
+explicit  GsmClientSecure(modemType & modem, uint8_t mux = 0)
 ```
 
 - **Parameters**:
   - **modem** The modem that owns the socket and SSL contexts
   - **mux** The socket identifier
 
-#### function GsmSecureClient(modemType &, uint8_t, uint8_t)
+#### function GsmClientSecure(modemType &, uint8_t, uint8_t)
 
-<a id="a7e2675623cf5585d483353d569c6d522"></a>&#8203;
+<a id="ac4e25f6e75a37d5b19795b0b70052887"></a>&#8203;
 
 ```cpp
-explicit  GsmSecureClient(modemType & modem, uint8_t mux, uint8_t sslCtxIndex)
+explicit  GsmClientSecure(modemType & modem, uint8_t mux, uint8_t sslCtxIndex)
 ```
 
 - **Parameters**:

@@ -7,8 +7,8 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientESP8266.h"
-source_line: 248
-generated_at: "2026-11-02"
+source_line: 238
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -25,7 +25,7 @@ Inherits from GsmSecureContext&lt;TinyGsmESP8266, TinyGsmESP8266SslConfig&gt;
 
 | | Name |
 | --- | --- |
-| bool | **[init](class_gsm_secure_context.md#a8fed605792bff749384631b9eee780f7)**([TinyGsmESP8266](class_tiny_gsm_e_s_p8266.md) \* modem, uint8_t contextIndex = 0)<br>Attach or reattach this object to a modem SSL context slot. |
+| bool | **[init](class_gsm_secure_context.md#a7fd3e1e27d2b1e665c634524e4128023)**([TinyGsmESP8266](class_tiny_gsm_e_s_p8266.md) \* modem, uint8_t contextIndex = 0, bool strictAttach = true)<br>Attach or reattach this object to a modem SSL context slot. |
 
 ## Secure context configuration functions
 
@@ -189,19 +189,20 @@ uint8_t getSSLContextIndex()
 
 ### Secure context constructors and initialization
 
-#### function init(TinyGsmESP8266 \*, uint8_t)
+#### function init(TinyGsmESP8266 \*, uint8_t, bool)
 
-<a id="a8fed605792bff749384631b9eee780f7"></a>&#8203;
+<a id="a7fd3e1e27d2b1e665c634524e4128023"></a>&#8203;
 
 ```cpp
-bool init(TinyGsmESP8266 * modem, uint8_t contextIndex = 0)
+bool init(TinyGsmESP8266 * modem, uint8_t contextIndex = 0, bool strictAttach = true)
 ```
 
-Reattaching to the same modem and slot succeeds. An invalid index, null modem, or slot registered to another context is rejected without changing the current attachment. When changing slots, the old slot is detached only after the requested slot has been validated.
+Reattaching to the same modem and slot succeeds. An invalid index or null modem is rejected without changing the current attachment. When strictAttach is true, a slot registered to another context is rejected. When strictAttach is false, attachment falls back to the first free context slot. When changing slots, the old slot is detached only after the target slot has been validated.
 
 - **Parameters**:
   - **modem** The modem that owns the hardware SSL context.
-  - **contextIndex** The zero-based hardware SSL context index.
+  - **contextIndex** The preferred zero-based hardware SSL context index.
+  - **strictAttach** If true, require the requested slot. If false, allow fallback to the first free slot.
 - **Return**: <code>true</code> if this object is registered in the requested slot; otherwise <code>false</code>.
 
 ### Secure context configuration functions

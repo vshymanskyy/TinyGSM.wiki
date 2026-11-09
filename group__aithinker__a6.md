@@ -6,7 +6,7 @@ id: "group__aithinker__a6"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -80,6 +80,7 @@ Manufacturer: Ai-Thinker. Models: A6, A7.
     - [getOperator()](class_tiny_gsm_cellular_data.md#a9f2024e87d6ee10f9ba63ba2d3803d83)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Phone call functions ([TinyGsmCalling.tpp](_tiny_gsm_calling_8tpp.md))
     - [callAnswer()](class_tiny_gsm_calling.md#a6b4a239a88045684c75450ba1fed7357)
     - [callNumber(const String& number)](class_tiny_gsm_calling.md#ac37617522cec7757a026ff4afde827e2)
@@ -112,7 +113,6 @@ Manufacturer: Ai-Thinker. Models: A6, A7.
   - Client constructors and initialization
     - [GsmClientA6()](class_tiny_gsm_a6_1_1_gsm_client_a6.md#acc9d75a64184b4b8a4d368431b26b57a)
     - [GsmClientA6(TinyGsmA6& modem)](class_tiny_gsm_a6_1_1_gsm_client_a6.md#ae703042abc6f8de201047b0766917dc2)
-    - [init(TinyGsmA6* modem)](class_tiny_gsm_a6_1_1_gsm_client_a6.md#ae7777d795bed7b2566d8cd3596340176)
   - Arduino Client interface
     - [connect(const char* host, uint16_t port, int timeout_s)](class_tiny_gsm_a6_1_1_gsm_client_a6.md#aeb3e8069916d25d3ac4f380ec23bc131)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))

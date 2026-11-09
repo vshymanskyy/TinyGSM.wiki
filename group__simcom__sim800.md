@@ -6,7 +6,7 @@ id: "group__simcom__sim800"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -79,6 +79,7 @@ Manufacturer: SIMCom. Models: SIM800 series, SIM900.
     - [getProvider()](class_tiny_gsm_cellular_data.md#a24b68e67990b72c3f27e2878ef4c6c36)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Phone call functions ([TinyGsmCalling.tpp](_tiny_gsm_calling_8tpp.md))
     - [callAnswer()](class_tiny_gsm_calling.md#a6b4a239a88045684c75450ba1fed7357)
     - [callNumber(const String& number)](class_tiny_gsm_calling.md#ac37617522cec7757a026ff4afde827e2)
@@ -125,7 +126,6 @@ Manufacturer: SIMCom. Models: SIM800 series, SIM900.
   - Client constructors and initialization
     - [GsmClientSim800()](class_tiny_gsm_sim800_1_1_gsm_client_sim800.md#a9fef3c96762c2ab3c38cb0397620c9cd)
     - [GsmClientSim800(TinyGsmSim800& modem, uint8_t mux=0)](class_tiny_gsm_sim800_1_1_gsm_client_sim800.md#a35e3d7b8625adcd7a8ac519dab815c3b)
-    - [init(TinyGsmSim800* modem, uint8_t mux=0)](class_tiny_gsm_sim800_1_1_gsm_client_sim800.md#ab1f1de41ab430323e347217551be9936)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)
@@ -154,9 +154,9 @@ Manufacturer: SIMCom. Models: SIM800 series, SIM900.
     - [GsmClientSecureSim800()](class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800.md#acb701c59af2b32b0d1da4d0824f0852a)
     - [GsmClientSecureSim800(TinyGsmSim800& modem, uint8_t mux=0)](class_gsm_client.md)
     - [GsmClientSecureSim800(TinyGsmSim800& modem, uint8_t mux=0)](class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800.md#a3ac5a8b5912a9d9dfd1aca03fa2710e4)
-    - [init(TinyGsmSim800* modem, uint8_t mux=0)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
   - Secure client constructors and initialization ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
-    - [init(TinyGsmSim800* modem, uint8_t mux)](class_gsm_client.md#a3dc5e17ba6749c68983d3bf39fabb29e)
+    - [init(TinyGsmSim800* modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#ae3ee4c7ba5b0cb8cab75d17a35b1ddf9)
+    - [init(TinyGsmSim800& modem, uint8_t mux=0, bool strictAttach=false)](class_gsm_client.md#a634cebf24566373e04d29f43009bd1f9)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)

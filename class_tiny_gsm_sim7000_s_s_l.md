@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSIM7000SSL.h"
 source_line: 85
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -29,6 +29,9 @@ Inherits from TinyGsmSim70xx&lt;TinyGsmSim7000SSL, TinyGsmSim7000SSLModemConfig&
 | class | GsmClientSecureSim7000SSL |
 | class | GsmSecureContextSim7000SSL |
 | typedef [GsmClientSecureSim7000SSL](class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_secure_sim7000_s_s_l.md) | [GsmClientSecureSIM7000SSL](#a46ce96f375d293faaeebfc0c279de7fe)<br>Typedef for backward compatibility. |
+| typedef GsmClientSim7000SSL | [TinyGsmClient](#a6b860228a27068ac99383a4f0634b9ad)<br>Arduino Client type for this modem. |
+| typedef [GsmClientSecureSim7000SSL](class_tiny_gsm_sim7000_s_s_l_1_1_gsm_client_secure_sim7000_s_s_l.md) | [TinyGsmClientSecure](#aad0223d92f58fe5baa99eda8656fb757)<br>Secure Arduino Client type for this modem. |
+| typedef [GsmSecureContextSim7000SSL](class_tiny_gsm_sim7000_s_s_l_1_1_gsm_secure_context_sim7000_s_s_l.md) | [TinyGsmSecureContext](#af362cd73b91a3bcc762f2aede3b67ac4)<br>Security-context type for this modem. |
 | typedef typename [ModemConfig::RegStatus](group__simcom__sim70xx.md#ga1a1a4b2205048e9327b5df1468487481) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
 | typedef ::GsmSecureContext< [TinyGsmSim7000SSL](class_tiny_gsm_sim7000_s_s_l.md), [TinyGsmSim7000SSLSslConfig](struct_tiny_gsm_sim7000_s_s_l_ssl_config.md) > | [gsmSecureContext](class_tiny_gsm_s_s_l.md#a5a7349e8ade6096a0d0ff0597ffd94e0)<br>The SSL context type used by this modem. |
 
@@ -128,6 +131,7 @@ Inherits from TinyGsmSim70xx&lt;TinyGsmSim7000SSL, TinyGsmSim7000SSLModemConfig&
 | | Name |
 | --- | --- |
 | void | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**()<br>Maintain the modem connection and check for incoming data. |
+| uint8_t | **[findFirstUnassignedMux](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)**(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)<br>Find the number of the first unassigned mux socket. |
 
 ## Secure socket layer (SSL) certificate management functions
 
@@ -141,6 +145,7 @@ Inherits from TinyGsmSim70xx&lt;TinyGsmSim7000SSL, TinyGsmSim7000SSLModemConfig&
 | bool | **[convertClientCertificates](class_tiny_gsm_s_s_l.md#a5e2b4dbc27be176787ec442cb83601a3)**(const char \* client_cert_name, const char \* client_cert_key)<br>Convert a client certificate and its corresponding key. |
 | bool | **[convertPSKandID](class_tiny_gsm_s_s_l.md#a6593bdcff80e1032d216dadedc91adc8)**(const char \* psk, const char \* pskIdent)<br>Convert a pre-shared key (PSK) and its corresponding identity. |
 | bool | **[convertPSKTable](class_tiny_gsm_s_s_l.md#aad1719af492eabcff57899371c56440b)**(const char \* psk_table_name)<br>Convert a pre-shared key (PSK) table file. |
+| uint8_t | **[findFirstUnassignedSSLContext](class_tiny_gsm_s_s_l.md#a1923d6ca2e9f0a3ee434a1b8d19fe97d)**(uint8_t availableContextCount = <a href="struct_tiny_gsm_ssl_config_preset.html#aa81c6a6500a34a1abebeb843d540b437" class="m-doc">SslConfig::<wbr />kContextCount</a>)<br>Find the first unassigned SSL context slot. |
 
 ## Text messaging (SMS) functions
 
@@ -221,6 +226,30 @@ Inherits from TinyGsmSim70xx&lt;TinyGsmSim7000SSL, TinyGsmSim7000SSLModemConfig&
 ### typedef GsmClientSecureSIM7000SSL
 
 <a id="a46ce96f375d293faaeebfc0c279de7fe"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef TinyGsmClient
+
+<a id="a6b860228a27068ac99383a4f0634b9ad"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef TinyGsmClientSecure
+
+<a id="aad0223d92f58fe5baa99eda8656fb757"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef TinyGsmSecureContext
+
+<a id="af362cd73b91a3bcc762f2aede3b67ac4"></a>&#8203;
 
 ```cpp
 ;
@@ -1126,6 +1155,23 @@ uint8_t getGNSSMode()
 void maintain()
 ```
 
+#### function findFirstUnassignedMux(uint8_t)
+
+<a id="adbba649e6d8ebc2bf4ff4070c74cb37a"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedMux(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)
+```
+
+> [!NOTE]
+> This returns an unsigned int instead of a signed int to be easily comparable with the socket mux value, which is also unsigned.
+
+<!-- end alert -->
+
+- **Parameters**:
+  - **availableMuxCount** The number of socket positions to search.
+- **Return**: The mux number of the first unassigned socket, or 255 (0xFF, static_cast&lt;uint8_t&gt;(-1)) if all searched sockets are assigned
+
 ### Secure socket layer (SSL) certificate management functions
 
 #### function loadCertificate(const char \*, const char \*, const uint16_t)
@@ -1246,6 +1292,18 @@ In some cases, a PSK table file needs to be converted into a format usable by th
 - **Parameters**:
   - **psk_table_name** The name of the PSK table file.
 - **Return**: True if the PSK table was successfully converted, false otherwise.
+
+#### function findFirstUnassignedSSLContext(uint8_t)
+
+<a id="a1923d6ca2e9f0a3ee434a1b8d19fe97d"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedSSLContext(uint8_t availableContextCount = <a href="struct_tiny_gsm_ssl_config_preset.html#aa81c6a6500a34a1abebeb843d540b437" class="m-doc">SslConfig::<wbr />kContextCount</a>)
+```
+
+- **Parameters**:
+  - **availableContextCount** The number of context slots to scan.
+- **Return**: The first available slot index, or uint8_t(-1) if none are free.
 
 ### Text messaging (SMS) functions
 

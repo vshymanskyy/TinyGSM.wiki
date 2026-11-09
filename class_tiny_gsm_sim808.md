@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClientSIM808.h"
 source_line: 39
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -25,6 +25,8 @@ Inherits from TinyGsmSim800, TinyGsmGPS&lt;TinyGsmSim808&gt;, TinyGsmBluetooth&l
 
 | | Name |
 | --- | --- |
+| typedef [TinyGsmSim800::TinyGsmClient](class_tiny_gsm_sim800.md#a33c14618f63a6b7a124f60044408e06b) | [TinyGsmClient](#ab5e009b88d1adce5169c725a9a51fddc)<br>Arduino Client type inherited from the SIM800 implementation. |
+| typedef [TinyGsmSim800::TinyGsmClientSecure](class_tiny_gsm_sim800.md#a8a37dc2165e51d0ac3f5d37b2847ee04) | [TinyGsmClientSecure](#a9033a397867d20abd8a0e5f785db0d83)<br>Secure Arduino Client type inherited from the SIM800 implementation. |
 | typedef [TinyGsmSim800ModemConfig](struct_tiny_gsm_sim800_modem_config.md) | [ModemConfig](class_tiny_gsm_sim800.md#ac9501be94c1877cf15540f911961c464) |
 | typedef [TinyGsmSim800TcpConfig](struct_tiny_gsm_sim800_tcp_config.md) | [TcpConfig](class_tiny_gsm_sim800.md#a1d0366af20c62a995129a52c9f46176b) |
 | typedef typename [ModemConfig::RegStatus](group__simcom__sim800.md#gad0290ebdedc8f50a17bb6b2fe74fadb0) | [regStatusType](class_tiny_gsm_modem.md#aaea225677f054ad2f5ea23918b11e7f0) |
@@ -113,6 +115,7 @@ Inherits from TinyGsmSim800, TinyGsmGPS&lt;TinyGsmSim808&gt;, TinyGsmBluetooth&l
 | | Name |
 | --- | --- |
 | void | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**()<br>Maintain the modem connection and check for incoming data. |
+| uint8_t | **[findFirstUnassignedMux](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)**(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)<br>Find the number of the first unassigned mux socket. |
 
 ## Phone call functions
 
@@ -203,6 +206,22 @@ Inherits from TinyGsmSim800, TinyGsmGPS&lt;TinyGsmSim808&gt;, TinyGsmBluetooth&l
 | Stream & | **[stream](class_tiny_gsm_sim800.md#a1fedccb117956a95308725f08be5a892)**<br>Stream used to communicate with the modem. |
 
 ## Public Types Documentation
+
+### typedef TinyGsmClient
+
+<a id="ab5e009b88d1adce5169c725a9a51fddc"></a>&#8203;
+
+```cpp
+;
+```
+
+### typedef TinyGsmClientSecure
+
+<a id="a9033a397867d20abd8a0e5f785db0d83"></a>&#8203;
+
+```cpp
+;
+```
 
 ### typedef ModemConfig
 
@@ -886,6 +905,23 @@ String getProvider()
 ```cpp
 void maintain()
 ```
+
+#### function findFirstUnassignedMux(uint8_t)
+
+<a id="adbba649e6d8ebc2bf4ff4070c74cb37a"></a>&#8203;
+
+```cpp
+uint8_t findFirstUnassignedMux(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)
+```
+
+> [!NOTE]
+> This returns an unsigned int instead of a signed int to be easily comparable with the socket mux value, which is also unsigned.
+
+<!-- end alert -->
+
+- **Parameters**:
+  - **availableMuxCount** The number of socket positions to search.
+- **Return**: The mux number of the first unassigned socket, or 255 (0xFF, static_cast&lt;uint8_t&gt;(-1)) if all searched sockets are assigned
 
 ### Phone call functions
 

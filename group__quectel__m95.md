@@ -6,7 +6,7 @@ id: "group__quectel__m95"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-02"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -80,6 +80,7 @@ Manufacturer: Quectel. Models: M95.
     - [getProvider()](class_tiny_gsm_cellular_data.md#a24b68e67990b72c3f27e2878ef4c6c36)
   - Socket listening functions ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [maintain()](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)
+    - [findFirstUnassignedMux(uint8_t availableMuxCount=TcpConfig::kMuxCount)](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)
   - Phone call functions ([TinyGsmCalling.tpp](_tiny_gsm_calling_8tpp.md))
     - [callAnswer()](class_tiny_gsm_calling.md#a6b4a239a88045684c75450ba1fed7357)
     - [callNumber(const String& number)](class_tiny_gsm_calling.md#ac37617522cec7757a026ff4afde827e2)
@@ -113,7 +114,6 @@ Manufacturer: Quectel. Models: M95.
   - Client constructors and initialization
     - [GsmClientM95()](class_tiny_gsm_m95_1_1_gsm_client_m95.md#a846189b94c59db75647ddbf7736739c3)
     - [GsmClientM95(TinyGsmM95& modem, uint8_t mux=0)](class_tiny_gsm_m95_1_1_gsm_client_m95.md#a1de4146a0552c7c0ddf99a3c381e4f44)
-    - [init(TinyGsmM95* modem, uint8_t mux=0)](class_tiny_gsm_m95_1_1_gsm_client_m95.md#a671c30f527322dbce922415bd2e2e281)
   - Arduino Client interface ([TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.md))
     - [connect(const char* host, uint16_t port, int timeout_s)](class_gsm_client.md#ac3343dcdf3ba62f63aeb3b0775e4a93a)
     - [connect(IPAddress ip, uint16_t port, int timeout_s)](class_gsm_client.md#aec4d4702d5652a7ccce867f0dcb1fd29)

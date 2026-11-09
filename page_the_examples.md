@@ -6,7 +6,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "examples/ReadMe.md"
-generated_at: "2026-10-27"
+generated_at: "2026-11-09"
 ---
 -->
 
@@ -64,7 +64,7 @@ This example opens and manages multiple simultaneous client connections to diffe
 
 ### Multiple Modules
 
-This example shows how to use two different modems together in the same code. The key thing to notice is that instead of defining the modem type and including the [TinyGsmClient.h](_tiny_gsm_client_8h.md) file, it includes the specific modem headers.
+This example shows how to use two different modems together in the same code. The key thing to notice is that instead of defining the modem type and including the [TinyGsmClient.h](_tiny_gsm_client_8h.md) file, it includes the specific modem headers. It uses modem-scoped client aliases, such as `<a href="class_tiny_gsm_sim7080.html#a44f73a0c1b09800e69499608a12eb116" class="m-doc">TinyGsmSim7080::<wbr />TinyGsmClientSecure</a>`, so the client types cannot collide.
 
 - [The multiple modules example on GitHub](https://github.com/vshymanskyy/TinyGSM/tree/master/examples/more/Multiple_Modules)
 
