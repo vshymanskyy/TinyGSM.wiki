@@ -6,14 +6,14 @@ id: "_tiny_gsm_client_m_c60_8h"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientMC60.h"
-generated_at: "2026-10-27"
+source_file: "src/modems/TinyGsmClientMC60.h"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmClientMC60.h (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmClientMC60.h](_tiny_gsm_client_m_c60_8h.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[modems](dir_d60b8e8795161a141bba4403c07b6046.html)** **/** **[TinyGsmClientMC60.h](_tiny_gsm_client_m_c60_8h.html)**
 MC60 modem client and modem-trait definitions.
 
 **Author**

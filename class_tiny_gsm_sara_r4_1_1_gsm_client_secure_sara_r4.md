@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sara_r4_1_1_gsm_client_secure_sara_r4"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSaraR4.h"
-source_line: 236
-generated_at: "2026-11-09"
+source_file: "src/modems/TinyGsmClientSaraR4.h"
+source_line: 239
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSaraR4](class_tiny_gsm_sara_r4.html)** **/** **[GsmClientSaraR4](class_tiny_gsm_sara_r4_1_1_gsm_client_sara_r4.html)** **/** **[TinyGsmSaraR4::GsmClientSecureSaraR4](class_tiny_gsm_sara_r4_1_1_gsm_client_secure_sara_r4.html)**
 Inner secure client.
 
-`#include <src/TinyGsmClientSaraR4.h>`
+`#include <src/modems/TinyGsmClientSaraR4.h>`
 
 Inherits from TinyGsmSaraR4::GsmClientSaraR4
 

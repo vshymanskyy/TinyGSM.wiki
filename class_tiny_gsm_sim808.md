@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sim808"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM808.h"
+source_file: "src/modems/TinyGsmClientSIM808.h"
 source_line: 39
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim800](class_tiny_gsm_sim800.html)** **/** **[TinyGsmSim808](class_tiny_gsm_sim808.html)**
 Class for the SIMCOM SIM808 and SIM868, which extends the SIM800 with GPS and Bluetooth support.
 
-`#include <src/TinyGsmClientSIM808.h>`
+`#include <src/modems/TinyGsmClientSIM808.h>`
 
 Inherits from TinyGsmSim800, TinyGsmGPS&lt;TinyGsmSim808&gt;, TinyGsmBluetooth&lt;TinyGsmSim808&gt;
 
@@ -668,7 +668,7 @@ int16_t getSignalQuality()
 
 This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percent.
 
-- **Return**: The signal quality
+- **Return**: The signal quality, or -9999 if the modem does not respond or the response is invalid.
 
 #### function getLocalIP()
 
@@ -728,7 +728,7 @@ void streamClear()
 
 <!-- end alert -->
 
-**Todo**: [todo](todo.html#_todo000023)
+**Todo**: [todo](todo.html#_todo000002)
 
 #### function streamDump(int16_t)
 
@@ -740,7 +740,7 @@ void streamDump(int16_t expected_len)
 
 This is good for discarding an expected number of characters from the stream without waiting a full timeout for each character.
 
-**Todo**: [todo](todo.html#_todo000024)
+**Todo**: [todo](todo.html#_todo000003)
 
 - **Parameters**:
   - **expected_len** The number of characters to discard from the stream.
@@ -1159,7 +1159,7 @@ int16_t getBattVoltage()
 
 <!-- end alert -->
 
-- **Return**: The battery voltage measured by the modem module.
+- **Return**: The battery voltage measured by the modem module, in millivolts, or -9999 if the modem didn&#x27;t respond or returned an invalid value.
 
 #### function getBattPercent()
 
@@ -1174,7 +1174,7 @@ int8_t getBattPercent()
 
 <!-- end alert -->
 
-- **Return**: The current battery percent.
+- **Return**: The current battery percent, or -99 if the modem does not respond or returns an invalid value.
 
 #### function getBattChargeState()
 
@@ -1184,7 +1184,7 @@ int8_t getBattPercent()
 int8_t getBattChargeState()
 ```
 
-- **Return**: The battery charge state.
+- **Return**: The battery charge state, or -99 if the modem does not respond or returns an invalid value.
 
 #### function getBattStats(int8_t &, int8_t &, int16_t &)
 
@@ -1195,10 +1195,10 @@ bool getBattStats(int8_t & chargeState, int8_t & percent, int16_t & milliVolts)
 ```
 
 - **Parameters**:
-  - **chargeState** A reference to an int to set to the battery charge state
-  - **percent** A reference to an int to set to the battery percent
-  - **milliVolts** A reference to an int to set to the battery voltage
-- **Return**: True if the battery stats were updated by the module, false otherwise.
+  - **chargeState** A reference to an int to set to the battery charge state, or -99 if unavailable, not valid, or not received.
+  - **percent** A reference to an int to set to the battery percent, or -99 if unavailable, not valid, or not received.
+  - **milliVolts** A reference to an int to set to the battery voltage in millivolts, or -9999 if unavailable, not valid, or not received.
+- **Return**: True only if all battery stats were received and are valid, false if any were not returned or not valid.
 
 ### GPS (GNSS, GLONASS) functions
 

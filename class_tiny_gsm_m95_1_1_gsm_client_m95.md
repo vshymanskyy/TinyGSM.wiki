@@ -6,9 +6,9 @@ id: "class_tiny_gsm_m95_1_1_gsm_client_m95"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientM95.h"
+source_file: "src/modems/TinyGsmClientM95.h"
 source_line: 113
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmM95](class_tiny_gsm_m95.html)** **/** **[GsmClientM95](class_tiny_gsm_m95_1_1_gsm_client_m95.html)**
 Inner client.
 
-`#include <src/TinyGsmClientM95.h>`
+`#include <src/modems/TinyGsmClientM95.h>`
 
 Inherits from GsmClient&lt;TinyGsmM95, TinyGsmM95TcpConfig&gt;
 

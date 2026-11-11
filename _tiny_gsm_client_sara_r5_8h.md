@@ -6,14 +6,14 @@ id: "_tiny_gsm_client_sara_r5_8h"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSaraR5.h"
-generated_at: "2026-10-27"
+source_file: "src/modems/TinyGsmClientSaraR5.h"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmClientSaraR5.h (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmClientSaraR5.h](_tiny_gsm_client_sara_r5_8h.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[modems](dir_d60b8e8795161a141bba4403c07b6046.html)** **/** **[TinyGsmClientSaraR5.h](_tiny_gsm_client_sara_r5_8h.html)**
 u-blox SARA-R5 modem client and modem-trait definitions.
 
 **Author**

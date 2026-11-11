@@ -6,14 +6,14 @@ id: "_tiny_gsm_client_sequans_monarch_8h"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSequansMonarch.h"
-generated_at: "2026-10-27"
+source_file: "src/modems/TinyGsmClientSequansMonarch.h"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmClientSequansMonarch.h (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmClientSequansMonarch.h](_tiny_gsm_client_sequans_monarch_8h.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[modems](dir_d60b8e8795161a141bba4403c07b6046.html)** **/** **[TinyGsmClientSequansMonarch.h](_tiny_gsm_client_sequans_monarch_8h.html)**
 Sequans Monarch modem client and modem-trait definitions.
 
 **Author**

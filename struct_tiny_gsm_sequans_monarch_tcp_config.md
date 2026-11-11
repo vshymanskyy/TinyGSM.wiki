@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sequans_monarch_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSequansMonarch.h"
+source_file: "src/modems/TinyGsmClientSequansMonarch.h"
 source_line: 88
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -24,7 +24,7 @@ TCP behavior and limits for the Sequans Monarch.
 
 The send data command, SQNSSENDEXT, accepts up to 1500 bytes of input, but this is configured to send HEX, so only 1/2 of that is available.
 
-`#include <src/TinyGsmClientSequansMonarch.h>`
+`#include <src/modems/TinyGsmClientSequansMonarch.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 6, 750&gt;
 

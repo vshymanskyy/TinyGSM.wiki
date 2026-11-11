@@ -6,9 +6,9 @@ id: "class_tiny_gsm_b_g96_1_1_gsm_client_secure_b_g96"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientBG96.h"
+source_file: "src/modems/TinyGsmClientBG96.h"
 source_line: 199
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmBG96](class_tiny_gsm_b_g96.html)** **/** **[GsmClientSecureBG96](class_tiny_gsm_b_g96_1_1_gsm_client_secure_b_g96.html)**
 Inner secure client.
 
-`#include <src/TinyGsmClientBG96.h>`
+`#include <src/modems/TinyGsmClientBG96.h>`
 
 Inherits from GsmClientSecure&lt;GsmClientBG96, TinyGsmBG96&gt;
 

@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_m_c60_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientMC60.h"
+source_file: "src/modems/TinyGsmClientMC60.h"
 source_line: 58
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmMC60ModemConfig](struct_tiny_gsm_m_c60_modem_config.html)**
 Basic modem configurations for the Quectel MC60 and MC60E.
 
-`#include <src/TinyGsmClientMC60.h>`
+`#include <src/modems/TinyGsmClientMC60.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;MC60RegStatus&gt;
 

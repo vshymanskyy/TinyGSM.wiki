@@ -6,14 +6,14 @@ id: "_tiny_gsm_client_s_i_m70xx_8h"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM70xx.h"
-generated_at: "2026-10-27"
+source_file: "src/modems/TinyGsmClientSIM70xx.h"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmClientSIM70xx.h (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmClientSIM70xx.h](_tiny_gsm_client_s_i_m70xx_8h.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[modems](dir_d60b8e8795161a141bba4403c07b6046.html)** **/** **[TinyGsmClientSIM70xx.h](_tiny_gsm_client_s_i_m70xx_8h.html)**
 Shared SIM70xx modem client base types and helpers.
 
 **Author**

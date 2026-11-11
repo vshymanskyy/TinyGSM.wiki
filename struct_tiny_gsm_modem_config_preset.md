@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_modem_config_preset"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmModem.tpp"
+source_file: "src/mixins/TinyGsmModem.tpp"
 source_line: 24
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -19,7 +19,7 @@ Template class for modem config traits.
 
 Most modems share common defaults; this base lets modem-specific config structs specify only the values that differ.
 
-`#include <src/TinyGsmModem.tpp>`
+`#include <src/mixins/TinyGsmModem.tpp>`
 
 ## Public Types
 

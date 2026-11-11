@@ -6,9 +6,9 @@ id: "class_gsm_client"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmTCP.tpp"
+source_file: "src/mixins/TinyGsmTCP.tpp"
 source_line: 725
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -22,9 +22,9 @@ The TCP client class.
 
 <!-- end alert -->
 
-**Todo**: [todo](todo.html#_todo000026)
+**Todo**: [todo](todo.html#_todo000005)
 
-`#include <src/TinyGsmTCP.tpp>`
+`#include <src/mixins/TinyGsmTCP.tpp>`
 
 ## Client constructors and initialization
 

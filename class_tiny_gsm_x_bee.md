@@ -6,9 +6,9 @@ id: "class_tiny_gsm_x_bee"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientXBee.h"
+source_file: "src/modems/TinyGsmClientXBee.h"
 source_line: 196
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmXBee](class_tiny_gsm_x_bee.html)**
 Class for the Digi XBee family of modems.
 
-`#include <src/TinyGsmClientXBee.h>`
+`#include <src/modems/TinyGsmClientXBee.h>`
 
 Inherits from TinyGsmModem&lt;TinyGsmXBee, TinyGsmXBeeModemConfig&gt;, TinyGsmCellularData&lt;TinyGsmXBee&gt;, TinyGsmWifi&lt;TinyGsmXBee&gt;, TinyGsmTCP&lt;TinyGsmXBee, TinyGsmXBeeTcpConfig&gt;, TinyGsmSSL&lt;TinyGsmXBee, TinyGsmXBeeSslConfig&gt;, TinyGsmSMS&lt;TinyGsmXBee&gt;, TinyGsmBattery&lt;TinyGsmXBee&gt;, TinyGsmTemperature&lt;TinyGsmXBee&gt;
 
@@ -373,7 +373,7 @@ int16_t readResponseInt(uint32_t timeout_ms = 1000L)
 
 - **Parameters**:
   - **timeout_ms** The maximum time to wait for a response, in milliseconds.
-- **Return**: The response from the XBee module as an integer.
+- **Return**: The response from the XBee module as an integer, or -9999 if there is no response or an invalid character is encountered.
 
 ### function sendATGetString(GsmConstStr)
 
@@ -768,7 +768,7 @@ int16_t getSignalQuality()
 
 This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percent.
 
-- **Return**: The signal quality
+- **Return**: The signal quality, or -9999 if the modem does not respond or the response is invalid.
 
 #### function getLocalIP()
 
@@ -825,7 +825,7 @@ void streamDump(int16_t expected_len)
 
 This is good for discarding an expected number of characters from the stream without waiting a full timeout for each character.
 
-**Todo**: [todo](todo.html#_todo000024)
+**Todo**: [todo](todo.html#_todo000003)
 
 - **Parameters**:
   - **expected_len** The number of characters to discard from the stream.
@@ -1222,7 +1222,7 @@ int16_t getBattVoltage()
 
 <!-- end alert -->
 
-- **Return**: The battery voltage measured by the modem module.
+- **Return**: The battery voltage measured by the modem module, in millivolts, or -9999 if the modem didn&#x27;t respond or returned an invalid value.
 
 #### function getBattPercent()
 
@@ -1237,7 +1237,7 @@ int8_t getBattPercent()
 
 <!-- end alert -->
 
-- **Return**: The current battery percent.
+- **Return**: The current battery percent, or -99 if the modem does not respond or returns an invalid value.
 
 #### function getBattChargeState()
 
@@ -1247,7 +1247,7 @@ int8_t getBattPercent()
 int8_t getBattChargeState()
 ```
 
-- **Return**: The battery charge state.
+- **Return**: The battery charge state, or -99 if the modem does not respond or returns an invalid value.
 
 #### function getBattStats(int8_t &, int8_t &, int16_t &)
 
@@ -1258,10 +1258,10 @@ bool getBattStats(int8_t & chargeState, int8_t & percent, int16_t & milliVolts)
 ```
 
 - **Parameters**:
-  - **chargeState** A reference to an int to set to the battery charge state
-  - **percent** A reference to an int to set to the battery percent
-  - **milliVolts** A reference to an int to set to the battery voltage
-- **Return**: True if the battery stats were updated by the module, false otherwise.
+  - **chargeState** A reference to an int to set to the battery charge state, or -99 if unavailable, not valid, or not received.
+  - **percent** A reference to an int to set to the battery percent, or -99 if unavailable, not valid, or not received.
+  - **milliVolts** A reference to an int to set to the battery voltage in millivolts, or -9999 if unavailable, not valid, or not received.
+- **Return**: True only if all battery stats were received and are valid, false if any were not returned or not valid.
 
 ### Temperature functions
 
@@ -1273,7 +1273,7 @@ bool getBattStats(int8_t & chargeState, int8_t & percent, int16_t & milliVolts)
 float getTemperature()
 ```
 
-- **Return**: The modem chip temperature in degrees celsius.
+- **Return**: The modem chip temperature in degrees celsius, or -9999.0F if the modem does not respond or returns an invalid value.
 
 ---
 

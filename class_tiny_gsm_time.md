@@ -6,9 +6,9 @@ id: "class_tiny_gsm_time"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmTime.tpp"
+source_file: "src/mixins/TinyGsmTime.tpp"
 source_line: 45
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmTime](class_tiny_gsm_time.html)**
 The CRTP parent class for time printing and retrieval functions.
 
-`#include <src/TinyGsmTime.tpp>`
+`#include <src/mixins/TinyGsmTime.tpp>`
 
 ## Time functions
 

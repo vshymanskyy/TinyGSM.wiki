@@ -6,9 +6,9 @@ id: "class_tiny_gsm_calling"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmCalling.tpp"
+source_file: "src/mixins/TinyGsmCalling.tpp"
 source_line: 26
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmCalling](class_tiny_gsm_calling.html)**
 The CRTP parent class for voice and DTMF calling functions.
 
-`#include <src/TinyGsmCalling.tpp>`
+`#include <src/mixins/TinyGsmCalling.tpp>`
 
 ## Phone call functions
 

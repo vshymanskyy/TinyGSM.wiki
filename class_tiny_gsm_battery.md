@@ -6,9 +6,9 @@ id: "class_tiny_gsm_battery"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmBattery.tpp"
+source_file: "src/mixins/TinyGsmBattery.tpp"
 source_line: 27
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmBattery](class_tiny_gsm_battery.html)**
 The CRTP parent class for battery functions.
 
-`#include <src/TinyGsmBattery.tpp>`
+`#include <src/mixins/TinyGsmBattery.tpp>`
 
 ## Battery functions
 
@@ -45,7 +45,7 @@ int16_t getBattVoltage()
 
 <!-- end alert -->
 
-- **Return**: The battery voltage measured by the modem module.
+- **Return**: The battery voltage measured by the modem module, in millivolts, or -9999 if the modem didn&#x27;t respond or returned an invalid value.
 
 #### function getBattPercent()
 
@@ -60,7 +60,7 @@ int8_t getBattPercent()
 
 <!-- end alert -->
 
-- **Return**: The current battery percent.
+- **Return**: The current battery percent, or -99 if the modem does not respond or returns an invalid value.
 
 #### function getBattChargeState()
 
@@ -70,7 +70,7 @@ int8_t getBattPercent()
 int8_t getBattChargeState()
 ```
 
-- **Return**: The battery charge state.
+- **Return**: The battery charge state, or -99 if the modem does not respond or returns an invalid value.
 
 #### function getBattStats(int8_t &, int8_t &, int16_t &)
 
@@ -81,10 +81,10 @@ bool getBattStats(int8_t & chargeState, int8_t & percent, int16_t & milliVolts)
 ```
 
 - **Parameters**:
-  - **chargeState** A reference to an int to set to the battery charge state
-  - **percent** A reference to an int to set to the battery percent
-  - **milliVolts** A reference to an int to set to the battery voltage
-- **Return**: True if the battery stats were updated by the module, false otherwise.
+  - **chargeState** A reference to an int to set to the battery charge state, or -99 if unavailable, not valid, or not received.
+  - **percent** A reference to an int to set to the battery percent, or -99 if unavailable, not valid, or not received.
+  - **milliVolts** A reference to an int to set to the battery voltage in millivolts, or -9999 if unavailable, not valid, or not received.
+- **Return**: True only if all battery stats were received and are valid, false if any were not returned or not valid.
 
 ---
 

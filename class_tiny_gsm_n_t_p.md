@@ -6,9 +6,9 @@ id: "class_tiny_gsm_n_t_p"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmNTP.tpp"
+source_file: "src/mixins/TinyGsmNTP.tpp"
 source_line: 26
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmNTP](class_tiny_gsm_n_t_p.html)**
 The CRTP parent class for network time protocol (NTP) configuration and synchronization functions.
 
-`#include <src/TinyGsmNTP.tpp>`
+`#include <src/mixins/TinyGsmNTP.tpp>`
 
 ## NTP server functions
 

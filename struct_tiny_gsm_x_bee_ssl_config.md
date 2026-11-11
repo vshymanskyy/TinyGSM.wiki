@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_x_bee_ssl_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientXBee.h"
+source_file: "src/modems/TinyGsmClientXBee.h"
 source_line: 178
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmXBeeSslConfig](struct_tiny_gsm_x_bee_ssl_config.html)**
 SSL behavior and limits for Digi XBee and XBee3. All supported XBee modules support 3 SSL contexts in API mode, but only 1 ($0) in transparent mode.
 
-`#include <src/TinyGsmClientXBee.h>`
+`#include <src/modems/TinyGsmClientXBee.h>`
 
 Inherits from TinyGsmSslConfigPreset&lt;1&gt;
 

@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_x_bee_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientXBee.h"
+source_file: "src/modems/TinyGsmClientXBee.h"
 source_line: 163
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -19,7 +19,7 @@ TCP behavior and limits for the Digi XBee and XBee3.
 
 XBees do not support multiple sockets in transparent/command mode. The much more complicated API mode is needed. In API mode, 4-10 sockets can be supported, depending on the specific module.
 
-`#include <src/TinyGsmClientXBee.h>`
+`#include <src/modems/TinyGsmClientXBee.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::NoModemBuffer, TinyGsmTcpMuxMode::Static, 1, 1500, 75, 5&gt;
 

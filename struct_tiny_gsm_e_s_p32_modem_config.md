@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_e_s_p32_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientESP32.h"
+source_file: "src/modems/TinyGsmClientESP32.h"
 source_line: 63
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmESP32ModemConfig](struct_tiny_gsm_e_s_p32_modem_config.html)**
 Basic modem configurations for the ESP32.
 
-`#include <src/TinyGsmClientESP32.h>`
+`#include <src/modems/TinyGsmClientESP32.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;ESP32RegStatus&gt;
 

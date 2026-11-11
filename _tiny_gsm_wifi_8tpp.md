@@ -6,14 +6,14 @@ id: "_tiny_gsm_wifi_8tpp"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmWifi.tpp"
-generated_at: "2026-10-27"
+source_file: "src/mixins/TinyGsmWifi.tpp"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmWifi.tpp (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmWifi.tpp](_tiny_gsm_wifi_8tpp.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[mixins](dir_e05fbe12678fd277ef09f25a0f358606.html)** **/** **[TinyGsmWifi.tpp](_tiny_gsm_wifi_8tpp.html)**
 Wi-Fi connection helper mixin for supported modems.
 
 **Author**

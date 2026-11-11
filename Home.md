@@ -1,7 +1,7 @@
 <!--
 ---
 title: "TinyGSM Wiki Home"
-date: 2026-11-09
+date: 2026-11-11
 tags: [TinyGSM, wiki]
 ---
 -->
@@ -20,31 +20,8 @@ A small Arduino library for AT-command-based internet modules, that just works.
   - [ChangeLog](change_log.md)
   - [Todo List](todo.md)
   - [Deprecated List](deprecated.md)
-- [TinyGSM Examples](page_the_examples.md)
-  - [Basic Examples](page_examples_basic_connections.md)
-    - [HTTP Client](example_http_client.md)
-    - [HTTPS Client](example_https_client.md)
-    - [MQTT Client](example_mqtt_client.md)
-    - [Web Client](example_web_client.md)
-  - [Complex Connections](page_examples_complex_connections.md)
-    - [AWS IoT Core](example_aws_iot_core.md)
-    - [File Download](example_file_download.md)
-    - [Multiple Connections](example_multiple_connections.md)
-    - [Multiple Modules](example_multiple_modules.md)
-  - [Special Libraries](page_examples_special_libraries.md)
-    - [Blynk Client](example_blynk_client.md)
-  - [Library Features](page_examples_library_features.md)
-    - [All Functions](example_all_functions.md)
-    - [Capability Query](example_capability_query.md)
-  - [Use Cases](page_examples_use_cases.md)
-    - [Hologram Dash](example_hologram_dash.md)
-    - [SIM800 SSL Set Cert](example_sim800_ssl_set_cert.md)
-  - [TinyGSM Tools](page_the_tools.md)
-    - [AT Debug](tool_at_debug.md)
-    - [Diagnostics](tool_diagnostics.md)
-    - [Factory Reset](tool_factory_reset.md)
-    - [Espressif Firmware Update](tool_esp_update.md)
-    - [Test Build](tool_test_build.md)
+- [Examples](page_the_examples.md)
+- [TinyGSM Tools](page_the_tools.md)
 
 ## Supported Modules
 

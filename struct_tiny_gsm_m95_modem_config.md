@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_m95_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientM95.h"
+source_file: "src/modems/TinyGsmClientM95.h"
 source_line: 57
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmM95ModemConfig](struct_tiny_gsm_m95_modem_config.html)**
 Basic modem configurations for the Quectel M95.
 
-`#include <src/TinyGsmClientM95.h>`
+`#include <src/modems/TinyGsmClientM95.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;M95RegStatus&gt;
 

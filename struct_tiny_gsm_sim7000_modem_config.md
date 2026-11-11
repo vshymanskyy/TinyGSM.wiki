@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim7000_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7000.h"
+source_file: "src/modems/TinyGsmClientSIM7000.h"
 source_line: 40
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSim7000ModemConfig](struct_tiny_gsm_sim7000_modem_config.html)**
 Basic modem configurations for the SIMCom SIM7000.
 
-`#include <src/TinyGsmClientSIM7000.h>`
+`#include <src/modems/TinyGsmClientSIM7000.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;Sim70xxRegStatus&gt;
 

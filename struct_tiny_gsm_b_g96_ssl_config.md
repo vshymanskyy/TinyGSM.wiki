@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_b_g96_ssl_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientBG96.h"
+source_file: "src/modems/TinyGsmClientBG96.h"
 source_line: 100
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -19,7 +19,7 @@ SSL behavior and limits for Quectel BG96 and BG95.
 
 The module supports 6 SSL contexts (0-5).
 
-`#include <src/TinyGsmClientBG96.h>`
+`#include <src/modems/TinyGsmClientBG96.h>`
 
 Inherits from TinyGsmSslConfigPreset&lt;6&gt;
 

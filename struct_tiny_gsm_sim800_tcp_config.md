@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim800_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM800.h"
+source_file: "src/modems/TinyGsmClientSIM800.h"
 source_line: 97
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,9 +17,9 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim800TcpConfig](struct_tiny_gsm_sim800_tcp_config.html)**
 TCP behavior and limits for SIMCom SIM800 variants.
 
-**Todo**: [todo](todo.html#_todo000020)
+**Todo**: [todo](todo.html#_todo000025)
 
-`#include <src/TinyGsmClientSIM800.h>`
+`#include <src/modems/TinyGsmClientSIM800.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 8&gt;
 

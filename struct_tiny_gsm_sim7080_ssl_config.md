@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim7080_ssl_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7080.h"
+source_file: "src/modems/TinyGsmClientSIM7080.h"
 source_line: 98
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSim7080SslConfig](struct_tiny_gsm_sim7080_ssl_config.html)**
 SSL behavior and limits for the SIMCom SIM7080 modem family. The module supports 6 SSL contexts (0-5).
 
-`#include <src/TinyGsmClientSIM7080.h>`
+`#include <src/modems/TinyGsmClientSIM7080.h>`
 
 Inherits from TinyGsmSslConfigPreset&lt;6&gt;
 

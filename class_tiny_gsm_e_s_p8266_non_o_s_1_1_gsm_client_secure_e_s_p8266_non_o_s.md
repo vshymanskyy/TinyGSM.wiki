@@ -6,9 +6,9 @@ id: "class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientESP8266NonOS.h"
-source_line: 210
-generated_at: "2026-11-09"
+source_file: "src/modems/TinyGsmClientESP8266NonOS.h"
+source_line: 205
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmESP8266NonOS](class_tiny_gsm_e_s_p8266_non_o_s.html)** **/** **[GsmClientESP8266NonOS](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_e_s_p8266_non_o_s.html)** **/** **[TinyGsmESP8266NonOS::GsmClientSecureESP8266NonOS](class_tiny_gsm_e_s_p8266_non_o_s_1_1_gsm_client_secure_e_s_p8266_non_o_s.html)**
 Inner secure client.
 
-`#include <src/TinyGsmClientESP8266NonOS.h>`
+`#include <src/modems/TinyGsmClientESP8266NonOS.h>`
 
 Inherits from TinyGsmESP8266NonOS::GsmClientESP8266NonOS
 

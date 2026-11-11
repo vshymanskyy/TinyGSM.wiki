@@ -6,9 +6,9 @@ id: "class_tiny_gsm_e_s_p8266"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientESP8266.h"
+source_file: "src/modems/TinyGsmClientESP8266.h"
 source_line: 131
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -22,7 +22,7 @@ Class for the Espressif ESP8266 modem, which is a Wi-Fi module with SSL support.
 
 <!-- end alert -->
 
-`#include <src/TinyGsmClientESP8266.h>`
+`#include <src/modems/TinyGsmClientESP8266.h>`
 
 Inherits from TinyGsmEspressif&lt;TinyGsmESP8266, TinyGsmESP8266ModemConfig&gt;, TinyGsmTCP&lt;TinyGsmESP8266, TinyGsmESP8266TcpConfig&gt;, TinyGsmSSL&lt;TinyGsmESP8266, TinyGsmESP8266SslConfig&gt;, TinyGsmTime&lt;TinyGsmESP8266&gt;, TinyGsmNTP&lt;TinyGsmESP8266&gt;
 
@@ -556,7 +556,7 @@ int16_t getSignalQuality()
 
 This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percent.
 
-- **Return**: The signal quality
+- **Return**: The signal quality, or -9999 if the modem does not respond or the response is invalid.
 
 #### function getLocalIP()
 
@@ -616,7 +616,7 @@ void streamClear()
 
 <!-- end alert -->
 
-**Todo**: [todo](todo.html#_todo000023)
+**Todo**: [todo](todo.html#_todo000002)
 
 #### function streamDump(int16_t)
 
@@ -628,7 +628,7 @@ void streamDump(int16_t expected_len)
 
 This is good for discarding an expected number of characters from the stream without waiting a full timeout for each character.
 
-**Todo**: [todo](todo.html#_todo000024)
+**Todo**: [todo](todo.html#_todo000003)
 
 - **Parameters**:
   - **expected_len** The number of characters to discard from the stream.

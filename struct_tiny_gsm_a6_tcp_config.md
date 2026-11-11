@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_a6_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientA6.h"
+source_file: "src/modems/TinyGsmClientA6.h"
 source_line: 77
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmA6TcpConfig](struct_tiny_gsm_a6_tcp_config.html)**
 TCP behavior and limits for the A6 and A7 modems.
 
-`#include <src/TinyGsmClientA6.h>`
+`#include <src/modems/TinyGsmClientA6.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::NoModemBuffer, TinyGsmTcpMuxMode::Dynamic, 8, 1024, 75, 1&gt;
 

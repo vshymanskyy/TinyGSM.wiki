@@ -6,14 +6,14 @@ id: "_tiny_gsm_client_s_i_m800_8h"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM800.h"
-generated_at: "2026-10-27"
+source_file: "src/modems/TinyGsmClientSIM800.h"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmClientSIM800.h (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmClientSIM800.h](_tiny_gsm_client_s_i_m800_8h.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[modems](dir_d60b8e8795161a141bba4403c07b6046.html)** **/** **[TinyGsmClientSIM800.h](_tiny_gsm_client_s_i_m800_8h.html)**
 SIM800-family modem client and modem-trait definitions.
 
 **Author**

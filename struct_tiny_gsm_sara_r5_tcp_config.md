@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sara_r5_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSaraR5.h"
+source_file: "src/modems/TinyGsmClientSaraR5.h"
 source_line: 114
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -26,7 +26,7 @@ Per the manual, 7 standard sockets can be managed. I **think** all sockets can b
 
 The send data command, USOWR, accepts up to 1024 bytes in "normal" and "binary extended" modes and up to 512 bytes in "HEX" mode.
 
-`#include <src/TinyGsmClientSaraR5.h>`
+`#include <src/modems/TinyGsmClientSaraR5.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Dynamic, 7, 1024, 120&gt;
 

@@ -6,9 +6,9 @@ id: "class_tiny_gsm_t_c_p"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmTCP.tpp"
+source_file: "src/mixins/TinyGsmTCP.tpp"
 source_line: 103
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmTCP](class_tiny_gsm_t_c_p.html)**
 The CRTP parent class for TCP functions of the modem.
 
-`#include <src/TinyGsmTCP.tpp>`
+`#include <src/mixins/TinyGsmTCP.tpp>`
 
 ## Socket listening functions
 

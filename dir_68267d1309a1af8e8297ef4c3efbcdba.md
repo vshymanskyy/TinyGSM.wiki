@@ -1,67 +1,36 @@
 <!--
 ---
 title: "src"
-description: "Contains the source code for the TinyGSM library."
 id: "dir_68267d1309a1af8e8297ef4c3efbcdba"
 kind: "dir"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/"
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
 # src (dir)
 
 **Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)**
-Contains the source code for the TinyGSM library.
+This folder contains the source code for the TinyGSM library.
+
+## Directories
+
+| Name |
+| --- |
+| **mixins** |
+| **modems** |
 
 ## Files
 
 | Name |
 | --- |
 | **TinyGSM.h** |
-| **TinyGsmBattery.tpp** |
-| **TinyGsmBluetooth.tpp** |
-| **TinyGsmCalling.tpp** |
 | **TinyGsmCapabilities.h** |
-| **TinyGsmCellularData.tpp** |
 | **TinyGsmClient.h** |
-| **TinyGsmClientA6.h** |
-| **TinyGsmClientA7672x.h** |
-| **TinyGsmClientBG96.h** |
-| **TinyGsmClientESP32.h** |
-| **TinyGsmClientESP8266.h** |
-| **TinyGsmClientESP8266NonOS.h** |
-| **TinyGsmClientEspressif.h** |
-| **TinyGsmClientM590.h** |
-| **TinyGsmClientM95.h** |
-| **TinyGsmClientMC60.h** |
-| **TinyGsmClientSaraR4.h** |
-| **TinyGsmClientSaraR5.h** |
-| **TinyGsmClientSequansMonarch.h** |
-| **TinyGsmClientSIM5360.h** |
-| **TinyGsmClientSIM7000.h** |
-| **TinyGsmClientSIM7000SSL.h** |
-| **TinyGsmClientSIM7080.h** |
-| **TinyGsmClientSIM70xx.h** |
-| **TinyGsmClientSIM7600.h** |
-| **TinyGsmClientSIM800.h** |
-| **TinyGsmClientSIM808.h** |
-| **TinyGsmClientUBLOX.h** |
-| **TinyGsmClientXBee.h** |
 | **TinyGsmCommon.h** |
 | **TinyGsmFifo.h** |
-| **TinyGsmGPS.tpp** |
-| **TinyGsmGSMLocation.tpp** |
-| **TinyGsmModem.tpp** |
-| **TinyGsmNTP.tpp** |
-| **TinyGsmSMS.tpp** |
-| **TinyGsmSSL.tpp** |
-| **TinyGsmTCP.tpp** |
-| **TinyGsmTemperature.tpp** |
-| **TinyGsmTime.tpp** |
-| **TinyGsmWifi.tpp** |
 
 ---
 

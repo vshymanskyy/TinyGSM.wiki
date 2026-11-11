@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sequans_monarch"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSequansMonarch.h"
+source_file: "src/modems/TinyGsmClientSequansMonarch.h"
 source_line: 121
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.html)**
 Class for the Sequans Monarch.
 
-`#include <src/TinyGsmClientSequansMonarch.h>`
+`#include <src/modems/TinyGsmClientSequansMonarch.h>`
 
 Inherits from TinyGsmModem&lt;TinyGsmSequansMonarch, TinyGsmSequansMonarchModemConfig&gt;, TinyGsmCellularData&lt;TinyGsmSequansMonarch&gt;, TinyGsmTCP&lt;TinyGsmSequansMonarch, TinyGsmSequansMonarchTcpConfig&gt;, TinyGsmCalling&lt;TinyGsmSequansMonarch&gt;, TinyGsmSMS&lt;TinyGsmSequansMonarch&gt;, TinyGsmTime&lt;TinyGsmSequansMonarch&gt;, TinyGsmTemperature&lt;TinyGsmSequansMonarch&gt;
 
@@ -532,7 +532,7 @@ int16_t getSignalQuality()
 
 This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percent.
 
-- **Return**: The signal quality
+- **Return**: The signal quality, or -9999 if the modem does not respond or the response is invalid.
 
 #### function getLocalIP()
 
@@ -592,7 +592,7 @@ void streamClear()
 
 <!-- end alert -->
 
-**Todo**: [todo](todo.html#_todo000023)
+**Todo**: [todo](todo.html#_todo000002)
 
 #### function streamDump(int16_t)
 
@@ -604,7 +604,7 @@ void streamDump(int16_t expected_len)
 
 This is good for discarding an expected number of characters from the stream without waiting a full timeout for each character.
 
-**Todo**: [todo](todo.html#_todo000024)
+**Todo**: [todo](todo.html#_todo000003)
 
 - **Parameters**:
   - **expected_len** The number of characters to discard from the stream.
@@ -947,7 +947,7 @@ uint32_t getNetworkEpoch(TinyGSM_EpochStart epoch = <a href="_tiny_gsm_time_8tpp
 float getTemperature()
 ```
 
-- **Return**: The modem chip temperature in degrees celsius.
+- **Return**: The modem chip temperature in degrees celsius, or -9999.0F if the modem does not respond or returns an invalid value.
 
 ---
 

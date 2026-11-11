@@ -6,9 +6,9 @@ id: "class_tiny_gsm_m_c60_1_1_gsm_client_m_c60"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientMC60.h"
+source_file: "src/modems/TinyGsmClientMC60.h"
 source_line: 118
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmMC60](class_tiny_gsm_m_c60.html)** **/** **[GsmClientMC60](class_tiny_gsm_m_c60_1_1_gsm_client_m_c60.html)**
 Inner client.
 
-`#include <src/TinyGsmClientMC60.h>`
+`#include <src/modems/TinyGsmClientMC60.h>`
 
 Inherits from GsmClient&lt;TinyGsmMC60, TinyGsmMC60TcpConfig&gt;
 

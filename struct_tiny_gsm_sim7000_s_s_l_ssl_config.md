@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim7000_s_s_l_ssl_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7000SSL.h"
+source_file: "src/modems/TinyGsmClientSIM7000SSL.h"
 source_line: 80
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSim7000SSLSslConfig](struct_tiny_gsm_sim7000_s_s_l_ssl_config.html)**
 SSL behavior and limits for SIMCom SIM7000 (SSL toolkit). The module supports 6 SSL contexts (0-5).
 
-`#include <src/TinyGsmClientSIM7000SSL.h>`
+`#include <src/modems/TinyGsmClientSIM7000SSL.h>`
 
 Inherits from TinyGsmSslConfigPreset&lt;6&gt;
 

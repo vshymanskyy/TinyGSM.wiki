@@ -6,9 +6,9 @@ id: "class_tiny_gsm_m590"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientM590.h"
+source_file: "src/modems/TinyGsmClientM590.h"
 source_line: 86
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmM590](class_tiny_gsm_m590.html)**
 Class for the Neoway M590.
 
-`#include <src/TinyGsmClientM590.h>`
+`#include <src/modems/TinyGsmClientM590.h>`
 
 Inherits from TinyGsmModem&lt;TinyGsmM590, TinyGsmM590ModemConfig&gt;, TinyGsmCellularData&lt;TinyGsmM590&gt;, TinyGsmTCP&lt;TinyGsmM590, TinyGsmM590TcpConfig&gt;, TinyGsmSMS&lt;TinyGsmM590&gt;, TinyGsmTime&lt;TinyGsmM590&gt;
 
@@ -505,7 +505,7 @@ int16_t getSignalQuality()
 
 This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percent.
 
-- **Return**: The signal quality
+- **Return**: The signal quality, or -9999 if the modem does not respond or the response is invalid.
 
 #### function getLocalIP()
 
@@ -565,7 +565,7 @@ void streamClear()
 
 <!-- end alert -->
 
-**Todo**: [todo](todo.html#_todo000023)
+**Todo**: [todo](todo.html#_todo000002)
 
 #### function streamDump(int16_t)
 
@@ -577,7 +577,7 @@ void streamDump(int16_t expected_len)
 
 This is good for discarding an expected number of characters from the stream without waiting a full timeout for each character.
 
-**Todo**: [todo](todo.html#_todo000024)
+**Todo**: [todo](todo.html#_todo000003)
 
 - **Parameters**:
   - **expected_len** The number of characters to discard from the stream.

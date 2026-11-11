@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_e_s_p8266_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientESP8266.h"
+source_file: "src/modems/TinyGsmClientESP8266.h"
 source_line: 64
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmESP8266ModemConfig](struct_tiny_gsm_e_s_p8266_modem_config.html)**
 Basic modem configurations for the ESP8266.
 
-`#include <src/TinyGsmClientESP8266.h>`
+`#include <src/modems/TinyGsmClientESP8266.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;ESP8266RegStatus&gt;
 

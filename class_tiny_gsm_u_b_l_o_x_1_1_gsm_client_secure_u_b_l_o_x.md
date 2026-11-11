@@ -6,9 +6,9 @@ id: "class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_secure_u_b_l_o_x"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientUBLOX.h"
-source_line: 232
-generated_at: "2026-11-09"
+source_file: "src/modems/TinyGsmClientUBLOX.h"
+source_line: 235
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmUBLOX](class_tiny_gsm_u_b_l_o_x.html)** **/** **[GsmClientUBLOX](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_u_b_l_o_x.html)** **/** **[TinyGsmUBLOX::GsmClientSecureUBLOX](class_tiny_gsm_u_b_l_o_x_1_1_gsm_client_secure_u_b_l_o_x.html)**
 Inner secure client.
 
-`#include <src/TinyGsmClientUBLOX.h>`
+`#include <src/modems/TinyGsmClientUBLOX.h>`
 
 Inherits from TinyGsmUBLOX::GsmClientUBLOX
 

@@ -6,9 +6,9 @@ id: "class_tiny_gsm_e_s_p32_1_1_gsm_client_secure_e_s_p32"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientESP32.h"
+source_file: "src/modems/TinyGsmClientESP32.h"
 source_line: 244
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmESP32](class_tiny_gsm_e_s_p32.html)** **/** **[GsmClientSecureESP32](class_tiny_gsm_e_s_p32_1_1_gsm_client_secure_e_s_p32.html)**
 Inner secure client.
 
-`#include <src/TinyGsmClientESP32.h>`
+`#include <src/modems/TinyGsmClientESP32.h>`
 
 Inherits from GsmClientSecure&lt;GsmClientESP32, TinyGsmESP32&gt;
 

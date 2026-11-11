@@ -6,7 +6,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "README.md"
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -105,7 +105,7 @@ Watch this repo for new updates! And of course, contributions are welcome ;)
 1. Ensure the SIM card is correctly inserted into the module
 2. Ensure that GSM antenna is firmly attached
 3. Ensure that you have a stable power supply to the module of at least **2A**.
-4. Check if serial connection is working (Hardware Serial is recommended) Send an `AT` command using [this sketch](tool_at_debug.md#md_extras_2tools_2_a_t___debug_2_read_me)
+4. Check if serial connection is working (Hardware Serial is recommended) Send an `AT` command using [this sketch](dir_d16b14314c98454f97e9576c36721267.md)
 5. Try out the [WebClient](https://github.com/vshymanskyy/TinyGSM/blob/master/examples/WebClient/WebClient.ino) example
 
 ### Writing your own code
@@ -166,7 +166,7 @@ This library *does not* support any sort of &quot;hardware&quot; or pin-level co
 
 ## API Reference
 
-For cellular data streams, this library provides the standard [Arduino Client](https://www.arduino.cc/en/Reference/ClientConstructor) interface. For additional functions, please refer to [this example sketch](example_all_functions.md#md_examples_2_all_functions_2_read_me)
+For cellular data streams, this library provides the standard [Arduino Client](https://www.arduino.cc/en/Reference/ClientConstructor) interface. For additional functions, please refer to [this example sketch](dir_777aad7010e9ee4ab6ae7053f4c00e54.md)
 
 ## Troubleshooting
 

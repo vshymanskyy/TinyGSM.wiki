@@ -6,9 +6,9 @@ id: "class_tiny_gsm_bluetooth"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmBluetooth.tpp"
+source_file: "src/mixins/TinyGsmBluetooth.tpp"
 source_line: 27
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmBluetooth](class_tiny_gsm_bluetooth.html)**
 The CRTP parent class for Bluetooth functions.
 
-`#include <src/TinyGsmBluetooth.tpp>`
+`#include <src/mixins/TinyGsmBluetooth.tpp>`
 
 ## Bluetooth functions
 

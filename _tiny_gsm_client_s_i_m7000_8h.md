@@ -6,14 +6,14 @@ id: "_tiny_gsm_client_s_i_m7000_8h"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7000.h"
-generated_at: "2026-10-27"
+source_file: "src/modems/TinyGsmClientSIM7000.h"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmClientSIM7000.h (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmClientSIM7000.h](_tiny_gsm_client_s_i_m7000_8h.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[modems](dir_d60b8e8795161a141bba4403c07b6046.html)** **/** **[TinyGsmClientSIM7000.h](_tiny_gsm_client_s_i_m7000_8h.html)**
 SIM7000 modem client and modem-trait definitions.
 
 **Author**

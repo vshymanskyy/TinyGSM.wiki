@@ -6,9 +6,9 @@ id: "class_tiny_gsm_s_s_l"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmSSL.tpp"
+source_file: "src/mixins/TinyGsmSSL.tpp"
 source_line: 192
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSSL](class_tiny_gsm_s_s_l.html)**
 The CRTP parent class for Secure Socket Layer (SSL) functions.
 
-`#include <src/TinyGsmSSL.tpp>`
+`#include <src/mixins/TinyGsmSSL.tpp>`
 
 ## Public Types
 

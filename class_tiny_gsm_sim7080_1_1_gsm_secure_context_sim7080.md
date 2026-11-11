@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sim7080_1_1_gsm_secure_context_sim7080"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7080.h"
-source_line: 283
-generated_at: "2026-11-09"
+source_file: "src/modems/TinyGsmClientSIM7080.h"
+source_line: 288
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim7080](class_tiny_gsm_sim7080.html)** **/** **[GsmSecureContextSim7080](class_tiny_gsm_sim7080_1_1_gsm_secure_context_sim7080.html)**
 Inner secure context.
 
-`#include <src/TinyGsmClientSIM7080.h>`
+`#include <src/modems/TinyGsmClientSIM7080.h>`
 
 Inherits from GsmSecureContext&lt;TinyGsmSim7080, TinyGsmSim7080SslConfig&gt;
 

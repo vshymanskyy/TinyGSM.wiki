@@ -6,9 +6,9 @@ id: "class_tiny_gsm_a7672_x_1_1_gsm_client_a7672_x"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientA7672x.h"
+source_file: "src/modems/TinyGsmClientA7672x.h"
 source_line: 157
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmA7672X](class_tiny_gsm_a7672_x.html)** **/** **[GsmClientA7672X](class_tiny_gsm_a7672_x_1_1_gsm_client_a7672_x.html)**
 Inner client.
 
-`#include <src/TinyGsmClientA7672x.h>`
+`#include <src/modems/TinyGsmClientA7672x.h>`
 
 Inherits from GsmClient&lt;TinyGsmA7672X, TinyGsmA7672XTcpConfig&gt;
 

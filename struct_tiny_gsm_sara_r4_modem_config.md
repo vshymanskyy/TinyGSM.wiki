@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sara_r4_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSaraR4.h"
+source_file: "src/modems/TinyGsmClientSaraR4.h"
 source_line: 68
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSaraR4ModemConfig](struct_tiny_gsm_sara_r4_modem_config.html)**
 Basic modem configurations for the u-blox SARA-R4.
 
-`#include <src/TinyGsmClientSaraR4.h>`
+`#include <src/modems/TinyGsmClientSaraR4.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;SaraR4RegStatus&gt;
 

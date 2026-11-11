@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_a7672_x_ssl_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientA7672x.h"
+source_file: "src/modems/TinyGsmClientA7672x.h"
 source_line: 111
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmA7672XSslConfig](struct_tiny_gsm_a7672_x_ssl_config.html)**
 SSL behavior and limits for SIMCom A7672 modules. The module supports 10 SSL contexts.
 
-`#include <src/TinyGsmClientA7672x.h>`
+`#include <src/modems/TinyGsmClientA7672x.h>`
 
 Inherits from TinyGsmSslConfigPreset&lt;10&gt;
 

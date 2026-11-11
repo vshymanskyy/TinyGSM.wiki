@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim7000_s_s_l_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7000SSL.h"
+source_file: "src/modems/TinyGsmClientSIM7000SSL.h"
 source_line: 68
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,11 +17,11 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim7000SSLTcpConfig](struct_tiny_gsm_sim7000_s_s_l_tcp_config.html)**
 TCP behavior and limits for the SIMCom SIM7000 (SSL toolkit).
 
-**Todo**: [todo](todo.html#_todo000015)
+**Todo**: [todo](todo.html#_todo000020)
 
 The SIM7000 manual doesn't specify the max size for CASEND, but the SIM7080 takes up to 1460, so we'll use that.
 
-`#include <src/TinyGsmClientSIM7000SSL.h>`
+`#include <src/modems/TinyGsmClientSIM7000SSL.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 8, 1460&gt;
 

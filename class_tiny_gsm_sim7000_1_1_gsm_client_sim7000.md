@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sim7000_1_1_gsm_client_sim7000"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7000.h"
+source_file: "src/modems/TinyGsmClientSIM7000.h"
 source_line: 94
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim7000](class_tiny_gsm_sim7000.html)** **/** **[GsmClientSim7000](class_tiny_gsm_sim7000_1_1_gsm_client_sim7000.html)**
 Inner client.
 
-`#include <src/TinyGsmClientSIM7000.h>`
+`#include <src/modems/TinyGsmClientSIM7000.h>`
 
 Inherits from GsmClient&lt;TinyGsmSim7000, TinyGsmSim7000TcpConfig&gt;
 

@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_m590_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientM590.h"
+source_file: "src/modems/TinyGsmClientM590.h"
 source_line: 58
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmM590ModemConfig](struct_tiny_gsm_m590_modem_config.html)**
 Basic modem configurations for the Neoway M590.
 
-`#include <src/TinyGsmClientM590.h>`
+`#include <src/modems/TinyGsmClientM590.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;M590RegStatus&gt;
 

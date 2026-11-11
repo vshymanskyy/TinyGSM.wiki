@@ -6,9 +6,9 @@ id: "class_tiny_gsm_cellular_data"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmCellularData.tpp"
-source_line: 44
-generated_at: "2026-10-27"
+source_file: "src/mixins/TinyGsmCellularData.tpp"
+source_line: 50
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmCellularData](class_tiny_gsm_cellular_data.html)**
 The CRTP parent class for SIM card, cellular network and cellular data functions.
 
-`#include <src/TinyGsmCellularData.tpp>`
+`#include <src/mixins/TinyGsmCellularData.tpp>`
 
 ## SIM card functions
 

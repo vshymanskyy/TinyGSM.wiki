@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sim5360_1_1_gsm_client_sim5360"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM5360.h"
+source_file: "src/modems/TinyGsmClientSIM5360.h"
 source_line: 127
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim5360](class_tiny_gsm_sim5360.html)** **/** **[GsmClientSim5360](class_tiny_gsm_sim5360_1_1_gsm_client_sim5360.html)**
 Inner client.
 
-`#include <src/TinyGsmClientSIM5360.h>`
+`#include <src/modems/TinyGsmClientSIM5360.h>`
 
 Inherits from GsmClient&lt;TinyGsmSim5360, TinyGsmSim5360TcpConfig&gt;
 

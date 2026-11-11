@@ -6,9 +6,9 @@ id: "class_tiny_gsm_wifi"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmWifi.tpp"
+source_file: "src/mixins/TinyGsmWifi.tpp"
 source_line: 25
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmWifi](class_tiny_gsm_wifi.html)**
 The CRTP parent class for WiFi functions.
 
-`#include <src/TinyGsmWifi.tpp>`
+`#include <src/mixins/TinyGsmWifi.tpp>`
 
 ## WiFi functions
 

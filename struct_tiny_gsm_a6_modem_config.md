@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_a6_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientA6.h"
+source_file: "src/modems/TinyGsmClientA6.h"
 source_line: 58
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmA6ModemConfig](struct_tiny_gsm_a6_modem_config.html)**
 Basic modem configurations for the A6 and A7 modems.
 
-`#include <src/TinyGsmClientA6.h>`
+`#include <src/modems/TinyGsmClientA6.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;A6RegStatus&gt;
 

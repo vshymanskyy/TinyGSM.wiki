@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_m_c60_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientMC60.h"
+source_file: "src/modems/TinyGsmClientMC60.h"
 source_line: 81
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -19,7 +19,7 @@ TCP behavior and limits for the Quectel MC60 and MC60E.
 
 The send data commands, QISEND and QSSLSEND, both accept up to 1460 bytes of input.
 
-`#include <src/TinyGsmClientMC60.h>`
+`#include <src/modems/TinyGsmClientMC60.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadNoCheck, TinyGsmTcpMuxMode::Static, 6, 1460, 75, 75&gt;
 

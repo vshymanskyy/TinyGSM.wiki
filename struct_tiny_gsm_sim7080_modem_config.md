@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim7080_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7080.h"
+source_file: "src/modems/TinyGsmClientSIM7080.h"
 source_line: 45
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSim7080ModemConfig](struct_tiny_gsm_sim7080_modem_config.html)**
 Basic modem configurations for the SIMCom SIM7080 modem family.
 
-`#include <src/TinyGsmClientSIM7080.h>`
+`#include <src/modems/TinyGsmClientSIM7080.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;Sim70xxRegStatus&gt;
 

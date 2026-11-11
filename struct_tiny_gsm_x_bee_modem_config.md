@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_x_bee_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientXBee.h"
+source_file: "src/modems/TinyGsmClientXBee.h"
 source_line: 135
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmXBeeModemConfig](struct_tiny_gsm_x_bee_modem_config.html)**
 Basic modem configurations for the Digi XBee and XBee3.
 
-`#include <src/TinyGsmClientXBee.h>`
+`#include <src/modems/TinyGsmClientXBee.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;XBeeRegStatus&gt;
 

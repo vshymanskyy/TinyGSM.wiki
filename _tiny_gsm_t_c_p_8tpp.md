@@ -6,14 +6,14 @@ id: "_tiny_gsm_t_c_p_8tpp"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmTCP.tpp"
-generated_at: "2026-11-09"
+source_file: "src/mixins/TinyGsmTCP.tpp"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmTCP.tpp (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[mixins](dir_e05fbe12678fd277ef09f25a0f358606.html)** **/** **[TinyGsmTCP.tpp](_tiny_gsm_t_c_p_8tpp.html)**
 TCP socket helper mixin and socket trait presets.
 
 **Author**

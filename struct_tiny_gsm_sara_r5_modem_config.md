@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sara_r5_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSaraR5.h"
+source_file: "src/modems/TinyGsmClientSaraR5.h"
 source_line: 89
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSaraR5ModemConfig](struct_tiny_gsm_sara_r5_modem_config.html)**
 Basic modem configurations for the SARA-R5.
 
-`#include <src/TinyGsmClientSaraR5.h>`
+`#include <src/modems/TinyGsmClientSaraR5.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;SaraR5RegStatus&gt;
 

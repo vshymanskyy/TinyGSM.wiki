@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim5360_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM5360.h"
+source_file: "src/modems/TinyGsmClientSIM5360.h"
 source_line: 55
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSim5360ModemConfig](struct_tiny_gsm_sim5360_modem_config.html)**
 Basic modem configurations for the SIMCom SIM5360 modem family.
 
-`#include <src/TinyGsmClientSIM5360.h>`
+`#include <src/modems/TinyGsmClientSIM5360.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;Sim5360RegStatus&gt;
 

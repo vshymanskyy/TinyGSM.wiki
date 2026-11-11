@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM800.h"
+source_file: "src/modems/TinyGsmClientSIM800.h"
 source_line: 206
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim800](class_tiny_gsm_sim800.html)** **/** **[GsmClientSim800](class_tiny_gsm_sim800_1_1_gsm_client_sim800.html)** **/** **[TinyGsmSim800::GsmClientSecureSim800](class_tiny_gsm_sim800_1_1_gsm_client_secure_sim800.html)**
 Inner secure client.
 
-`#include <src/TinyGsmClientSIM800.h>`
+`#include <src/modems/TinyGsmClientSIM800.h>`
 
 Inherits from TinyGsmSim800::GsmClientSim800
 

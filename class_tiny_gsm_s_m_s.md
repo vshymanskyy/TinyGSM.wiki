@@ -6,9 +6,9 @@ id: "class_tiny_gsm_s_m_s"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmSMS.tpp"
+source_file: "src/mixins/TinyGsmSMS.tpp"
 source_line: 25
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSMS](class_tiny_gsm_s_m_s.html)**
 The CRTP parent class for Short Message Service (SMS) functions.
 
-`#include <src/TinyGsmSMS.tpp>`
+`#include <src/mixins/TinyGsmSMS.tpp>`
 
 ## Text messaging (SMS) functions
 

@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_e_s_p32_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientESP32.h"
+source_file: "src/modems/TinyGsmClientESP32.h"
 source_line: 100
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -21,7 +21,7 @@ NOTE: There's a total limit of 5 sockets, any of them can be SSL. BUT the manual
 
 The ESP32 devices can receive 8192 bytes and send 2920 bytes at most in one single transmission.
 
-`#include <src/TinyGsmClientESP32.h>`
+`#include <src/modems/TinyGsmClientESP32.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 5, 2920, 75, 5&gt;
 

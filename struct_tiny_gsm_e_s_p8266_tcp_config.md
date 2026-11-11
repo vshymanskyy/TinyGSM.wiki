@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_e_s_p8266_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientESP8266.h"
+source_file: "src/modems/TinyGsmClientESP8266.h"
 source_line: 101
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -21,7 +21,7 @@ NOTE: There's a total limit of 5 sockets, any of them can be SSL. BUT the manual
 
 The ESP8266 devices can receive 2048 bytes and send 1460 bytes at most in a single transmission.
 
-`#include <src/TinyGsmClientESP8266.h>`
+`#include <src/modems/TinyGsmClientESP8266.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::NoModemBuffer, TinyGsmTcpMuxMode::Static, 5, 1460, 75, 5&gt;
 

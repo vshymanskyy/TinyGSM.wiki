@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_u_b_l_o_x_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientUBLOX.h"
+source_file: "src/modems/TinyGsmClientUBLOX.h"
 source_line: 93
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -26,7 +26,7 @@ Most modules using this protocol support 7 sockets, the LEON-G1 supports 16. I *
 
 The send data command, USOWR, accepts up to 1024 bytes in "normal" and "binary extended" modes and up to 512 bytes in "HEX" mode.
 
-`#include <src/TinyGsmClientUBLOX.h>`
+`#include <src/modems/TinyGsmClientUBLOX.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Dynamic, 7, 1024, 120&gt;
 

@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSequansMonarch.h"
+source_file: "src/modems/TinyGsmClientSequansMonarch.h"
 source_line: 227
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.html)** **/** **[GsmClientSequansMonarch](class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch.html)** **/** **[TinyGsmSequansMonarch::GsmClientSecureSequansMonarch](class_tiny_gsm_sequans_monarch_1_1_gsm_client_secure_sequans_monarch.html)**
 Inner secure client.
 
-`#include <src/TinyGsmClientSequansMonarch.h>`
+`#include <src/modems/TinyGsmClientSequansMonarch.h>`
 
 Inherits from TinyGsmSequansMonarch::GsmClientSequansMonarch
 

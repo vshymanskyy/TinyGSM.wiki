@@ -7,13 +7,13 @@ kind: "example"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
 # Multiple_Modules.ino (example)
 
-This example shows how to use two different modems together in the same code.The key thing to notice is that instead of defining the modem type and including the [TinyGsmClient.h](_tiny_gsm_client_8h.md) file, it includes the specific modem headers. The global aliases `TinyGsm`, `TinyGsmClient`, and `TinyGsmClientSecure` select only one modem type. Use each modem class and its scoped client aliases when multiple modem headers are included.
+This example shows how to use two different modems together in the same code.The key thing to notice is that instead of defining the modem type and including the [TinyGsmClient.h](_tiny_gsm_client_8h.md) file, it includes the specific modem headers from the modems subfolder. The global aliases `TinyGsm`, `TinyGsmClient`, and `TinyGsmClientSecure` select only one modem type. Use each modem class and its scoped client aliases when multiple modem headers are included.
 
 ```cpp
 /** ============================================================================
@@ -23,7 +23,8 @@ This example shows how to use two different modems together in the same code.The
  * same code.
  *
  * The key thing to notice is that instead of defining the modem type and
- * including the TinyGsmClient.h file, it includes the specific modem headers.
+ * including the TinyGsmClient.h file, it includes the specific modem headers
+ * from the modems subfolder.
  * The global aliases `TinyGsm`, `TinyGsmClient`, and `TinyGsmClientSecure`
  * select only one modem type. Use each modem class and its scoped client
  * aliases when multiple modem headers are included.
@@ -112,9 +113,9 @@ const char resource2[] = "/TinyGSM/logo.txt";
 
 // NOTE: Do NOT include the generic TinyGsmClient headers for specific modems.
 // Include for the SIM7080 modem
-#include <TinyGsmClientSIM7080.h>
+#include <modems/TinyGsmClientSIM7080.h>
 // Include for the ESP32
-#include <TinyGsmClientESP32.h>
+#include <modems/TinyGsmClientESP32.h>
 
 #if (defined(ARDUINO_NRF52840_FEATHER)) && !defined(ADAFRUIT_TINYUSB_H_)
 #include <Adafruit_TinyUSB.h>  // for Serial

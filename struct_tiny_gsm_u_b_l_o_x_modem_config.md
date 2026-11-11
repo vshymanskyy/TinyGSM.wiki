@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_u_b_l_o_x_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientUBLOX.h"
+source_file: "src/modems/TinyGsmClientUBLOX.h"
 source_line: 68
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmUBLOXModemConfig](struct_tiny_gsm_u_b_l_o_x_modem_config.html)**
 Basic modem configurations for the UBLOX modem family.
 
-`#include <src/TinyGsmClientUBLOX.h>`
+`#include <src/modems/TinyGsmClientUBLOX.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;UBLOXRegStatus&gt;
 

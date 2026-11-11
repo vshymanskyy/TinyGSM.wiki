@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_tcp_config_preset"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmTCP.tpp"
+source_file: "src/mixins/TinyGsmTCP.tpp"
 source_line: 62
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmTcpConfigPreset](struct_tiny_gsm_tcp_config_preset.html)**
 Template class for modem TCP config traits.
 
-`#include <src/TinyGsmTCP.tpp>`
+`#include <src/mixins/TinyGsmTCP.tpp>`
 
 ---
 

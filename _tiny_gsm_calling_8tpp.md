@@ -6,14 +6,14 @@ id: "_tiny_gsm_calling_8tpp"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmCalling.tpp"
-generated_at: "2026-10-27"
+source_file: "src/mixins/TinyGsmCalling.tpp"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmCalling.tpp (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmCalling.tpp](_tiny_gsm_calling_8tpp.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[mixins](dir_e05fbe12678fd277ef09f25a0f358606.html)** **/** **[TinyGsmCalling.tpp](_tiny_gsm_calling_8tpp.html)**
 Voice calling and DTMF helper mixin for modem implementations.
 
 **Author**

@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim7600_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7600.h"
+source_file: "src/modems/TinyGsmClientSIM7600.h"
 source_line: 107
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -19,13 +19,13 @@ TCP behavior and limits for the SIMCom SIM7600 modem family.
 
 The module supports 10 TCP sockets or 2 SSL sockets.
 
-**Todo**: [todo](todo.html#_todo000018)
+**Todo**: [todo](todo.html#_todo000023)
 
-**Todo**: [todo](todo.html#_todo000019)
+**Todo**: [todo](todo.html#_todo000024)
 
 The secure send data command, CCHSEND, can handle up to 2048 bytes of input, but the unsecured CIPSEND command will only accept 1500, so we'll take the smaller number as the maximum send size.
 
-`#include <src/TinyGsmClientSIM7600.h>`
+`#include <src/modems/TinyGsmClientSIM7600.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 10&gt;
 

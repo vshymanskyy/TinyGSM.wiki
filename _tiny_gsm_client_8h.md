@@ -7,7 +7,7 @@ kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/TinyGsmClient.h"
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -26,7 +26,7 @@ LGPL-3.0
 Copyright (c) 2016 Volodymyr Shymanskyy
 
 **Date**
-Nov 2016For simple single-modem sketches, include this file to get the global `TinyGsm`, `TinyGsmClient`, `TinyGsmClientSecure`, and `TinyGsmSecureContext` aliases supported by the selected modem. Libraries and multi-modem sketches should include modem-specific headers and use scoped aliases such as `<a href="class_tiny_gsm_sara_r4.html#a260af4b04bf9bc14567c860542ea22ac" class="m-doc">TinyGsmSaraR4::<wbr />TinyGsmClient</a>`.
+Nov 2016For simple single-modem sketches, include this file to get the global `TinyGsm`, `TinyGsmClient`, `TinyGsmClientSecure`, and `TinyGsmSecureContext` aliases supported by the selected modem. Libraries and multi-modem sketches should include modem-specific headers from the `modems` subfolder and use scoped aliases such as `<a href="class_tiny_gsm_sara_r4.html#a260af4b04bf9bc14567c860542ea22ac" class="m-doc">TinyGsmSaraR4::<wbr />TinyGsmClient</a>`.
 
 > [!NOTE]
 > The RegStatus type is defined in the global namespace as a typedef to the modem-specific registration status type (e.g., [Sim800RegStatus](group__simcom__sim800.md#gad0290ebdedc8f50a17bb6b2fe74fadb0), [Sim70xxRegStatus](group__simcom__sim70xx.md#ga1a1a4b2205048e9327b5df1468487481)). If a naming conflict occurs, use the modem-scoped alternative directly (e.g., TinyGsmSim800::Sim800RegStatus).

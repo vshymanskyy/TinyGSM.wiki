@@ -6,9 +6,9 @@ id: "class_gsm_client_secure"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmSSL.tpp"
+source_file: "src/mixins/TinyGsmSSL.tpp"
 source_line: 1058
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -19,7 +19,7 @@ Template for secure clients with SSL context index management.
 
 This template provides constructors and SSL context index management for all modem-specific secure client implementations. Derived classes provide only protocol-specific functionality.
 
-`#include <src/TinyGsmSSL.tpp>`
+`#include <src/mixins/TinyGsmSSL.tpp>`
 
 ## Secure client configuration
 

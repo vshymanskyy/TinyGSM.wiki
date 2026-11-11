@@ -6,14 +6,14 @@ id: "_tiny_gsm_g_p_s_8tpp"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmGPS.tpp"
-generated_at: "2026-10-27"
+source_file: "src/mixins/TinyGsmGPS.tpp"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmGPS.tpp (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmGPS.tpp](_tiny_gsm_g_p_s_8tpp.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[mixins](dir_e05fbe12678fd277ef09f25a0f358606.html)** **/** **[TinyGsmGPS.tpp](_tiny_gsm_g_p_s_8tpp.html)**
 GNSS/GPS helper mixin for location and satellite data.
 
 **Author**

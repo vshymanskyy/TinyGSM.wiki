@@ -6,9 +6,9 @@ id: "class_tiny_gsm_temperature"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmTemperature.tpp"
+source_file: "src/mixins/TinyGsmTemperature.tpp"
 source_line: 29
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -19,7 +19,7 @@ Provides temperature-related functions for the modem.
 
 This class allows you to access the modem's temperature sensor and retrieve the current temperature in degrees Celsius.
 
-`#include <src/TinyGsmTemperature.tpp>`
+`#include <src/mixins/TinyGsmTemperature.tpp>`
 
 ## Temperature functions
 
@@ -39,7 +39,7 @@ This class allows you to access the modem's temperature sensor and retrieve the 
 float getTemperature()
 ```
 
-- **Return**: The modem chip temperature in degrees celsius.
+- **Return**: The modem chip temperature in degrees celsius, or -9999.0F if the modem does not respond or returns an invalid value.
 
 ---
 

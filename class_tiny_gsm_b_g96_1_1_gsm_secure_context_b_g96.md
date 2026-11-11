@@ -6,9 +6,9 @@ id: "class_tiny_gsm_b_g96_1_1_gsm_secure_context_b_g96"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientBG96.h"
+source_file: "src/modems/TinyGsmClientBG96.h"
 source_line: 320
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmBG96](class_tiny_gsm_b_g96.html)** **/** **[GsmSecureContextBG96](class_tiny_gsm_b_g96_1_1_gsm_secure_context_b_g96.html)**
 Inner secure context.
 
-`#include <src/TinyGsmClientBG96.h>`
+`#include <src/modems/TinyGsmClientBG96.h>`
 
 Inherits from GsmSecureContext&lt;TinyGsmBG96, TinyGsmBG96SslConfig&gt;
 

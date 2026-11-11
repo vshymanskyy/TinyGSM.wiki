@@ -6,14 +6,14 @@ id: "_tiny_gsm_s_s_l_8tpp"
 kind: "file"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmSSL.tpp"
-generated_at: "2026-11-09"
+source_file: "src/mixins/TinyGsmSSL.tpp"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGsmSSL.tpp (file)
 
-**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.html)**
+**Module:** **[src](dir_68267d1309a1af8e8297ef4c3efbcdba.html)** **/** **[mixins](dir_e05fbe12678fd277ef09f25a0f358606.html)** **/** **[TinyGsmSSL.tpp](_tiny_gsm_s_s_l_8tpp.html)**
 TLS/SSL connection helper mixin for secure clients.
 
 **Author**

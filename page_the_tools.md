@@ -6,44 +6,51 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "extras/tools/ReadMe.md"
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
 # TinyGSM Tools
 
+## TinyGSM Tools
+
 These tool sketches provide utilities for debugging, diagnosing, resetting, and validating TinyGSM modem support.
 
 ---
 
-## AT Debug
+### AT Debug
 
 This tool sketch tries to auto-detect the modem baud rate and provides direct AT command passthrough access.
 
+- [AT Debug](dir_d16b14314c98454f97e9576c36721267.md)
 - [The AT debug tool on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/extras/tools/AT_Debug)
 
-## Diagnostics
+### Diagnostics
 
 This tool sketch runs a series of modem diagnostic checks and prints the results to help troubleshoot connectivity and configuration issues.
 
+- [Diagnostics](dir_5500d4d520d61f5230b713f4e592e3ae.md)
 - [The diagnostics tool on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/extras/tools/Diagnostics)
 
-## Factory Reset
+### Factory Reset
 
 This tool sketch sends commands to reset a supported modem back to factory defaults.
 
+- [Factory Reset](dir_c9a81751ff3d436659438c782e831025.md)
 - [The factory reset tool on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/extras/tools/FactoryReset)
 
-## Update Espressif Firmware
+### Update Espressif Firmware
 
 This sketch connects to WiFi and attempts to update the firmware for an Espressif module.
 
+- [Update Espressif Firmware](dir_2d96d732f44a77ec5ee3d55cb58147ce.md)
 - [The Espressif firmware update tool on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/extras/tools/EspressifUpdateFirmware)
 
-## Test Build
+### Test Build
 
 This tool sketch is a compile-only validation target used to exercise API coverage and ensure builds succeed; it is not intended for normal runtime use.
 
+- [Test Build](dir_fc0f36c9988792aee79d94e92ef70420.md)
 - [The test build tool on GitHub](https://github.com/EnviroDIY/TinyGSM/tree/master/extras/tools/test_build)
 
 ---

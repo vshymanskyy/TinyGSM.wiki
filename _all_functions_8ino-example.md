@@ -7,7 +7,7 @@ kind: "example"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-09"
+generated_at: "2026-11-10"
 ---
 -->
 
@@ -356,7 +356,7 @@ void loop() {
   DBG("Local IP:", local);
   (void)local;
 
-  int csq = modem.getSignalQuality();
+  int16_t csq = modem.getSignalQuality();
   DBG("Signal quality:", csq);
   (void)csq;
 #endif

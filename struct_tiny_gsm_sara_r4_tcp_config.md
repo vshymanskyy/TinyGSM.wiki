@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sara_r4_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSaraR4.h"
+source_file: "src/modems/TinyGsmClientSaraR4.h"
 source_line: 94
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -19,7 +19,7 @@ TCP behavior and limits for the u-blox SARA-R4.
 
 Per the manual, 7 standard sockets or 4 SSL sockets can be managed.
 
-**Todo**: [todo](todo.html#_todo000012)
+**Todo**: [todo](todo.html#_todo000017)
 
 > [!WARNING]
 > You cannot control the socket mux number on this module! The module opens the connection and returns the connection number it opened.
@@ -28,7 +28,7 @@ Per the manual, 7 standard sockets or 4 SSL sockets can be managed.
 
 The send data command, USOWR, accepts up to 1024 bytes in "normal" and "binary extended" modes and up to 512 bytes in "HEX" mode.
 
-`#include <src/TinyGsmClientSaraR4.h>`
+`#include <src/modems/TinyGsmClientSaraR4.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Dynamic, 7, 1024, 120, 135&gt;
 

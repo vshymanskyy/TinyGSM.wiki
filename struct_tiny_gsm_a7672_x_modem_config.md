@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_a7672_x_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientA7672x.h"
+source_file: "src/modems/TinyGsmClientA7672x.h"
 source_line: 69
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmA7672XModemConfig](struct_tiny_gsm_a7672_x_modem_config.html)**
 Basic modem configurations for SIMCom A7672 modules.
 
-`#include <src/TinyGsmClientA7672x.h>`
+`#include <src/modems/TinyGsmClientA7672x.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;A7672XRegStatus&gt;
 

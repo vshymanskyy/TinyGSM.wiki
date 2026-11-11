@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_b_g96_tcp_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientBG96.h"
+source_file: "src/modems/TinyGsmClientBG96.h"
 source_line: 86
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -21,7 +21,7 @@ The BG95/BG96 supports 12 sockets (0-11); any of them can be SSL.
 
 When sending data QISEND and QSSLSEND both accept up to 1460 bytes of input.
 
-`#include <src/TinyGsmClientBG96.h>`
+`#include <src/modems/TinyGsmClientBG96.h>`
 
 Inherits from TinyGsmTcpConfigPreset&lt;TinyGsmTcpBufferMode::BufferReadAndCheckSize, TinyGsmTcpMuxMode::Static, 12, 1460, 150&gt;
 

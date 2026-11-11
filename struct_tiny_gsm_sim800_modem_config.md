@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim800_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM800.h"
+source_file: "src/modems/TinyGsmClientSIM800.h"
 source_line: 68
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSim800ModemConfig](struct_tiny_gsm_sim800_modem_config.html)**
 Basic modem configurations for SIMCom SIM800 variants.
 
-`#include <src/TinyGsmClientSIM800.h>`
+`#include <src/modems/TinyGsmClientSIM800.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;Sim800RegStatus&gt;
 

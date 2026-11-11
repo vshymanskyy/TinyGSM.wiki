@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sequans_monarch_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSequansMonarch.h"
+source_file: "src/modems/TinyGsmClientSequansMonarch.h"
 source_line: 66
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSequansMonarchModemConfig](struct_tiny_gsm_sequans_monarch_modem_config.html)**
 Basic modem configurations for the Sequans Monarch.
 
-`#include <src/TinyGsmClientSequansMonarch.h>`
+`#include <src/modems/TinyGsmClientSequansMonarch.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;MonarchRegStatus&gt;
 

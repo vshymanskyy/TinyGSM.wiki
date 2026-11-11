@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sim70xx"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM70xx.h"
+source_file: "src/modems/TinyGsmClientSIM70xx.h"
 source_line: 42
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim70xx](class_tiny_gsm_sim70xx.html)**
 Parent class for the SIMCom SIM70xx family of modems.
 
-`#include <src/TinyGsmClientSIM70xx.h>`
+`#include <src/modems/TinyGsmClientSIM70xx.h>`
 
 Inherits from TinyGsmModem&lt;SIM70xxType, SIM70xxModemConfig&gt;, TinyGsmCellularData&lt;SIM70xxType&gt;, TinyGsmGPS&lt;SIM70xxType&gt;
 
@@ -597,7 +597,7 @@ int16_t getSignalQuality()
 
 This is often a "CSQ" value ranging from 0 to 32, but may be an RSSI or a percent.
 
-- **Return**: The signal quality
+- **Return**: The signal quality, or -9999 if the modem does not respond or the response is invalid.
 
 #### function getLocalIP()
 
@@ -657,7 +657,7 @@ void streamClear()
 
 <!-- end alert -->
 
-**Todo**: [todo](todo.html#_todo000023)
+**Todo**: [todo](todo.html#_todo000002)
 
 #### function streamDump(int16_t)
 
@@ -669,7 +669,7 @@ void streamDump(int16_t expected_len)
 
 This is good for discarding an expected number of characters from the stream without waiting a full timeout for each character.
 
-**Todo**: [todo](todo.html#_todo000024)
+**Todo**: [todo](todo.html#_todo000003)
 
 - **Parameters**:
   - **expected_len** The number of characters to discard from the stream.

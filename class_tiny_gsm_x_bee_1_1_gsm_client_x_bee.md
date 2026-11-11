@@ -6,9 +6,9 @@ id: "class_tiny_gsm_x_bee_1_1_gsm_client_x_bee"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientXBee.h"
+source_file: "src/modems/TinyGsmClientXBee.h"
 source_line: 227
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmXBee](class_tiny_gsm_x_bee.html)** **/** **[GsmClientXBee](class_tiny_gsm_x_bee_1_1_gsm_client_x_bee.html)**
 Inner client.
 
-`#include <src/TinyGsmClientXBee.h>`
+`#include <src/modems/TinyGsmClientXBee.h>`
 
 Inherits from GsmClient&lt;TinyGsmXBee, TinyGsmXBeeTcpConfig&gt;
 

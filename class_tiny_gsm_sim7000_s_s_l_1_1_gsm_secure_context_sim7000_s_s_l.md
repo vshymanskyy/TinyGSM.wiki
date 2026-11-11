@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sim7000_s_s_l_1_1_gsm_secure_context_sim7000_s_s_l"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7000SSL.h"
+source_file: "src/modems/TinyGsmClientSIM7000SSL.h"
 source_line: 243
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim7000SSL](class_tiny_gsm_sim7000_s_s_l.html)** **/** **[GsmSecureContextSim7000SSL](class_tiny_gsm_sim7000_s_s_l_1_1_gsm_secure_context_sim7000_s_s_l.html)**
 Inner secure context.
 
-`#include <src/TinyGsmClientSIM7000SSL.h>`
+`#include <src/modems/TinyGsmClientSIM7000SSL.h>`
 
 Inherits from GsmSecureContext&lt;TinyGsmSim7000SSL, TinyGsmSim7000SSLSslConfig&gt;
 

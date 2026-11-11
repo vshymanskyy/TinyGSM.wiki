@@ -6,9 +6,9 @@ id: "class_gsm_secure_context"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmSSL.tpp"
+source_file: "src/mixins/TinyGsmSSL.tpp"
 source_line: 591
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -19,7 +19,7 @@ Modem-owned SSL context configuration with application-owned storage.
 
 A context registers itself with one hardware SSL context slot in a modem. The application must keep the context alive while any secure client may use its index. The modem must outlive every context and client attached to it. Copying is disabled because each registered object has unique ownership of its registry slot.
 
-`#include <src/TinyGsmSSL.tpp>`
+`#include <src/mixins/TinyGsmSSL.tpp>`
 
 ## Secure context constructors and initialization
 

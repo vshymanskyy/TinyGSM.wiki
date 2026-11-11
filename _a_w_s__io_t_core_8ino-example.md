@@ -7,7 +7,7 @@ kind: "example"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-09"
+generated_at: "2026-11-10"
 ---
 -->
 
@@ -380,7 +380,7 @@ String createStatusMessage() {
   msgStatus += ",\"modemSimCCID\":\"" + modemSimCCID + "\"";
 #endif
 
-  uint16_t modemService = modem.getSignalQuality();
+  int16_t modemService = modem.getSignalQuality();
   msgStatus += ",\"modemSignalQuality\":\"" + String(modemService) + "\"";
 
 #ifdef TINY_GSM_MODEM_HAS_NTP
@@ -416,7 +416,7 @@ String createInitMessage() {
   msgInit += ",\"modemSimCCID\":\"" + modemSimCCID + "\"";
 #endif
 
-  uint16_t modemService = modem.getSignalQuality();
+  int16_t modemService = modem.getSignalQuality();
   msgInit += ",\"modemSignalQuality\":\"" + String(modemService) + "\"";
 
 #ifdef TINY_GSM_MODEM_HAS_NTP
@@ -610,7 +610,7 @@ bool getInternetConnection() {
 #endif
 
   // check and print the signal quality for debugging
-  uint16_t modemService = modem.getSignalQuality();
+  int16_t modemService = modem.getSignalQuality();
   SerialMon.print("Signal Quality: ");
   SerialMon.println(modemService);
 

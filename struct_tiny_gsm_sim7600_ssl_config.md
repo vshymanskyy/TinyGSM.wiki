@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_sim7600_ssl_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7600.h"
+source_file: "src/modems/TinyGsmClientSIM7600.h"
 source_line: 118
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmSim7600SslConfig](struct_tiny_gsm_sim7600_ssl_config.html)**
 SSL behavior and limits for SIMCom SIM7600 modules. The module supports 10 SSL contexts.
 
-`#include <src/TinyGsmClientSIM7600.h>`
+`#include <src/modems/TinyGsmClientSIM7600.h>`
 
 Inherits from TinyGsmSslConfigPreset&lt;10&gt;
 

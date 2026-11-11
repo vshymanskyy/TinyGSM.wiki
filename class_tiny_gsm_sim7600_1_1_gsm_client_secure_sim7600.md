@@ -6,9 +6,9 @@ id: "class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientSIM7600.h"
+source_file: "src/modems/TinyGsmClientSIM7600.h"
 source_line: 220
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-11-09"
 **Module:** **[TinyGsmSim7600](class_tiny_gsm_sim7600.html)** **/** **[GsmClientSecureSim7600](class_tiny_gsm_sim7600_1_1_gsm_client_secure_sim7600.html)**
 Inner secure client.
 
-`#include <src/TinyGsmClientSIM7600.h>`
+`#include <src/modems/TinyGsmClientSIM7600.h>`
 
 Inherits from GsmClientSecure&lt;GsmClientSim7600, TinyGsmSim7600&gt;
 

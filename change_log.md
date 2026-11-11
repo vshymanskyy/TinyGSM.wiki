@@ -6,7 +6,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "ChangeLog.md"
-generated_at: "2026-11-09"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -26,6 +26,7 @@ GitHub Release: [Unreleased]
 
 ### Changed
 
+- **BREAKING** Moved modem-specific headers into `src/modems` and internal CRTP mixins into `src/mixins`. The standard `#include &lt;<a href="_tiny_gsm_client_8h.html" class="m-doc">TinyGsmClient.h</a>&gt;` API is unchanged, while direct modem-header includes now use paths such as `#include &lt;<a href="_tiny_gsm_client_s_i_m7080_8h.html" class="m-doc">modems/<wbr />TinyGsmClientSIM7080.h</a>&gt;`.
 - **BREAKING** Rewrote SSL support module!
   - Certificate-loading and per-client credential-selection function names have changed.
     - Modem functions have been renamed to "load" instead of "set" to clarify that the certificate data is being loaded into the flash of the module rather than being used somewhere in the library code.

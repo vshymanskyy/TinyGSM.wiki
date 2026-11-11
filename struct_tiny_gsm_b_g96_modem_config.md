@@ -6,9 +6,9 @@ id: "struct_tiny_gsm_b_g96_modem_config"
 kind: "struct"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmClientBG96.h"
+source_file: "src/modems/TinyGsmClientBG96.h"
 source_line: 61
-generated_at: "2026-10-27"
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmBG96ModemConfig](struct_tiny_gsm_b_g96_modem_config.html)**
 Basic modem configurations for Quectel BG96 and BG95.
 
-`#include <src/TinyGsmClientBG96.h>`
+`#include <src/modems/TinyGsmClientBG96.h>`
 
 Inherits from TinyGsmModemConfigPreset&lt;BG96RegStatus&gt;
 

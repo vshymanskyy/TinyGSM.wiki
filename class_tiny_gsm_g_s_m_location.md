@@ -6,9 +6,9 @@ id: "class_tiny_gsm_g_s_m_location"
 kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
-source_file: "src/TinyGsmGSMLocation.tpp"
-source_line: 22
-generated_at: "2026-10-27"
+source_file: "src/mixins/TinyGsmGSMLocation.tpp"
+source_line: 27
+generated_at: "2026-11-11"
 ---
 -->
 
@@ -17,7 +17,7 @@ generated_at: "2026-10-27"
 **Module:** **[TinyGsmGSMLocation](class_tiny_gsm_g_s_m_location.html)**
 The CRTP parent class for GSM location functions.
 
-`#include <src/TinyGsmGSMLocation.tpp>`
+`#include <src/mixins/TinyGsmGSMLocation.tpp>`
 
 ## GSM location functions
 
