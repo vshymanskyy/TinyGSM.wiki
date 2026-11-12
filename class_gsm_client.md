@@ -7,7 +7,7 @@ kind: "class"
 project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/mixins/TinyGsmTCP.tpp"
-source_line: 725
+source_line: 782
 generated_at: "2026-11-11"
 ---
 -->
@@ -55,6 +55,7 @@ The TCP client class.
 | *override*<br>uint8_t | **[connected](#a5eb01b0909582692e00b07c41ec7bd22)**()<br>Check if the client is connected. |
 | *override*<br> | **[operator bool](#a4674f613e683a4b56ff42ac673573089)**()<br>Check if the client is connected (overrides operator bool). |
 | bool | **[isAttached](#a93f9f7b5506360d1acbf7fb7d319f75c)**()<br>Check whether this client is initialized with a modem. |
+| bool | **[isSecure](#a23748684e4bb65413d4be04a17f15ec1)**()<br>Check whether this is a secure client. |
 | void | **[detach](#acb2ed428effc66f54c68ec477aebe411)**()<br>Detach this client from its modem and release its socket slot. |
 | *virtual*<br> | **[~GsmClient](#a7f3a7fe8dd9fd3d3abe41fa8e811bb50)**()<br>destructor - need to remove self from the socket pointer array |
 
@@ -332,6 +333,16 @@ bool isAttached()
 Use this after construction when registration may fail because all modem socket slots are already occupied.
 
 - **Return**: <code>true</code> when initialized; otherwise <code>false</code>.
+
+#### function isSecure()
+
+<a id="a23748684e4bb65413d4be04a17f15ec1"></a>&#8203;
+
+```cpp
+bool isSecure()
+```
+
+- **Return**: <code>true</code> for a secure client; otherwise <code>false</code>.
 
 #### function detach()
 

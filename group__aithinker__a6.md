@@ -6,7 +6,7 @@ id: "group__aithinker__a6"
 kind: "group"
 project: "TinyGSM"
 version: "0.13.0"
-generated_at: "2026-11-11"
+generated_at: "2026-11-12"
 ---
 -->
 
@@ -19,7 +19,7 @@ Manufacturer: Ai-Thinker. Models: A6, A7.
 
 - TCP sockets:
   - 8
-  - SSL client not supported *
+  - SSL client not supported
 - Socket Buffering:
   - The modem does **not** have an internal buffer for incoming data.
   - You must set the buffer size in this library to be larger than your largest expected incoming packet, or you will lose incoming data.

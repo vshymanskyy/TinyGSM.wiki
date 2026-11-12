@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/mixins/TinyGsmSSL.tpp"
 source_line: 192
-generated_at: "2026-11-11"
+generated_at: "2026-11-12"
 ---
 -->
 
@@ -176,6 +176,11 @@ bool convertCertificate(CertificateType cert_type, const char * filename)
 
 For many (but not all!) modules, the certificate must be "converted" from a file stored somewhere in the flash file system into a certificate ready to be used by the connection.
 
+> [!NOTE]
+> On modems that do not require certificate conversion, this function simply returns true.
+
+<!-- end alert -->
+
 - **Parameters**:
   - **cert_type** The type of the certificate.
   - **filename** The name of the certificate file.
@@ -191,6 +196,11 @@ bool convertCertificate(CertificateType cert_type, const String & filename)
 
 For many (but not all!) modules, the certificate must be "converted" from a file stored somewhere in the flash file system into a certificate ready to be used by the connection.
 
+> [!NOTE]
+> On modems that do not require certificate conversion, this function simply returns true.
+
+<!-- end alert -->
+
 - **Parameters**:
   - **cert_type** The type of the certificate.
   - **filename** The name of the certificate file.
@@ -204,6 +214,11 @@ For many (but not all!) modules, the certificate must be "converted" from a file
 bool convertCACertificate(const char * ca_cert_name)
 ```
 
+> [!NOTE]
+> On modems that do not require certificate conversion, this function simply returns true.
+
+<!-- end alert -->
+
 - **Parameters**:
   - **ca_cert_name** The name of the CA certificate file.
 - **Return**: True if the CA certificate was successfully converted, false otherwise.
@@ -215,6 +230,11 @@ bool convertCACertificate(const char * ca_cert_name)
 ```cpp
 bool convertCACertificate(const String & ca_cert_name)
 ```
+
+> [!NOTE]
+> On modems that do not require certificate conversion, this function simply returns true.
+
+<!-- end alert -->
 
 - **Parameters**:
   - **ca_cert_name** The name of the CA certificate file.
@@ -229,6 +249,11 @@ bool convertClientCertificates(const char * client_cert_name, const char * clien
 ```
 
 In some cases, the two parts of the client certificate (the certificate itself and the key to it) need to be converted together.
+
+> [!NOTE]
+> On modems that do not require certificate conversion, this function simply returns true.
+
+<!-- end alert -->
 
 - **Parameters**:
   - **client_cert_name** The name of the client certificate file.
@@ -245,6 +270,11 @@ bool convertClientCertificates(const String & client_cert_name, const String & c
 
 In some cases, the two parts of the client certificate (the certificate itself and the key to it) need to be converted together.
 
+> [!NOTE]
+> On modems that do not require certificate conversion, this function simply returns true.
+
+<!-- end alert -->
+
 - **Parameters**:
   - **client_cert_name** The name of the client certificate file.
   - **client_cert_key** The name of the client certificate key file.
@@ -259,6 +289,11 @@ bool convertPSKandID(const char * psk, const char * pskIdent)
 ```
 
 In some cases, the two parts of the pre-shared key (the PSK itself and the identity assigned to it) need to be converted together.
+
+> [!NOTE]
+> On modems that do not require key conversion, this function simply returns true.
+
+<!-- end alert -->
 
 - **Parameters**:
   - **psk** The pre-shared key.
@@ -275,6 +310,11 @@ bool convertPSKandID(const String & psk, const String & pskIdent)
 
 In some cases, the two parts of the pre-shared key (the PSK itself and the identity assigned to it) need to be converted together.
 
+> [!NOTE]
+> On modems that do not require key conversion, this function simply returns true.
+
+<!-- end alert -->
+
 - **Parameters**:
   - **psk** The pre-shared key.
   - **pskIdent** The identity assigned to the pre-shared key (also called identifier hint or hint).
@@ -290,6 +330,11 @@ bool convertPSKTable(const char * psk_table_name)
 
 In some cases, a PSK table file needs to be converted into a format usable by the modem for SSL connections.
 
+> [!NOTE]
+> On modems that do not require PSK table conversion, this function simply returns true.
+
+<!-- end alert -->
+
 - **Parameters**:
   - **psk_table_name** The name of the PSK table file.
 - **Return**: True if the PSK table was successfully converted, false otherwise.
@@ -303,6 +348,11 @@ bool convertPSKTable(const String & psk_table_name)
 ```
 
 In some cases, a PSK table file needs to be converted into a format usable by the modem for SSL connections.
+
+> [!NOTE]
+> On modems that do not require PSK table conversion, this function simply returns true.
+
+<!-- end alert -->
 
 - **Parameters**:
   - **psk_table_name** The name of the PSK table file.

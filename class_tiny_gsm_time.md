@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/mixins/TinyGsmTime.tpp"
 source_line: 45
-generated_at: "2026-11-11"
+generated_at: "2026-11-12"
 ---
 -->
 
@@ -53,13 +53,13 @@ bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute
 ```
 
 - **Parameters**:
-  - **year** Reference to an int for the year
-  - **month** Reference to an int for the month
-  - **day** Reference to an int for the day
-  - **hour** Reference to an int for the hour
-  - **minute** Reference to an int for the minute
-  - **second** Reference to an int for the second
-  - **timezone** Reference to a float for the timezone
+  - **year** Pointer to an int for the year
+  - **month** Pointer to an int for the month
+  - **day** Pointer to an int for the day
+  - **hour** Pointer to an int for the hour
+  - **minute** Pointer to an int for the minute
+  - **second** Pointer to an int for the second
+  - **timezone** Pointer to a float for the timezone
 - **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
 
 #### function getNetworkUTCTime(int \*, int \*, int \*, int \*, int \*, int \*, float \*)
@@ -71,13 +71,13 @@ bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * min
 ```
 
 - **Parameters**:
-  - **year** Reference to an int for the year
-  - **month** Reference to an int for the month
-  - **day** Reference to an int for the day
-  - **hour** Reference to an int for the hour
-  - **minute** Reference to an int for the minute
-  - **second** Reference to an int for the second
-  - **timezone** Reference to a float for the timezone
+  - **year** Pointer to an int for the year
+  - **month** Pointer to an int for the month
+  - **day** Pointer to an int for the day
+  - **hour** Pointer to an int for the hour
+  - **minute** Pointer to an int for the minute
+  - **second** Pointer to an int for the second
+  - **timezone** Pointer to a float for the timezone
 - **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
 
 #### function getNetworkEpoch(TinyGSM_EpochStart)

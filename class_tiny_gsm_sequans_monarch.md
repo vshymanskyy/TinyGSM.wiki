@@ -8,7 +8,7 @@ project: "TinyGSM"
 version: "0.13.0"
 source_file: "src/modems/TinyGsmClientSequansMonarch.h"
 source_line: 121
-generated_at: "2026-11-11"
+generated_at: "2026-11-12"
 ---
 -->
 
@@ -116,6 +116,9 @@ Inherits from TinyGsmModem&lt;TinyGsmSequansMonarch, TinyGsmSequansMonarchModemC
 | --- | --- |
 | void | **[maintain](class_tiny_gsm_t_c_p.md#a35e2f8d26fd77dd0c217631b153d41bc)**()<br>Maintain the modem connection and check for incoming data. |
 | uint8_t | **[findFirstUnassignedMux](class_tiny_gsm_t_c_p.md#adbba649e6d8ebc2bf4ff4070c74cb37a)**(uint8_t availableMuxCount = <a href="struct_tiny_gsm_tcp_config_preset.html#a1ffc8e0be441e7343abad5e2846a3114" class="m-doc">TcpConfig::<wbr />kMuxCount</a>)<br>Find the number of the first unassigned mux socket. |
+| [GsmClient](class_gsm_client.md)< [TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.md), [TinyGsmSequansMonarchTcpConfig](struct_tiny_gsm_sequans_monarch_tcp_config.md) > \* | **[getClient](class_tiny_gsm_t_c_p.md#a7b43cb1f2bb66a49328df806d5fee8a7)**(uint8_t mux)<br>Look up the client registered at a mux socket. |
+| [GsmClient](class_gsm_client.md)< [TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.md), [TinyGsmSequansMonarchTcpConfig](struct_tiny_gsm_sequans_monarch_tcp_config.md) > \* | **[findFirstClient](class_tiny_gsm_t_c_p.md#a81c81c9e07dd8eb6f866c42cecb5390c)**(bool secure)<br>Find the first registered client of the requested type. |
+| [GsmClient](class_gsm_client.md)< [TinyGsmSequansMonarch](class_tiny_gsm_sequans_monarch.md), [TinyGsmSequansMonarchTcpConfig](struct_tiny_gsm_sequans_monarch_tcp_config.md) > \* | **[findFirstIdleClient](class_tiny_gsm_t_c_p.md#aeb74dfa556c997d9e5cae77fefb62978)**(bool secure)<br>Find the first idle registered client of the requested type. |
 
 ## Phone call functions
 
@@ -787,6 +790,48 @@ uint8_t findFirstUnassignedMux(uint8_t availableMuxCount = <a href="struct_tiny_
   - **availableMuxCount** The number of socket positions to search.
 - **Return**: The mux number of the first unassigned socket, or 255 (0xFF, static_cast&lt;uint8_t&gt;(-1)) if all searched sockets are assigned
 
+#### function getClient(uint8_t)
+
+<a id="a7b43cb1f2bb66a49328df806d5fee8a7"></a>&#8203;
+
+```cpp
+GsmClient< TinyGsmSequansMonarch, TinyGsmSequansMonarchTcpConfig > * getClient(uint8_t mux)
+```
+
+The returned pointer is borrowed from the application-owned client registry. It becomes invalid if that client is destroyed, detached, or reinitialized.
+
+- **Parameters**:
+  - **mux** The zero-indexed position in the modem's socket array.
+- **Return**: The registered client, or <code>nullptr</code> if the mux is invalid or no client is registered there.
+
+#### function findFirstClient(bool)
+
+<a id="a81c81c9e07dd8eb6f866c42cecb5390c"></a>&#8203;
+
+```cpp
+GsmClient< TinyGsmSequansMonarch, TinyGsmSequansMonarchTcpConfig > * findFirstClient(bool secure)
+```
+
+This performs only a local socket-array search and does not communicate with the modem. For dynamic-mux modems, the array contains only clients whose mux has already been assigned and registered during a connection. The returned pointer is borrowed from the application-owned client registry and follows the same lifetime rules as [getClient()](class_tiny_gsm_t_c_p.md#a7b43cb1f2bb66a49328df806d5fee8a7).
+
+- **Parameters**:
+  - **secure** If true, search for a secure client; otherwise search for an unsecured client.
+- **Return**: The first matching registered client, or <code>nullptr</code> if none is registered.
+
+#### function findFirstIdleClient(bool)
+
+<a id="aeb74dfa556c997d9e5cae77fefb62978"></a>&#8203;
+
+```cpp
+GsmClient< TinyGsmSequansMonarch, TinyGsmSequansMonarchTcpConfig > * findFirstIdleClient(bool secure)
+```
+
+This helper applies only to static-mux modems. Calling connected() may communicate with the modem while checking whether a matching client is idle. The returned pointer is borrowed from the application-owned client registry and follows the same lifetime rules as [getClient()](class_tiny_gsm_t_c_p.md#a7b43cb1f2bb66a49328df806d5fee8a7).
+
+- **Parameters**:
+  - **secure** If true, search for a secure client; otherwise search for an unsecured client.
+- **Return**: The first matching disconnected client, or <code>nullptr</code> if none is available or the modem uses dynamic mux assignment.
+
 ### Phone call functions
 
 #### function callAnswer()
@@ -898,13 +943,13 @@ bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute
 ```
 
 - **Parameters**:
-  - **year** Reference to an int for the year
-  - **month** Reference to an int for the month
-  - **day** Reference to an int for the day
-  - **hour** Reference to an int for the hour
-  - **minute** Reference to an int for the minute
-  - **second** Reference to an int for the second
-  - **timezone** Reference to a float for the timezone
+  - **year** Pointer to an int for the year
+  - **month** Pointer to an int for the month
+  - **day** Pointer to an int for the day
+  - **hour** Pointer to an int for the hour
+  - **minute** Pointer to an int for the minute
+  - **second** Pointer to an int for the second
+  - **timezone** Pointer to a float for the timezone
 - **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
 
 #### function getNetworkUTCTime(int \*, int \*, int \*, int \*, int \*, int \*, float \*)
@@ -916,13 +961,13 @@ bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * min
 ```
 
 - **Parameters**:
-  - **year** Reference to an int for the year
-  - **month** Reference to an int for the month
-  - **day** Reference to an int for the day
-  - **hour** Reference to an int for the hour
-  - **minute** Reference to an int for the minute
-  - **second** Reference to an int for the second
-  - **timezone** Reference to a float for the timezone
+  - **year** Pointer to an int for the year
+  - **month** Pointer to an int for the month
+  - **day** Pointer to an int for the day
+  - **hour** Pointer to an int for the hour
+  - **minute** Pointer to an int for the minute
+  - **second** Pointer to an int for the second
+  - **timezone** Pointer to a float for the timezone
 - **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
 
 #### function getNetworkEpoch(TinyGSM_EpochStart)

@@ -32,6 +32,7 @@ Inherits from GsmClient&lt;TinyGsmXBee, TinyGsmXBeeTcpConfig&gt;
 | | Name |
 | --- | --- |
 | bool | **[isAttached](class_gsm_client.md#a93f9f7b5506360d1acbf7fb7d319f75c)**()<br>Check whether this client is initialized with a modem. |
+| bool | **[isSecure](class_gsm_client.md#a23748684e4bb65413d4be04a17f15ec1)**()<br>Check whether this is a secure client. |
 | void | **[detach](class_gsm_client.md#acb2ed428effc66f54c68ec477aebe411)**()<br>Detach this client from its modem and release its socket slot. |
 
 ## Extended Client API
@@ -312,6 +313,16 @@ bool isAttached()
 Use this after construction when registration may fail because all modem socket slots are already occupied.
 
 - **Return**: <code>true</code> when initialized; otherwise <code>false</code>.
+
+#### function isSecure()
+
+<a id="a23748684e4bb65413d4be04a17f15ec1"></a>&#8203;
+
+```cpp
+bool isSecure()
+```
+
+- **Return**: <code>true</code> for a secure client; otherwise <code>false</code>.
 
 #### function detach()
 

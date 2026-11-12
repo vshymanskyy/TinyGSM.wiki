@@ -80,11 +80,16 @@ int8_t getBattChargeState()
 bool getBattStats(int8_t & chargeState, int8_t & percent, int16_t & milliVolts)
 ```
 
+> [!NOTE]
+> If a particular battery stat is not supported by the modem, it will be set to its invalid value. The return value will still indicate whether all supported stats were successfully received and valid.
+
+<!-- end alert -->
+
 - **Parameters**:
   - **chargeState** A reference to an int to set to the battery charge state, or -99 if unavailable, not valid, or not received.
   - **percent** A reference to an int to set to the battery percent, or -99 if unavailable, not valid, or not received.
   - **milliVolts** A reference to an int to set to the battery voltage in millivolts, or -9999 if unavailable, not valid, or not received.
-- **Return**: True only if all battery stats were received and are valid, false if any were not returned or not valid.
+- **Return**: True only if all supported battery stats were received and are valid, false if any were not returned or not valid.
 
 ---
 
