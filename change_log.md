@@ -6,7 +6,7 @@ kind: "page"
 project: "TinyGSM"
 version: "0.13.0-rc.1"
 source_file: "ChangeLog.md"
-generated_at: "2026-11-13"
+generated_at: "2026-11-14"
 ---
 -->
 
@@ -145,6 +145,450 @@ GitHub Release: [0.12.0](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.
 - Fix cardinal points in location by gps for SIM7600 from [Juxn3](https://github.com/Juxn3)
 - Fix NTP server sync for SIM70xx models from [Gonzalo Brusco](https://github.com/gonzabrusco)
 - Fixed SIM70xx inheritance
+
+---
+
+## 0.11.7
+
+GitHub Release: [0.11.7](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.11.7)
+
+### Added
+
+- Added an XBee DNS check for confirming Wi-Fi network connectivity.
+
+### Fixed
+
+- Improved XBee retry behavior, Wi-Fi S6B compatibility, and connection stability with changes from [Neil Hancock](https://github.com/neilh10).
+- Fixed Sequans Monarch compiler warnings and switch fallthrough handling.
+
+---
+
+## 0.11.5
+
+GitHub Release: [0.11.5](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.11.5)
+
+### Changed
+
+- Switched Sequans Monarch outgoing data to hexadecimal mode.
+- Updated Espressif configuration commands to try the current firmware syntax first and fall back to the `_CUR` syntax used by intermediate firmware versions.
+
+### Added
+
+- Added SIM7600 voice-call support from [LukasSkywalker](https://github.com/LukasSkywalker).
+- Added stream `peek()` support from [IoTThinks](https://github.com/IoTThinks).
+- Added SIM800-series audio functions from [wifixcort](https://github.com/wifixcort).
+
+### Fixed
+
+- Fixed invalid memory access in the Sequans Monarch driver.
+- Declared the library's public headers in `library.json` for PlatformIO.
+
+---
+
+## 0.11.3
+
+GitHub Release: [0.11.3](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.11.3)
+
+### Fixed
+
+- Fixed compiler warnings and an error in the u-blox driver.
+
+---
+
+## 0.11.2
+
+GitHub Release: [0.11.2](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.11.2)
+
+### Changed
+
+- Updated u-blox support and added a radio-access-technology setter.
+
+### Added
+
+- Added `<a href="_tiny_g_s_m_8h.html" class="m-doc">TinyGSM.h</a>` for compatibility with Arduino CLI library discovery.
+
+### Fixed
+
+- Prevented a SIM7000SSL crash when checking available data on an invalid socket.
+- Removed an unused-argument warning in the BG96 driver.
+
+---
+
+## 0.11.1
+
+GitHub Release: [0.11.1](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.11.1)
+
+### Changed
+
+- Reduced unnecessary Digi XBee configuration writes by reading saved values before changing them.
+- Improved Sequans Monarch operation and made BG96 registration checks include both GPRS and EPS status.
+- Migrated continuous integration from Travis CI to GitHub Actions.
+
+### Added
+
+- Added a separate SSL-capable SIM7000 driver.
+- Added support for SIM7070, SIM7080, and SIM7090 LTE-M/NB-IoT modules.
+- Added shared NTP synchronization support.
+- Added SIM808 Bluetooth support.
+- Added GSM-location support to the SIM70xx family and root-certificate and SNI support to the SIM7000 SSL implementation.
+
+### Fixed
+
+- Fixed USSD responses longer than 127 characters.
+- Fixed SIM7000 SSL socket-state and available-data handling.
+- Fixed SIM7600 GPS handling and several XBee, MC60, and registration-status issues.
+
+---
+
+## 0.10.9
+
+GitHub Release: [0.10.9](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.10.9)
+
+### Added
+
+- Added `setPhoneFunctionality()` for commands such as `AT+CFUN`.
+- Added opt-in SIM800 SSL configuration through `AT+SSLOPT`.
+
+### Fixed
+
+- Fixed several MC60 issues.
+- Corrected GPS output arguments to be passed by reference.
+- Corrected SIM7600 connection-result handling.
+
+---
+
+## 0.10.7
+
+GitHub Release: [0.10.7](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.10.7)
+
+### Changed
+
+- Configured Arduino's **Include Library** command to include only `<a href="_tiny_gsm_client_8h.html" class="m-doc">TinyGsmClient.h</a>`.
+- Made Sequans Monarch deactivate all data contexts when disconnecting.
+
+### Added
+
+- Added SIM7500/SIM7600/SIM7800 GNSS-mode setters and getters.
+
+### Fixed
+
+- Fixed the internal integer and floating-point stream-length parsers.
+- Made SIM7000 startup accept `SMS Ready` and reduced its reboot wait.
+
+---
+
+## 0.10.5
+
+GitHub Release: [0.10.5](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.10.5)
+
+### Changed
+
+- Reduced the SIM7000 reboot wait so modules that omit a ready notification do not wait for a full minute.
+
+### Fixed
+
+- Accepted either `RDY` or `SMS Ready` as SIM7000 startup notifications.
+
+---
+
+## 0.10.3
+
+GitHub Release: [0.10.3](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.10.3)
+
+### Changed
+
+- Made the underlying modem stream public again.
+
+### Fixed
+
+- Added missing null-pointer checks across modem and client operations.
+- Checked both GPRS and EPS registration status on SIM7000 modules.
+- Fixed SIM800 CCID parsing and battery-voltage reporting.
+- Fixed temperature reporting on the Quectel M95.
+
+---
+
+## 0.10.1
+
+GitHub Release: [0.10.1](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.10.1)
+
+### Changed
+
+- Reorganized shared modem functionality into CRTP templates inherited by the individual drivers.
+- Reduced use of Arduino `String` objects, retaining them primarily for return values.
+- Expanded the compile-test sketch to cover modem-specific functionality.
+
+### Added
+
+- Added support for SIM5320/SIM5360/SIM7100 modules.
+- Added support for SIM7500/SIM7600/SIM7800 modules.
+- Added network-time retrieval across all modem families, including parsed date/time output where supported.
+- Added GPS accuracy data and consistent decimal-degree conversion to location APIs.
+- Added IMSI retrieval and additional XBee firmware features.
+
+### Fixed
+
+- Corrected GPS, GSM-location, timezone, registration, socket, and connection handling across BG96, SIM7000, SARA-R4, Sequans Monarch, XBee, and other drivers.
+
+---
+
+## 0.7.9
+
+GitHub Release: [0.7.9](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.7.9)
+
+### Fixed
+
+- Fixed receive-byte accounting, missed data notifications, and socket-state handling across BG96, SIM7000, SIM800, and other modem families.
+- Corrected Quectel M95/MC60 command handling and SIM7000 operation.
+- Fixed XBee SSL behavior and u-blox battery-percentage reporting.
+
+> [!WARNING]
+> Do not use releases 0.7.4 or 0.7.7; update to 0.7.9 or later.
+
+<!-- end alert -->
+
+---
+
+## 0.7.4
+
+GitHub Release: [0.7.4](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.7.4)
+
+### Changed
+
+- Removed the memory-intensive virtual modem base class and consolidated common behavior in preprocessor-based helpers.
+- Implemented connection timeouts for every modem. The client connection timeout is specified in seconds; most other timeouts use milliseconds.
+- Added bounded waits to modem operations that previously could hang indefinitely.
+- Split SARA-R4/SARA-N4 support from the generic u-blox driver.
+
+### Added
+
+- Added Sequans Monarch LTE-M support.
+- Added chip-temperature and additional battery APIs where supported.
+
+### Fixed
+
+- Corrected timeout handling, connection results, receive lengths, socket closure, and XBee connection-state detection across multiple drivers.
+
+---
+
+## 0.6.2
+
+GitHub Release: [0.6.2](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.6.2)
+
+### Changed
+
+- Added the `<a href="class_tiny_gsm_modem.html" class="m-doc">TinyGsmModem</a>` parent interface so other libraries could use common modem functions without knowing the concrete modem type.
+- Reorganized bundled AT-command manuals and expanded modem compile coverage.
+
+### Added
+
+- Added Quectel M95 support.
+- Added Quectel MC60/MC60E support.
+- Added SIM7000 support.
+
+### Fixed
+
+- Improved SARA-R4, XBee, SIM800, ESP8266, BG96, and other modem reset, socket, registration, and receive handling.
+
+---
+
+## 0.3.5
+
+GitHub Release: [0.3.5](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.3.5)
+
+### Changed
+
+- Overrode `Client::write(const char*)` to optimize transfers on platforms such as STM32Duino.
+- Renamed and expanded the generic u-blox driver.
+
+### Added
+
+- Added initial Quectel BG96 support.
+- Added Hologram Dash, u-blox SARA-U201, Arduino MKR GSM 1400, and Industruino support.
+- Added network-time retrieval for SIMCom modules.
+- Added Arduino compatibility classes for non-Arduino client environments.
+
+### Fixed
+
+- Improved u-blox and XBee operation, examples, diagnostics, and build tests.
+
+---
+
+## 0.3.3
+
+GitHub Release: [0.3.3](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.3.3)
+
+### Fixed
+
+- Fixed the SIM900 build.
+- Clarified the README for new users and added answers to common questions.
+
+---
+
+## 0.3.2
+
+GitHub Release: [0.3.2](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.3.2)
+
+### Changed
+
+- Renamed the misleading modem `autoBaud()` method to `testAT()` and added `setBaud()`.
+- Made `gprsConnect()` credentials optional and exposed the modem stream.
+- Added minimum and maximum baud-rate arguments to `<a href="_tiny_gsm_common_8h.html#a684256b15d5c8e3224079861b340bf76" class="m-doc">TinyGsmAutoBaud()</a>`.
+- Moved library headers into `src` and expanded per-modem compile testing.
+
+### Added
+
+- Added Digi XBee cellular and Wi-Fi support.
+- Added alpha support for u-blox SARA-U201.
+- Added sleep control for SIM800 and M590, plus DTMF support for SIM800 and A6.
+- Added ESP8266 modem information, signal quality, local IP, and initial SSL support.
+- Added `isGprsConnected()` and `isNetworkConnected()`.
+
+### Fixed
+
+- Fixed local-IP and call handling for SIM800 and A6.
+- Fixed socket closure, receive handling, and connection-state tracking across SIM800, ESP8266, XBee, and other drivers.
+
+---
+
+## 0.3.1
+
+GitHub Release: [0.3.1](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.3.1)
+
+### Changed
+
+- Made `sendAT()` and `waitResponse()` public for applications that need to issue custom AT commands.
+
+### Added
+
+- Added HTTPS support for the SIM800 series.
+- Added GPS support for SIM808/SIM868.
+- Added calling and hang-up support for A6, A7, and SIMCom modules.
+- Added 7-, 8-, and 16-bit USSD decoding, `sendUSSD()`, `localIP()`, `getModemInfo()`, `poweroff()`, and `<a href="_tiny_gsm_common_8h.html#a684256b15d5c8e3224079861b340bf76" class="m-doc">TinyGsmAutoBaud()</a>`.
+- Added SIM808 SMS reading/deletion and new HTTP, HTTPS, and all-functions examples.
+
+### Fixed
+
+- Fixed false-positive A6 connection results, URC handling, and diagnostics for several modem types.
+
+---
+
+## 0.2.0
+
+GitHub Release: [0.2.0](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.2.0)
+
+### Changed
+
+- Reorganized and grouped the public API and renamed the ESP8266 client header for consistency with the other modem drivers.
+
+### Fixed
+
+- Made major SIM800 stability improvements.
+- Improved A6/A7 operation and ESP8266 watchdog handling.
+- Fixed recursive response parsing and added yields to long modem operations.
+
+---
+
+## 0.1.7
+
+GitHub Release: [0.1.7](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.1.7)
+
+### Added
+
+- Added beta support for A6 and A7 modems.
+- Expanded diagnostics for all supported modem types.
+
+### Fixed
+
+- Fixed several A6, SIM800, M590, and ESP8266 issues.
+
+---
+
+## 0.1.6
+
+GitHub Release: [0.1.6](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.1.6)
+
+### Changed
+
+- Split modem implementations into dedicated headers and introduced shared helpers in `<a href="_tiny_gsm_common_8h.html" class="m-doc">TinyGsmCommon.h</a>`.
+- Improved diagnostics, examples, and compile tests.
+
+### Added
+
+- Added Neoway M590 support.
+- Added ESP8266 AT-firmware support.
+
+---
+
+## 0.1.5
+
+GitHub Release: [0.1.5](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.1.5)
+
+### Fixed
+
+- Prevented watchdog resets when the library runs on ESP8266 boards.
+
+---
+
+## 0.1.4
+
+GitHub Release: [0.1.4](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.1.4)
+
+### Changed
+
+- Improved SIM900 compatibility and MUX handling.
+- Updated the examples and renamed the SimpleTest sketch to Diagnostics.
+- Improved documentation, build configuration, and network-wait behavior.
+
+---
+
+## 0.1.3
+
+GitHub Release: [0.1.3](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.1.3)
+
+### Changed
+
+- Updated the public API, tools, and examples.
+
+### Added
+
+- Added automatic baud-rate detection.
+- Added Travis CI, PlatformIO compile tests, and project artwork.
+
+### Fixed
+
+- Fixed builds on additional platforms and improved FIFO result reporting.
+
+---
+
+## 0.1.2
+
+GitHub Release: [0.1.2](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.1.2)
+
+### Changed
+
+- Updated the supported-module list, keywords, package metadata, and README.
+- Removed bundled AT-command manuals from the release package.
+
+---
+
+## 0.1.1
+
+GitHub Release: [0.1.1](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.1.1)
+
+### Changed
+
+- Updated examples, tools, documentation, and package metadata.
+
+### Added
+
+- Added modem `init()` support and the SimpleTest diagnostic sketch.
+
+---
+
+## 0.1.0
+
+GitHub Release: [0.1.0](https://github.com/vshymanskyy/TinyGSM/releases/tag/v0.1.0) Initial release.
 
 ---
 
