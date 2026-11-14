@@ -4,9 +4,9 @@ title: "Deprecated List"
 id: "deprecated"
 kind: "page"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "deprecated"
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

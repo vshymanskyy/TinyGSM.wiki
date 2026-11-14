@@ -5,9 +5,9 @@ description: "A7672x modem client and modem-trait definitions."
 id: "_tiny_gsm_client_a7672x_8h"
 kind: "file"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientA7672x.h"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

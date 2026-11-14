@@ -5,9 +5,9 @@ description: "Lightweight FIFO buffer utility used by TinyGSM internals."
 id: "_tiny_gsm_fifo_8h"
 kind: "file"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmFifo.h"
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

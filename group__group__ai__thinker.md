@@ -5,8 +5,8 @@ description: "Modules manufactured by [Ai-Thinker](https://www.ai-thinker.com/).
 id: "group__group__ai__thinker"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-10-27"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

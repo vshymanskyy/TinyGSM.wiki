@@ -5,9 +5,9 @@ description: "This sketch tests all the functions of the TinyGSM library."
 id: "_all_functions_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-10"
+generated_at: "2026-11-14"
 ---
 -->
 
@@ -31,7 +31,7 @@ This sketch tests all the functions of the TinyGSM library.
  * ========================================================================== */
 
 // Select your modem:
-// #define TINY_GSM_MODEM_SIM800
+#define TINY_GSM_MODEM_SIM800
 // #define TINY_GSM_MODEM_SIM808
 // #define TINY_GSM_MODEM_SIM868
 // #define TINY_GSM_MODEM_SIM900
@@ -121,13 +121,13 @@ SoftwareSerial SerialAT(2, 3);  // RX, TX
 // #define CALL_TARGET "+380xxxxxxxxx"
 
 // Your SIM card credentials, if any
-const char apn[]     = "hologram";
+const char apn[]     = "YourAPN";
 const char simUser[] = "";
 const char simPass[] = "";
 
 // Your WiFi connection credentials, if applicable
-const char wifiSSID[] = "Stroud-Mobile";
-const char wifiPass[] = "phone970";
+const char wifiSSID[] = "YourSSID";
+const char wifiPass[] = "YourWiFiPass";
 
 // Server details to test TCP without SSL
 const char server[]   = "time.sodaq.net";
@@ -182,8 +182,7 @@ void setup() {
   SerialMon.println("Wait...");
 
   // !!!!!!!!!!!
-#include <wakeUp.h>
-  TINY_GSM_MODEM_WAKEUP();
+  // Set your reset, enable, power pins here
   // !!!!!!!!!!!
 
   DBG("Wait...");

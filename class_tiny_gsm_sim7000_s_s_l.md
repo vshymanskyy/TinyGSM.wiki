@@ -5,10 +5,10 @@ description: "Class for the SIMCOM SIM7000 with SSL support using the SSL applic
 id: "class_tiny_gsm_sim7000_s_s_l"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSIM7000SSL.h"
-source_line: 85
-generated_at: "2026-11-12"
+source_line: 88
+generated_at: "2026-11-13"
 ---
 -->
 
@@ -179,7 +179,7 @@ Inherits from TinyGsmSim70xx&lt;TinyGsmSim7000SSL, TinyGsmSim7000SSLModemConfig&
 
 | | Name |
 | --- | --- |
-| bool | **[NTPServerSync](class_tiny_gsm_n_t_p.md#a72a863af36cd16f7f0211b1f1f5105e8)**(const char \* server = &quot;pool.ntp.org&quot;, int TimeZone = 0)<br>Synchronize the modem with an NTP server. |
+| bool | **[NTPServerSync](class_tiny_gsm_n_t_p.md#a3e05feeb030c2cce52a17432825a42f9)**(const char \* server = &quot;pool.ntp.org&quot;, int timezone_quarters = 0)<br>Synchronize the modem with an NTP server. |
 | bool | **[waitForTimeSync](class_tiny_gsm_n_t_p.md#a50d239cdcd408a6448ab1e5e1b24504a)**(uint16_t timeout_s = 120)<br>Wait for the modem to synchronize with the NTP server. |
 
 ## Battery functions
@@ -1477,6 +1477,16 @@ String getGSMDateTime(TinyGSMDateTimeFormat format)
 bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
 ```
 
+> [!IMPORTANT]
+> This function does only coarse validation of the returned values. A true return guarantees that the response from the modem was parseable and the values are within a reasonable range. A true response does not guarantee that the values are strictly correct and don't represent an impossible or invalid date/time.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `NTPServerSync` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **year** Pointer to an int for the year
   - **month** Pointer to an int for the month
@@ -1484,8 +1494,8 @@ bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute
   - **hour** Pointer to an int for the hour
   - **minute** Pointer to an int for the minute
   - **second** Pointer to an int for the second
-  - **timezone** Pointer to a float for the timezone
-- **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
+  - **timezone** Pointer to a float for the timezone in **decimal hours**.
+- **Return**: True if the references have been filled with roughly validated values from the GSM module, false otherwise.
 
 #### function getNetworkUTCTime(int \*, int \*, int \*, int \*, int \*, int \*, float \*)
 
@@ -1495,6 +1505,16 @@ bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute
 bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
 ```
 
+> [!IMPORTANT]
+> This function does only coarse validation of the returned values. A true return guarantees that the response from the modem was parseable and the values are within a reasonable range. A true response does not guarantee that the values are strictly correct and don't represent an impossible or invalid date/time.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `NTPServerSync` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **year** Pointer to an int for the year
   - **month** Pointer to an int for the month
@@ -1502,8 +1522,8 @@ bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * min
   - **hour** Pointer to an int for the hour
   - **minute** Pointer to an int for the minute
   - **second** Pointer to an int for the second
-  - **timezone** Pointer to a float for the timezone
-- **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
+  - **timezone** Pointer to a float for the timezone in **decimal hours**.
+- **Return**: True if the references have been filled with roughly validated values from the GSM module, false otherwise.
 
 #### function getNetworkEpoch(TinyGSM_EpochStart)
 
@@ -1521,10 +1541,10 @@ uint32_t getNetworkEpoch(TinyGSM_EpochStart epoch = <a href="_tiny_gsm_time_8tpp
 
 #### function NTPServerSync(const char \*, int)
 
-<a id="a72a863af36cd16f7f0211b1f1f5105e8"></a>&#8203;
+<a id="a3e05feeb030c2cce52a17432825a42f9"></a>&#8203;
 
 ```cpp
-bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone = 0)
+bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int timezone_quarters = 0)
 ```
 
 > [!TIP]
@@ -1532,9 +1552,19 @@ bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone 
 
 <!-- end alert -->
 
+> [!CAUTION]
+> The range of the TimeZone parameter is typically -47 to +48, corresponding to -11.75 to +12 hours in quarter-hour increments.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `<a href="class_tiny_gsm_n_t_p.html#a3e05feeb030c2cce52a17432825a42f9" class="m-doc">NTPServerSync</a>` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **server** The NTP server to use
-  - **TimeZone** The timezone offset from UTC, in quarter-hours (15-minute increments)
+  - **timezone_quarters** The timezone offset from UTC, in quarter-hours (15-minute increments)
 - **Return**: True if the synchronization was successful, false otherwise.
 
 #### function waitForTimeSync(uint16_t)
@@ -1544,6 +1574,11 @@ bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone 
 ```cpp
 bool waitForTimeSync(uint16_t timeout_s = 120)
 ```
+
+> [!IMPORTANT]
+> This function may block for up to 10 seconds **longer** than the provided timeout. The modem may take up to 10 seconds to return after being asked to synchronize the time.
+
+<!-- end alert -->
 
 - **Parameters**:
   - **timeout_s** The timeout in seconds

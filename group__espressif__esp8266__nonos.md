@@ -5,8 +5,8 @@ description: "Manufacturer: Espressif. Models: ESP8266 (Non-OS AT firmware, vers
 id: "group__espressif__esp8266__nonos"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,10 +5,10 @@ description: "TCP behavior and limits for the Quectel M95."
 id: "struct_tiny_gsm_m95_tcp_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientM95.h"
-source_line: 74
-generated_at: "2026-11-11"
+source_line: 77
+generated_at: "2026-11-13"
 ---
 -->
 

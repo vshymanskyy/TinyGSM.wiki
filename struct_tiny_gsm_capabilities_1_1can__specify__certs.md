@@ -5,10 +5,10 @@ description: "Detect if a modem type can specify certificates."
 id: "struct_tiny_gsm_capabilities_1_1can__specify__certs"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmCapabilities.h"
 source_line: 143
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,9 +5,9 @@ description: "Compile-time capability detection traits for TinyGSM modems."
 id: "_tiny_gsm_capabilities_8h"
 kind: "file"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmCapabilities.h"
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

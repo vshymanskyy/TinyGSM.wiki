@@ -5,8 +5,8 @@ description: "Manufacturer: SIMCom. Models: SIM7000."
 id: "group__simcom__sim7000"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

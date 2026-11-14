@@ -5,10 +5,10 @@ description: "SSL behavior and limits for SIMCom SIM7600 modules. The module sup
 id: "struct_tiny_gsm_sim7600_ssl_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSIM7600.h"
-source_line: 118
-generated_at: "2026-11-11"
+source_line: 121
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,8 +5,8 @@ description: "Manufacturer: SIMCom. Models: SIM5320, SIM5360, SIM5300, SIM7100."
 id: "group__simcom__sim5360"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

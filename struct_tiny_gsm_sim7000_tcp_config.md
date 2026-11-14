@@ -5,10 +5,10 @@ description: "TCP behavior and limits for the SIMCom SIM7000."
 id: "struct_tiny_gsm_sim7000_tcp_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSIM7000.h"
-source_line: 56
-generated_at: "2026-11-11"
+source_line: 59
+generated_at: "2026-11-13"
 ---
 -->
 

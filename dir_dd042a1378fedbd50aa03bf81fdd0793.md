@@ -5,9 +5,9 @@ description: "Contains the AWS_IoTCore example."
 id: "dir_dd042a1378fedbd50aa03bf81fdd0793"
 kind: "dir"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "examples/AWS_IoTCore/"
-generated_at: "2026-11-11"
+generated_at: "2026-11-14"
 ---
 -->
 
@@ -107,13 +107,13 @@ SoftwareSerial SerialAT(2, 3);  // RX, TX
 #define SIM_PIN ""
 
 // Your SIM card credentials, if any
-const char apn[]     = "hologram";
+const char apn[]     = "YourAPN";
 const char simUser[] = "";
 const char simPass[] = "";
 
 // Your WiFi connection credentials, if applicable
-const char wifiSSID[] = "Stroud-Mobile";
-const char wifiPass[] = "phone970";
+const char wifiSSID[] = "YourSSID";
+const char wifiPass[] = "YourWiFiPass";
 
 // MQTT details
 // get the broker host/endpoint from AWS IoT Core / Connect / Domain

@@ -4,9 +4,9 @@ title: "extras/download_tests"
 id: "dir_cc71dc7aaf19a4abe8811f9d41ddc00c"
 kind: "dir"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "extras/download_tests/"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

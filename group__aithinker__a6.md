@@ -5,8 +5,8 @@ description: "Manufacturer: Ai-Thinker. Models: A6, A7."
 id: "group__aithinker__a6"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-12"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,10 +5,10 @@ description: "Basic modem configurations for the SIMCom SIM5360 modem family."
 id: "struct_tiny_gsm_sim5360_modem_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSIM5360.h"
-source_line: 55
-generated_at: "2026-11-11"
+source_line: 58
+generated_at: "2026-11-13"
 ---
 -->
 

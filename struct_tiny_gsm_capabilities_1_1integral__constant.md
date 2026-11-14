@@ -5,10 +5,10 @@ description: "Custom [integral_constant](struct_tiny_gsm_capabilities_1_1integra
 id: "struct_tiny_gsm_capabilities_1_1integral__constant"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmCapabilities.h"
 source_line: 80
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

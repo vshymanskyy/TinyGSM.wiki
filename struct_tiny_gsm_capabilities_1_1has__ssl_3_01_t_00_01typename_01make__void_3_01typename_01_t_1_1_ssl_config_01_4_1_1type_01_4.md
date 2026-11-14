@@ -5,10 +5,10 @@ description: "Detect if a modem type has SSL/TLS support."
 id: "struct_tiny_gsm_capabilities_1_1has__ssl_3_01_t_00_01typename_01make__void_3_01typename_01_t_1_1_ssl_config_01_4_1_1type_01_4"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmCapabilities.h"
 source_line: 135
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,10 +5,10 @@ description: "Class for the Digi XBee family of modems."
 id: "class_tiny_gsm_x_bee"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientXBee.h"
-source_line: 196
-generated_at: "2026-11-12"
+source_line: 199
+generated_at: "2026-11-13"
 ---
 -->
 

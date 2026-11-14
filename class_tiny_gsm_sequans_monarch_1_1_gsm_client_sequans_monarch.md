@@ -5,10 +5,10 @@ description: "Inner client."
 id: "class_tiny_gsm_sequans_monarch_1_1_gsm_client_sequans_monarch"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSequansMonarch.h"
-source_line: 151
-generated_at: "2026-11-11"
+source_line: 154
+generated_at: "2026-11-13"
 ---
 -->
 

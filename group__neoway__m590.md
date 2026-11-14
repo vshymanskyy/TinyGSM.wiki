@@ -5,8 +5,8 @@ description: "Manufacturer: Neoway. Models: M590."
 id: "group__neoway__m590"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

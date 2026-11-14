@@ -4,9 +4,9 @@ title: "TinyGSM Tools"
 id: "page_the_tools"
 kind: "page"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "extras/tools/ReadMe.md"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

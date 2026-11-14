@@ -4,9 +4,9 @@ title: "Supported Module Functions"
 id: "page_supported_module_functions"
 kind: "page"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/SupportedModuleFunctions.md"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 
@@ -213,8 +213,8 @@ generated_at: "2026-11-11"
 
 | | Ai-Thinker   A6 | Digi   XBee | Espressif   ESP32 | Espressif   ESP8266 | Espressif   ESP8266 (NonOS) | Neoway   M590 | Quectel   BG96 | Quectel   M95 | Quectel   MC60 | SIMCom   A7672x | SIMCom   SIM5360 | SIMCom   SIM7000 | SIMCom   SIM7000 (SSL) | SIMCom   SIM7080 | SIMCom   SIM7600 | SIMCom   SIM800 | Sequans   Monarch | u-blox   2G and 3G modules | u-blox   SARA-R4 | u-blox   SARA-R5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| NTPServerSync(const char* server="pool.ntp.org", int TimeZone=0) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| NTPServerSync(const String& server, int TimeZone=0) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| NTPServerSync(const char* server="pool.ntp.org", int timezone_quarters=0) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| NTPServerSync(const String& server, int timezone_quarters=0) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 | waitForTimeSync(uint16_t timeout_s=120) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
 
 ## Modem - Time functions

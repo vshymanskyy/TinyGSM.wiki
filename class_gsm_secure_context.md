@@ -5,10 +5,10 @@ description: "Modem-owned SSL context configuration with application-owned stora
 id: "class_gsm_secure_context"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/mixins/TinyGsmSSL.tpp"
-source_line: 591
-generated_at: "2026-11-11"
+source_line: 606
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,10 +5,10 @@ description: "Detect if a modem type can load certificates."
 id: "struct_tiny_gsm_capabilities_1_1can__load__certs_3_01_t_00_01typename_01make__void_3_01typename_7cde9d185b2c6f8a99c565dd553199e1"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmCapabilities.h"
 source_line: 159
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,9 +5,9 @@ description: "Network time synchronization helper mixin."
 id: "_tiny_gsm_n_t_p_8tpp"
 kind: "file"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/mixins/TinyGsmNTP.tpp"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,10 +5,10 @@ description: "Inner secure client."
 id: "class_tiny_gsm_a7672_x_1_1_gsm_client_secure_a7672_x"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientA7672x.h"
-source_line: 214
-generated_at: "2026-11-11"
+source_line: 217
+generated_at: "2026-11-13"
 ---
 -->
 

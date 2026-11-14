@@ -5,9 +5,9 @@ description: "This sketch connects to WiFi and attempts to update the firmware f
 id: "_espressif_update_firmware_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-10-27"
+generated_at: "2026-11-14"
 ---
 -->
 
@@ -74,8 +74,8 @@ SoftwareSerial SerialAT(2, 3);  // RX, TX
 #endif
 
 // Your WiFi connection credentials, if applicable
-const char wifiSSID[] = "Stroud-Mobile";
-const char wifiPass[] = "phone970";
+const char wifiSSID[] = "YourSSID";
+const char wifiPass[] = "YourWiFiPass";
 
 #include <TinyGsmClient.h>
 
@@ -234,8 +234,7 @@ void setup() {
   SerialMon.println("Wait...");
 
   // !!!!!!!!!!!
-#include <wakeUp.h>
-  TINY_GSM_MODEM_WAKEUP();
+  // Set your reset, enable, power pins here
   // !!!!!!!!!!!
 
   SerialMon.println(GF("Wait..."));

@@ -5,10 +5,10 @@ description: "Inner secure context."
 id: "class_tiny_gsm_b_g96_1_1_gsm_secure_context_b_g96"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientBG96.h"
-source_line: 320
-generated_at: "2026-11-11"
+source_line: 323
+generated_at: "2026-11-13"
 ---
 -->
 

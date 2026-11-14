@@ -5,10 +5,10 @@ description: "Namespace for TinyGSM capability detection traits."
 id: "namespace_tiny_gsm_capabilities"
 kind: "namespace"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmCapabilities.h"
 source_line: 74
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

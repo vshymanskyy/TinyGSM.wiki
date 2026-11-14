@@ -1,7 +1,7 @@
 <!--
 ---
 title: "TinyGSM Wiki Home"
-date: 2026-11-12
+date: 2026-11-14
 tags: [TinyGSM, wiki]
 ---
 -->

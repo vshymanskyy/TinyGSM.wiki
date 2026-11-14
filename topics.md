@@ -3,7 +3,7 @@
 title: Modules
 summary: Module Index
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 ---
 -->
 

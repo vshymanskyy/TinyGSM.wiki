@@ -5,10 +5,10 @@ description: "The CRTP parent class for voice and DTMF calling functions."
 id: "class_tiny_gsm_calling"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/mixins/TinyGsmCalling.tpp"
 source_line: 26
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

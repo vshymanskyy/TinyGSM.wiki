@@ -5,10 +5,10 @@ description: "Basic modem configurations for the ESP8266 (NonOS)."
 id: "struct_tiny_gsm_e_s_p8266_non_o_s_modem_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientESP8266NonOS.h"
-source_line: 69
-generated_at: "2026-11-11"
+source_line: 72
+generated_at: "2026-11-13"
 ---
 -->
 

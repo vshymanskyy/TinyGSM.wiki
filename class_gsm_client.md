@@ -5,10 +5,10 @@ description: "The TCP client class."
 id: "class_gsm_client"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/mixins/TinyGsmTCP.tpp"
-source_line: 782
-generated_at: "2026-11-11"
+source_line: 826
+generated_at: "2026-11-13"
 ---
 -->
 

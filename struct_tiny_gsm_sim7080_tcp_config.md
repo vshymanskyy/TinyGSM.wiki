@@ -5,10 +5,10 @@ description: "TCP behavior and limits for the SIMCom SIM7080 modem family."
 id: "struct_tiny_gsm_sim7080_tcp_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSIM7080.h"
-source_line: 81
-generated_at: "2026-11-11"
+source_line: 84
+generated_at: "2026-11-13"
 ---
 -->
 

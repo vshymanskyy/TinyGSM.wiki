@@ -5,10 +5,10 @@ description: "The CRTP parent class for network time protocol (NTP) configuratio
 id: "class_tiny_gsm_n_t_p"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/mixins/TinyGsmNTP.tpp"
 source_line: 26
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 
@@ -23,8 +23,8 @@ The CRTP parent class for network time protocol (NTP) configuration and synchron
 
 | | Name |
 | --- | --- |
-| bool | **[NTPServerSync](#a72a863af36cd16f7f0211b1f1f5105e8)**(const char \* server = &quot;pool.ntp.org&quot;, int TimeZone = 0)<br>Synchronize the modem with an NTP server. |
-| bool | **[NTPServerSync](#a8a9738236ba9b847613a48bac8c88bc4)**(const String & server, int TimeZone = 0)<br>Synchronize the modem with an NTP server. |
+| bool | **[NTPServerSync](#a3e05feeb030c2cce52a17432825a42f9)**(const char \* server = &quot;pool.ntp.org&quot;, int timezone_quarters = 0)<br>Synchronize the modem with an NTP server. |
+| bool | **[NTPServerSync](#afe6437eaa94175e9c7124b4e596ad8c4)**(const String & server, int timezone_quarters = 0)<br>Synchronize the modem with an NTP server. |
 | bool | **[waitForTimeSync](#a50d239cdcd408a6448ab1e5e1b24504a)**(uint16_t timeout_s = 120)<br>Wait for the modem to synchronize with the NTP server. |
 
 ## Public Functions Documentation
@@ -33,10 +33,10 @@ The CRTP parent class for network time protocol (NTP) configuration and synchron
 
 #### function NTPServerSync(const char \*, int)
 
-<a id="a72a863af36cd16f7f0211b1f1f5105e8"></a>&#8203;
+<a id="a3e05feeb030c2cce52a17432825a42f9"></a>&#8203;
 
 ```cpp
-bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone = 0)
+bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int timezone_quarters = 0)
 ```
 
 > [!TIP]
@@ -44,17 +44,27 @@ bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone 
 
 <!-- end alert -->
 
+> [!CAUTION]
+> The range of the TimeZone parameter is typically -47 to +48, corresponding to -11.75 to +12 hours in quarter-hour increments.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `<a href="class_tiny_gsm_n_t_p.html#a3e05feeb030c2cce52a17432825a42f9" class="m-doc">NTPServerSync</a>` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **server** The NTP server to use
-  - **TimeZone** The timezone offset from UTC, in quarter-hours (15-minute increments)
+  - **timezone_quarters** The timezone offset from UTC, in quarter-hours (15-minute increments)
 - **Return**: True if the synchronization was successful, false otherwise.
 
 #### function NTPServerSync(const String &, int)
 
-<a id="a8a9738236ba9b847613a48bac8c88bc4"></a>&#8203;
+<a id="afe6437eaa94175e9c7124b4e596ad8c4"></a>&#8203;
 
 ```cpp
-bool NTPServerSync(const String & server, int TimeZone = 0)
+bool NTPServerSync(const String & server, int timezone_quarters = 0)
 ```
 
 > [!TIP]
@@ -62,9 +72,19 @@ bool NTPServerSync(const String & server, int TimeZone = 0)
 
 <!-- end alert -->
 
+> [!CAUTION]
+> The range of the TimeZone parameter is typically -47 to +48, corresponding to -11.75 to +12 hours in quarter-hour increments.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `<a href="class_tiny_gsm_n_t_p.html#a3e05feeb030c2cce52a17432825a42f9" class="m-doc">NTPServerSync</a>` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **server** The NTP server to use
-  - **TimeZone** The timezone offset from UTC, in quarter-hours (15-minute increments)
+  - **timezone_quarters** The timezone offset from UTC, in quarter-hours (15-minute increments)
 - **Return**: True if the synchronization was successful, false otherwise.
 
 #### function waitForTimeSync(uint16_t)
@@ -74,6 +94,11 @@ bool NTPServerSync(const String & server, int TimeZone = 0)
 ```cpp
 bool waitForTimeSync(uint16_t timeout_s = 120)
 ```
+
+> [!IMPORTANT]
+> This function may block for up to 10 seconds **longer** than the provided timeout. The modem may take up to 10 seconds to return after being asked to synchronize the time.
+
+<!-- end alert -->
 
 - **Parameters**:
   - **timeout_s** The timeout in seconds

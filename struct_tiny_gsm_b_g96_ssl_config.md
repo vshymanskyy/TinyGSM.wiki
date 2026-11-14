@@ -5,10 +5,10 @@ description: "SSL behavior and limits for Quectel BG96 and BG95."
 id: "struct_tiny_gsm_b_g96_ssl_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientBG96.h"
-source_line: 100
-generated_at: "2026-11-11"
+source_line: 103
+generated_at: "2026-11-13"
 ---
 -->
 

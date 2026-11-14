@@ -5,9 +5,9 @@ description: "Shared SIM70xx modem client base types and helpers."
 id: "_tiny_gsm_client_s_i_m70xx_8h"
 kind: "file"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSIM70xx.h"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

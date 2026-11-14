@@ -5,8 +5,8 @@ description: "Manufacturer: u-blox. Models: SARA-R4."
 id: "group__ublox__sara__r4"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

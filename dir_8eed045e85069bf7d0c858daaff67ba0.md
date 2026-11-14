@@ -5,9 +5,9 @@ description: "Contains the BlynkClient example."
 id: "dir_8eed045e85069bf7d0c858daaff67ba0"
 kind: "dir"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "examples/BlynkClient/"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

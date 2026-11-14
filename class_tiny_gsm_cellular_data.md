@@ -5,10 +5,10 @@ description: "The CRTP parent class for SIM card, cellular network and cellular 
 id: "class_tiny_gsm_cellular_data"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/mixins/TinyGsmCellularData.tpp"
 source_line: 50
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,10 +5,10 @@ description: "Inner client."
 id: "class_tiny_gsm_a6_1_1_gsm_client_a6"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientA6.h"
-source_line: 117
-generated_at: "2026-11-11"
+source_line: 120
+generated_at: "2026-11-13"
 ---
 -->
 

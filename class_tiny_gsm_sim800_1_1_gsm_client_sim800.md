@@ -5,10 +5,10 @@ description: "Inner client."
 id: "class_tiny_gsm_sim800_1_1_gsm_client_sim800"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSIM800.h"
-source_line: 147
-generated_at: "2026-11-11"
+source_line: 150
+generated_at: "2026-11-13"
 ---
 -->
 

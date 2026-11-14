@@ -5,9 +5,9 @@ description: "This sketch connects to an MQTT broker and publishes and subscribe
 id: "_mqtt_client_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-02"
+generated_at: "2026-11-13"
 ---
 -->
 

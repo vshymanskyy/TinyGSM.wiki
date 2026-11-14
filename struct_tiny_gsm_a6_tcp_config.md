@@ -5,10 +5,10 @@ description: "TCP behavior and limits for the A6 and A7 modems."
 id: "struct_tiny_gsm_a6_tcp_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientA6.h"
-source_line: 77
-generated_at: "2026-11-11"
+source_line: 80
+generated_at: "2026-11-13"
 ---
 -->
 

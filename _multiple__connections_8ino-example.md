@@ -5,9 +5,9 @@ description: "This sketch opens connections to two different servers at the same
 id: "_multiple__connections_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-02"
+generated_at: "2026-11-14"
 ---
 -->
 
@@ -24,7 +24,7 @@ This sketch opens connections to two different servers at the same time and down
  * ========================================================================== */
 
 // Select your modem:
-// #define TINY_GSM_MODEM_SIM800
+#define TINY_GSM_MODEM_SIM800
 // #define TINY_GSM_MODEM_SIM808
 // #define TINY_GSM_MODEM_SIM868
 // #define TINY_GSM_MODEM_SIM900
@@ -96,13 +96,13 @@ SoftwareSerial SerialAT(2, 3);  // RX, TX
 #define SIM_PIN ""
 
 // Your SIM card credentials, if any
-const char apn[]     = "hologram";
+const char apn[]     = "YourAPN";
 const char simUser[] = "";
 const char simPass[] = "";
 
 // Your WiFi connection credentials, if applicable
-const char wifiSSID[] = "Stroud-Mobile";
-const char wifiPass[] = "phone970";
+const char wifiSSID[] = "YourSSID";
+const char wifiPass[] = "YourWiFiPass";
 
 // Server 0 details (SSL not required)
 const char server0[]   = "time.sodaq.net";
@@ -168,8 +168,7 @@ void setup() {
   SerialAT.begin(115200);
 
   // !!!!!!!!!!!
-#include <wakeUp.h>
-  TINY_GSM_MODEM_WAKEUP();
+  // Set your reset, enable, power pins here
   // !!!!!!!!!!!
 
   // Restart takes quite some time

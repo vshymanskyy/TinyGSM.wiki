@@ -5,10 +5,10 @@ description: "Basic modem configurations for the SIMCom SIM7600 modem family."
 id: "struct_tiny_gsm_sim7600_modem_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSIM7600.h"
-source_line: 68
-generated_at: "2026-11-11"
+source_line: 71
+generated_at: "2026-11-13"
 ---
 -->
 

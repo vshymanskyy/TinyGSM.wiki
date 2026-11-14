@@ -5,10 +5,10 @@ description: "The CRTP parent class for GSM location functions."
 id: "class_tiny_gsm_g_s_m_location"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/mixins/TinyGsmGSMLocation.tpp"
 source_line: 27
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,10 +5,10 @@ description: "Parent class for the SIMCom SIM70xx family of modems."
 id: "class_tiny_gsm_sim70xx"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSIM70xx.h"
-source_line: 42
-generated_at: "2026-11-11"
+source_line: 45
+generated_at: "2026-11-13"
 ---
 -->
 

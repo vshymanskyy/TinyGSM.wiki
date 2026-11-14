@@ -5,10 +5,10 @@ description: "Basic modem configurations for the Quectel MC60 and MC60E."
 id: "struct_tiny_gsm_m_c60_modem_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientMC60.h"
-source_line: 58
-generated_at: "2026-11-11"
+source_line: 61
+generated_at: "2026-11-13"
 ---
 -->
 

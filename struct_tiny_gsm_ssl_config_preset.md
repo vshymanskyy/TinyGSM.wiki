@@ -5,10 +5,10 @@ description: "Template class for modem SSL context config traits."
 id: "struct_tiny_gsm_ssl_config_preset"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/mixins/TinyGsmSSL.tpp"
 source_line: 177
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

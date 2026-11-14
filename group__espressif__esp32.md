@@ -5,8 +5,8 @@ description: "Manufacturer: Espressif. Models: ESP32 (AT firmware, version \u003
 id: "group__espressif__esp32"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

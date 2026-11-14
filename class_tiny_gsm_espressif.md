@@ -5,10 +5,10 @@ description: "Parent class for the Espressif ESP8266 and ESP32 modules."
 id: "class_tiny_gsm_espressif"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientEspressif.h"
-source_line: 32
-generated_at: "2026-11-11"
+source_line: 35
+generated_at: "2026-11-13"
 ---
 -->
 

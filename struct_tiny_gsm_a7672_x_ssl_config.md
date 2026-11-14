@@ -5,10 +5,10 @@ description: "SSL behavior and limits for SIMCom A7672 modules. The module suppo
 id: "struct_tiny_gsm_a7672_x_ssl_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientA7672x.h"
-source_line: 111
-generated_at: "2026-11-11"
+source_line: 114
+generated_at: "2026-11-13"
 ---
 -->
 

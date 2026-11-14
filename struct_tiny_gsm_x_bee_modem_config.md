@@ -5,10 +5,10 @@ description: "Basic modem configurations for the Digi XBee and XBee3."
 id: "struct_tiny_gsm_x_bee_modem_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientXBee.h"
-source_line: 135
-generated_at: "2026-11-11"
+source_line: 138
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,10 +5,10 @@ description: "Helper for [is_base_of](struct_tiny_gsm_capabilities_1_1is__base__
 id: "struct_tiny_gsm_capabilities_1_1is__base__of__impl"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmCapabilities.h"
 source_line: 101
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

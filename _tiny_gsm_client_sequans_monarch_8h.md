@@ -5,9 +5,9 @@ description: "Sequans Monarch modem client and modem-trait definitions."
 id: "_tiny_gsm_client_sequans_monarch_8h"
 kind: "file"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSequansMonarch.h"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

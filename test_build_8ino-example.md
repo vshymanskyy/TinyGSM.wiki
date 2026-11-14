@@ -4,9 +4,9 @@ title: "test_build.ino"
 id: "test_build_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

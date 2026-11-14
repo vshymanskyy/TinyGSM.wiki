@@ -5,9 +5,9 @@ description: "Common TinyGSM macros, utilities, and shared constants."
 id: "_tiny_gsm_common_8h"
 kind: "file"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmCommon.h"
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 
@@ -127,7 +127,7 @@ This array is shared between [TinyGsmAutoBaud()](_tiny_gsm_common_8h.md#a684256b
 <a id="af3ededbb99754308412f7673e355d2e8"></a>&#8203;
 
 ```cpp
-#define TINYGSM_VERSION "0.13.0"
+#define TINYGSM_VERSION "0.13.0-rc.1"
 ```
 
 ### TINY_GSM_RX_BUFFER

@@ -4,9 +4,9 @@ title: "src"
 id: "dir_68267d1309a1af8e8297ef4c3efbcdba"
 kind: "dir"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/"
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

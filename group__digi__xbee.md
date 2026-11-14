@@ -5,8 +5,8 @@ description: "Manufacturer: Digi. Models: XBee and XBee3 cellular and WiFi modul
 id: "group__digi__xbee"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

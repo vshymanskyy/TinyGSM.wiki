@@ -5,10 +5,10 @@ description: "Basic modem configurations for the Sequans Monarch."
 id: "struct_tiny_gsm_sequans_monarch_modem_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSequansMonarch.h"
-source_line: 66
-generated_at: "2026-11-11"
+source_line: 69
+generated_at: "2026-11-13"
 ---
 -->
 

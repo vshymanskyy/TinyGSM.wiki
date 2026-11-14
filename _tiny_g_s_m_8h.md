@@ -5,9 +5,9 @@ description: "Main TinyGSM include, which includes the modem-specific client hea
 id: "_tiny_g_s_m_8h"
 kind: "file"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGSM.h"
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

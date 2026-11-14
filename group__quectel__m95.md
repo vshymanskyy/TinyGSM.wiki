@@ -5,8 +5,8 @@ description: "Manufacturer: Quectel. Models: M95."
 id: "group__quectel__m95"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

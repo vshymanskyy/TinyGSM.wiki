@@ -5,9 +5,9 @@ description: "This example connects to AWS IoT Core using MQTT over SSL."
 id: "_a_w_s__io_t_core_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-10"
+generated_at: "2026-11-14"
 ---
 -->
 
@@ -112,13 +112,13 @@ SoftwareSerial SerialAT(2, 3);  // RX, TX
 #define SIM_PIN ""
 
 // Your SIM card credentials, if any
-const char apn[]     = "hologram";
+const char apn[]     = "YourAPN";
 const char simUser[] = "";
 const char simPass[] = "";
 
 // Your WiFi connection credentials, if applicable
-const char wifiSSID[] = "Stroud-Mobile";
-const char wifiPass[] = "phone970";
+const char wifiSSID[] = "YourSSID";
+const char wifiPass[] = "YourWiFiPass";
 
 // MQTT details
 // get the broker host/endpoint from AWS IoT Core / Connect / Domain

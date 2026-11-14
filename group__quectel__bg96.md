@@ -5,8 +5,8 @@ description: "Manufacturer: Quectel. Models: BG95, BG96."
 id: "group__quectel__bg96"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

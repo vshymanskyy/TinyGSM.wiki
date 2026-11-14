@@ -5,10 +5,10 @@ description: "Detect if a modem type has cellular data support."
 id: "struct_tiny_gsm_capabilities_1_1has__cellular__data"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/TinyGsmCapabilities.h"
 source_line: 172
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 

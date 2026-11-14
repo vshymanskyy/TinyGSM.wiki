@@ -5,9 +5,9 @@ description: "This sketch resets the modem to factory defaults."
 id: "_factory_reset_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-10-27"
+generated_at: "2026-11-14"
 ---
 -->
 
@@ -27,7 +27,7 @@ This sketch resets the modem to factory defaults.To run this tool you need the S
  * ========================================================================== */
 
 // Select your modem:
-// #define TINY_GSM_MODEM_SIM800
+#define TINY_GSM_MODEM_SIM800
 // #define TINY_GSM_MODEM_SIM808
 // #define TINY_GSM_MODEM_SIM868
 // #define TINY_GSM_MODEM_SIM900

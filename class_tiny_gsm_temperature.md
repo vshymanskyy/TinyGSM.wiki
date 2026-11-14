@@ -5,10 +5,10 @@ description: "Provides temperature-related functions for the modem."
 id: "class_tiny_gsm_temperature"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/mixins/TinyGsmTemperature.tpp"
 source_line: 29
-generated_at: "2026-11-11"
+generated_at: "2026-11-13"
 ---
 -->
 

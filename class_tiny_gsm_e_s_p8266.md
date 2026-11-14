@@ -5,10 +5,10 @@ description: "Class for the Espressif ESP8266 modem, which is a Wi-Fi module wit
 id: "class_tiny_gsm_e_s_p8266"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientESP8266.h"
-source_line: 131
-generated_at: "2026-11-12"
+source_line: 134
+generated_at: "2026-11-13"
 ---
 -->
 
@@ -135,14 +135,14 @@ Inherits from TinyGsmEspressif&lt;TinyGsmESP8266, TinyGsmESP8266ModemConfig&gt;,
 
 | | Name |
 | --- | --- |
-| bool | **[NTPServerSync](class_tiny_gsm_n_t_p.md#a72a863af36cd16f7f0211b1f1f5105e8)**(const char \* server = &quot;pool.ntp.org&quot;, int TimeZone = 0)<br>Synchronize the modem with an NTP server. |
+| bool | **[NTPServerSync](class_tiny_gsm_n_t_p.md#a3e05feeb030c2cce52a17432825a42f9)**(const char \* server = &quot;pool.ntp.org&quot;, int timezone_quarters = 0)<br>Synchronize the modem with an NTP server. |
 | bool | **[waitForTimeSync](class_tiny_gsm_n_t_p.md#a50d239cdcd408a6448ab1e5e1b24504a)**(uint16_t timeout_s = 120)<br>Wait for the modem to synchronize with the NTP server. |
 
 ## Public Functions
 
 | | Name |
 | --- | --- |
-| void | **[setTimeZone](#a631e967072c574296a60bceb53d1e0e2)**(int8_t timezone, bool enable_sync = true)<br>Set the time zone for the modem and optionally enable SNTP time synchronization. |
+| bool | **[setTimeZone](#a8fbd185d9226b08a8bd854a2a9b838fb)**(int8_t timezone_quarters, bool enable_sync = true, const char \* server = nullptr)<br>Set the time zone for the modem and optionally enable SNTP time synchronization. |
 
 ## Public Attributes
 
@@ -200,17 +200,24 @@ Inherits from TinyGsmEspressif&lt;TinyGsmESP8266, TinyGsmESP8266ModemConfig&gt;,
 
 ## Public Functions Documentation
 
-### function setTimeZone(int8_t, bool)
+### function setTimeZone(int8_t, bool, const char \*)
 
-<a id="a631e967072c574296a60bceb53d1e0e2"></a>&#8203;
+<a id="a8fbd185d9226b08a8bd854a2a9b838fb"></a>&#8203;
 
 ```cpp
-void setTimeZone(int8_t timezone, bool enable_sync = true)
+bool setTimeZone(int8_t timezone_quarters, bool enable_sync = true, const char * server = nullptr)
 ```
 
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `<a href="class_tiny_gsm_n_t_p.html#a3e05feeb030c2cce52a17432825a42f9" class="m-doc">NTPServerSync</a>` and `<a href="class_tiny_gsm_e_s_p8266.html#a8fbd185d9226b08a8bd854a2a9b838fb" class="m-doc">setTimeZone</a>`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
-  - **timezone** The time zone offset in hours from UTC (e.g., -5 for EST, 1 for CET).
+  - **timezone_quarters** The time zone offset from UTC in **quarter hours**
   - **enable_sync** Optional parameter to enable or disable SNTP time synchronization. Defaults to true (enabled).
+  - **server** The NTP server to use
+- **Return**: True if the module accepted the new timezone, false otherwise.
 
 ## Public Attributes Documentation
 
@@ -910,6 +917,16 @@ String getGSMDateTime(TinyGSMDateTimeFormat format)
 bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
 ```
 
+> [!IMPORTANT]
+> This function does only coarse validation of the returned values. A true return guarantees that the response from the modem was parseable and the values are within a reasonable range. A true response does not guarantee that the values are strictly correct and don't represent an impossible or invalid date/time.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `NTPServerSync` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **year** Pointer to an int for the year
   - **month** Pointer to an int for the month
@@ -917,8 +934,8 @@ bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute
   - **hour** Pointer to an int for the hour
   - **minute** Pointer to an int for the minute
   - **second** Pointer to an int for the second
-  - **timezone** Pointer to a float for the timezone
-- **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
+  - **timezone** Pointer to a float for the timezone in **decimal hours**.
+- **Return**: True if the references have been filled with roughly validated values from the GSM module, false otherwise.
 
 #### function getNetworkUTCTime(int \*, int \*, int \*, int \*, int \*, int \*, float \*)
 
@@ -928,6 +945,16 @@ bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute
 bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
 ```
 
+> [!IMPORTANT]
+> This function does only coarse validation of the returned values. A true return guarantees that the response from the modem was parseable and the values are within a reasonable range. A true response does not guarantee that the values are strictly correct and don't represent an impossible or invalid date/time.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `NTPServerSync` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **year** Pointer to an int for the year
   - **month** Pointer to an int for the month
@@ -935,8 +962,8 @@ bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * min
   - **hour** Pointer to an int for the hour
   - **minute** Pointer to an int for the minute
   - **second** Pointer to an int for the second
-  - **timezone** Pointer to a float for the timezone
-- **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
+  - **timezone** Pointer to a float for the timezone in **decimal hours**.
+- **Return**: True if the references have been filled with roughly validated values from the GSM module, false otherwise.
 
 #### function getNetworkEpoch(TinyGSM_EpochStart)
 
@@ -954,10 +981,10 @@ uint32_t getNetworkEpoch(TinyGSM_EpochStart epoch = <a href="_tiny_gsm_time_8tpp
 
 #### function NTPServerSync(const char \*, int)
 
-<a id="a72a863af36cd16f7f0211b1f1f5105e8"></a>&#8203;
+<a id="a3e05feeb030c2cce52a17432825a42f9"></a>&#8203;
 
 ```cpp
-bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone = 0)
+bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int timezone_quarters = 0)
 ```
 
 > [!TIP]
@@ -965,9 +992,19 @@ bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone 
 
 <!-- end alert -->
 
+> [!CAUTION]
+> The range of the TimeZone parameter is typically -47 to +48, corresponding to -11.75 to +12 hours in quarter-hour increments.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `<a href="class_tiny_gsm_n_t_p.html#a3e05feeb030c2cce52a17432825a42f9" class="m-doc">NTPServerSync</a>` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **server** The NTP server to use
-  - **TimeZone** The timezone offset from UTC, in quarter-hours (15-minute increments)
+  - **timezone_quarters** The timezone offset from UTC, in quarter-hours (15-minute increments)
 - **Return**: True if the synchronization was successful, false otherwise.
 
 #### function waitForTimeSync(uint16_t)
@@ -977,6 +1014,11 @@ bool NTPServerSync(const char * server = &quot;pool.ntp.org&quot;, int TimeZone 
 ```cpp
 bool waitForTimeSync(uint16_t timeout_s = 120)
 ```
+
+> [!IMPORTANT]
+> This function may block for up to 10 seconds **longer** than the provided timeout. The modem may take up to 10 seconds to return after being asked to synchronize the time.
+
+<!-- end alert -->
 
 - **Parameters**:
   - **timeout_s** The timeout in seconds

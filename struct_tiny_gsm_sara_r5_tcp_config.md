@@ -5,10 +5,10 @@ description: "TCP behavior and limits for the SARA-R5."
 id: "struct_tiny_gsm_sara_r5_tcp_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSaraR5.h"
-source_line: 114
-generated_at: "2026-11-11"
+source_line: 117
+generated_at: "2026-11-13"
 ---
 -->
 

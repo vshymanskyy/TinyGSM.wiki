@@ -5,10 +5,10 @@ description: "Inner secure context."
 id: "class_tiny_gsm_e_s_p8266_1_1_gsm_secure_context_e_s_p8266"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientESP8266.h"
-source_line: 238
-generated_at: "2026-11-11"
+source_line: 241
+generated_at: "2026-11-13"
 ---
 -->
 

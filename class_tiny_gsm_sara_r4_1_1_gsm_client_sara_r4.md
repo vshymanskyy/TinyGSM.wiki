@@ -5,10 +5,10 @@ description: "Inner client."
 id: "class_tiny_gsm_sara_r4_1_1_gsm_client_sara_r4"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientSaraR4.h"
-source_line: 148
-generated_at: "2026-11-11"
+source_line: 151
+generated_at: "2026-11-13"
 ---
 -->
 

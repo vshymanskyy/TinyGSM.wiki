@@ -5,8 +5,8 @@ description: "Manufacturer: SIMCom. Models: A7672x (A7672E, A7672SA, A7672S, A76
 id: "group__simcom__a7672x"
 kind: "group"
 project: "TinyGSM"
-version: "0.13.0"
-generated_at: "2026-11-11"
+version: "0.13.0-rc.1"
+generated_at: "2026-11-13"
 ---
 -->
 

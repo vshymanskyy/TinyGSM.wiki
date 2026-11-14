@@ -5,10 +5,10 @@ description: "TCP behavior and limits for the ESP8266 (NonOS) AT version."
 id: "struct_tiny_gsm_e_s_p8266_non_o_s_tcp_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientESP8266NonOS.h"
-source_line: 93
-generated_at: "2026-11-11"
+source_line: 96
+generated_at: "2026-11-13"
 ---
 -->
 

@@ -5,9 +5,9 @@ description: "This script tries to auto-detect the baud rate and provides direct
 id: "_a_t__debug_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-10-27"
+generated_at: "2026-11-14"
 ---
 -->
 
@@ -34,7 +34,7 @@ This script tries to auto-detect the baud rate and provides direct access to AT 
  * ========================================================================== */
 
 // Select your modem:
-// #define TINY_GSM_MODEM_SIM800
+#define TINY_GSM_MODEM_SIM800
 // #define TINY_GSM_MODEM_SIM808
 // #define TINY_GSM_MODEM_SIM868
 // #define TINY_GSM_MODEM_SIM900

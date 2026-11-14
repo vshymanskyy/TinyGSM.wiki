@@ -5,10 +5,10 @@ description: "Basic modem configurations for the UBLOX modem family."
 id: "struct_tiny_gsm_u_b_l_o_x_modem_config"
 kind: "struct"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientUBLOX.h"
-source_line: 68
-generated_at: "2026-11-11"
+source_line: 71
+generated_at: "2026-11-13"
 ---
 -->
 

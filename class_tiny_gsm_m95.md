@@ -5,10 +5,10 @@ description: "Class for the Quectel M95."
 id: "class_tiny_gsm_m95"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientM95.h"
-source_line: 85
-generated_at: "2026-11-12"
+source_line: 88
+generated_at: "2026-11-13"
 ---
 -->
 
@@ -957,6 +957,16 @@ String getGSMDateTime(TinyGSMDateTimeFormat format)
 bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
 ```
 
+> [!IMPORTANT]
+> This function does only coarse validation of the returned values. A true return guarantees that the response from the modem was parseable and the values are within a reasonable range. A true response does not guarantee that the values are strictly correct and don't represent an impossible or invalid date/time.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `NTPServerSync` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **year** Pointer to an int for the year
   - **month** Pointer to an int for the month
@@ -964,8 +974,8 @@ bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute
   - **hour** Pointer to an int for the hour
   - **minute** Pointer to an int for the minute
   - **second** Pointer to an int for the second
-  - **timezone** Pointer to a float for the timezone
-- **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
+  - **timezone** Pointer to a float for the timezone in **decimal hours**.
+- **Return**: True if the references have been filled with roughly validated values from the GSM module, false otherwise.
 
 #### function getNetworkUTCTime(int \*, int \*, int \*, int \*, int \*, int \*, float \*)
 
@@ -975,6 +985,16 @@ bool getNetworkTime(int * year, int * month, int * day, int * hour, int * minute
 bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * minute, int * second, float * timezone)
 ```
 
+> [!IMPORTANT]
+> This function does only coarse validation of the returned values. A true return guarantees that the response from the modem was parseable and the values are within a reasonable range. A true response does not guarantee that the values are strictly correct and don't represent an impossible or invalid date/time.
+
+<!-- end alert -->
+
+> [!NOTE]
+> getNetworkTime and getNetworkUTCTime both require a float which they will fill with a timezone in **decimal hours**. `NTPServerSync` and `setTimeZone`, however, require an integer timezone in **quarter hours** as input..
+
+<!-- end alert -->
+
 - **Parameters**:
   - **year** Pointer to an int for the year
   - **month** Pointer to an int for the month
@@ -982,8 +1002,8 @@ bool getNetworkUTCTime(int * year, int * month, int * day, int * hour, int * min
   - **hour** Pointer to an int for the hour
   - **minute** Pointer to an int for the minute
   - **second** Pointer to an int for the second
-  - **timezone** Pointer to a float for the timezone
-- **Return**: True if the references have been filled with valid values from the GSM module, false otherwise.
+  - **timezone** Pointer to a float for the timezone in **decimal hours**.
+- **Return**: True if the references have been filled with roughly validated values from the GSM module, false otherwise.
 
 #### function getNetworkEpoch(TinyGSM_EpochStart)
 

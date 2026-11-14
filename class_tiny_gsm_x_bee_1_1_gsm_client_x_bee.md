@@ -5,10 +5,10 @@ description: "Inner client."
 id: "class_tiny_gsm_x_bee_1_1_gsm_client_x_bee"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientXBee.h"
-source_line: 227
-generated_at: "2026-11-11"
+source_line: 230
+generated_at: "2026-11-13"
 ---
 -->
 

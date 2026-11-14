@@ -5,9 +5,9 @@ description: "This example shows how to use two different modems together in the
 id: "_multiple__modules_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-11-11"
+generated_at: "2026-11-14"
 ---
 -->
 
@@ -94,13 +94,13 @@ SoftwareSerial SerialAT2(2, 3);  // RX, TX
 #define SIM_PIN ""
 
 // Your SIM card credentials, if any
-const char apn[]     = "hologram";
+const char apn[]     = "YourAPN";
 const char simUser[] = "";
 const char simPass[] = "";
 
 // Your WiFi connection credentials, if applicable
-const char wifiSSID[] = "Stroud-Mobile";
-const char wifiPass[] = "phone970";
+const char wifiSSID[] = "YourSSID";
+const char wifiPass[] = "YourWiFiPass";
 
 // Server 1 details (this example site requires SSL)
 const char server1[]   = "vsh.pp.ua";
@@ -169,8 +169,7 @@ void setup() {
   SerialMon.println(GF(")"));
 
   // !!!!!!!!!!!
-#include <wakeUp.h>
-  TINY_GSM_MODEM_WAKEUP();
+  // Set your reset, enable, power pins here
   // !!!!!!!!!!!
 
   DBG(GF("Attempting to force baud rate of SIM7080 to 115200"));

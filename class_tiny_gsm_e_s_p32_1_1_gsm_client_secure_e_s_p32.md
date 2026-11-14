@@ -5,10 +5,10 @@ description: "Inner secure client."
 id: "class_tiny_gsm_e_s_p32_1_1_gsm_client_secure_e_s_p32"
 kind: "class"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "src/modems/TinyGsmClientESP32.h"
-source_line: 244
-generated_at: "2026-11-11"
+source_line: 247
+generated_at: "2026-11-13"
 ---
 -->
 

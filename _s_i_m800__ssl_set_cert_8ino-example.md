@@ -5,9 +5,9 @@ description: "This sketch uploads SSL certificates to the SIM8xx."
 id: "_s_i_m800__ssl_set_cert_8ino-example"
 kind: "example"
 project: "TinyGSM"
-version: "0.13.0"
+version: "0.13.0-rc.1"
 source_file: "docs/examples.dox"
-generated_at: "2026-10-27"
+generated_at: "2026-11-13"
 ---
 -->
 
